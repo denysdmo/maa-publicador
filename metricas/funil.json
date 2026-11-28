@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-28T14:21-03:00",
+ "atualizado": "2026-11-28T17:31-03:00",
  "vturb": {
   "status": "ok",
   "players": [
@@ -27,8 +27,8 @@
   "dias": [
    {
     "data": "2026-11-28",
-    "plays": 33,
-    "views": 61,
+    "plays": 36,
+    "views": 69,
     "finalizados": 1,
     "cliques": 2,
     "acima_pitch": 3,
@@ -76,7 +76,7 @@
     "views": 161,
     "finalizados": 1,
     "cliques": 8,
-    "acima_pitch": 11,
+    "acima_pitch": 10,
     "conversoes": 1
    },
    {
@@ -85,7 +85,7 @@
     "views": 235,
     "finalizados": 5,
     "cliques": 6,
-    "acima_pitch": 13,
+    "acima_pitch": 12,
     "conversoes": 3
    },
    {
@@ -112,7 +112,7 @@
     "views": 56,
     "finalizados": 3,
     "cliques": 2,
-    "acima_pitch": 10,
+    "acima_pitch": 9,
     "conversoes": 0
    },
    {
@@ -130,7 +130,7 @@
     "views": 149,
     "finalizados": 6,
     "cliques": 6,
-    "acima_pitch": 16,
+    "acima_pitch": 15,
     "conversoes": 6
    },
    {
@@ -139,7 +139,7 @@
     "views": 143,
     "finalizados": 8,
     "cliques": 7,
-    "acima_pitch": 16,
+    "acima_pitch": 14,
     "conversoes": 1
    },
    {
@@ -148,7 +148,7 @@
     "views": 147,
     "finalizados": 5,
     "cliques": 2,
-    "acima_pitch": 14,
+    "acima_pitch": 12,
     "conversoes": 1
    },
    {
@@ -166,7 +166,7 @@
     "views": 105,
     "finalizados": 7,
     "cliques": 9,
-    "acima_pitch": 14,
+    "acima_pitch": 13,
     "conversoes": 5
    },
    {
@@ -175,7 +175,7 @@
     "views": 57,
     "finalizados": 7,
     "cliques": 6,
-    "acima_pitch": 12,
+    "acima_pitch": 10,
     "conversoes": 2
    },
    {
@@ -193,7 +193,7 @@
     "views": 56,
     "finalizados": 1,
     "cliques": 10,
-    "acima_pitch": 10,
+    "acima_pitch": 9,
     "conversoes": 2
    },
    {
@@ -202,7 +202,7 @@
     "views": 56,
     "finalizados": 5,
     "cliques": 11,
-    "acima_pitch": 13,
+    "acima_pitch": 12,
     "conversoes": 5
    },
    {
@@ -983,7 +983,7 @@
      0
     ],
     "fb": [
-     22,
+     25,
      2,
      2
     ],
@@ -996,34 +996,34 @@
   },
   "janelas": {
    "1": {
-    "tempo_medio_s": 112,
-    "retencao": 13.7,
-    "minutos": 61
+    "tempo_medio_s": 108,
+    "retencao": 13.2,
+    "minutos": 65
    },
    "3": {
-    "tempo_medio_s": 107,
-    "retencao": 12.8,
-    "minutos": 200
+    "tempo_medio_s": 106,
+    "retencao": 12.7,
+    "minutos": 203
    },
    "7": {
     "tempo_medio_s": 104,
     "retencao": 10.3,
-    "minutos": 822
+    "minutos": 825
    },
    "14": {
     "tempo_medio_s": 153,
     "retencao": 14.5,
-    "minutos": 2644
+    "minutos": 2647
    },
    "30": {
     "tempo_medio_s": 203,
-    "retencao": 18.6,
-    "minutos": 5078
+    "retencao": 18.5,
+    "minutos": 5081
    },
    "90": {
     "tempo_medio_s": 206,
     "retencao": 18.7,
-    "minutos": 5242
+    "minutos": 5245
    }
   },
   "curva": {
@@ -1255,13 +1255,13 @@
  },
  "kiwify": {
   "status": "ok",
-  "vendas_lidas": 284,
+  "vendas_lidas": 285,
   "dias": [
    {
     "data": "2026-11-28",
-    "vendas": 2,
-    "bruto": 394.0,
-    "liquido": 353.6,
+    "vendas": 3,
+    "bruto": 451.0,
+    "liquido": 402.99,
     "ig_vendas": 0,
     "ig_liquido": 0.0,
     "pendentes": 1,
@@ -2041,6 +2041,10 @@
   ],
   "por_origem": {
    "2026-11-28": {
+    "sem UTM": [
+     1,
+     49.39
+    ],
     "fb": [
      2,
      353.6
@@ -2513,6 +2517,10 @@
   },
   "por_campanha": {
    "2026-11-28": {
+    "-": [
+     1,
+     49.39
+    ],
     "RVD NOVA - CBO|120252512897230190": [
      1,
      176.8
@@ -2993,6 +3001,10 @@
   },
   "por_meio": {
    "2026-11-28": {
+    "-": [
+     1,
+     49.39
+    ],
     "RVD NOVA - CBO - 5 CRIATIVOS|120252512897260190": [
      1,
      176.8
@@ -3501,6 +3513,10 @@
   },
   "produtos": {
    "2026-11-28": {
+    "Aulão de Véspera": [
+     1,
+     49.39
+    ],
     "Meu Arrais-Amador": [
      2,
      353.6
