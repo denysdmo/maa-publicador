@@ -1,25 +1,25 @@
 {
- "atualizado": "2026-11-29T02:51-03:00",
- "seguidores": 21705,
+ "atualizado": "2026-11-29T06:01-03:00",
+ "seguidores": 21707,
  "publicacoes": 149,
  "por_formato": {
   "carrossel": {
    "posts": 41,
-   "alcance": 597.8,
+   "alcance": 598.0,
    "salvos": 5.9,
    "compart": 3.9,
-   "engaj": 3.6
+   "engaj": 3.5
   },
   "post": {
    "posts": 18,
-   "alcance": 2417.4,
+   "alcance": 2417.7,
    "salvos": 30.6,
    "compart": 28.9,
    "engaj": 4.9
   },
   "reel": {
    "posts": 91,
-   "alcance": 9394.2,
+   "alcance": 9394.9,
    "salvos": 77.6,
    "compart": 136.4,
    "engaj": 5.6
@@ -28,15 +28,15 @@
  "por_dia": {
   "seg": {
    "posts": 28,
-   "alcance": 20317.1
+   "alcance": 20317.5
   },
   "ter": {
    "posts": 22,
-   "alcance": 1997.6
+   "alcance": 1998.3
   },
   "qua": {
    "posts": 22,
-   "alcance": 5793.9
+   "alcance": 5794.1
   },
   "qui": {
    "posts": 24,
@@ -44,11 +44,11 @@
   },
   "sex": {
    "posts": 33,
-   "alcance": 2341.0
+   "alcance": 2342.2
   },
   "sáb": {
    "posts": 10,
-   "alcance": 775.7
+   "alcance": 775.9
   },
   "dom": {
    "posts": 11,
@@ -66,11 +66,11 @@
   },
   "12": {
    "posts": 19,
-   "alcance": 1031.2
+   "alcance": 1031.7
   },
   "13": {
    "posts": 49,
-   "alcance": 15226.9
+   "alcance": 15228.1
   },
   "14": {
    "posts": 14,
@@ -98,7 +98,7 @@
   },
   "20": {
    "posts": 6,
-   "alcance": 1562.3
+   "alcance": 1563.5
   },
   "21": {
    "posts": 1,
@@ -127,8 +127,8 @@
    "link": "https://www.instagram.com/reel/DfzvObpJGtM/",
    "reach": 84856,
    "saved": 969,
-   "shares": 1145,
-   "taxa_engaj": 9.92
+   "shares": 1146,
+   "taxa_engaj": 9.93
   },
   {
    "data": "2026-08-05",
@@ -185,7 +185,7 @@
    "formato": "reel",
    "legenda": "Tanque de 90 litros, motor que gasta 15 litros por hora. Quantas horas de IDA você pode planejar? A maioria responde 6 e erra.  Na náutica de esporte e recreio ",
    "link": "https://www.instagram.com/reel/DgIY7jThxS4/",
-   "reach": 14071,
+   "reach": 14087,
    "saved": 109,
    "shares": 246,
    "taxa_engaj": 9.9
@@ -249,18 +249,18 @@
    "link": "https://www.instagram.com/reel/DgNfE1uJqqA/",
    "reach": 4283,
    "saved": 76,
-   "shares": 80,
-   "taxa_engaj": 13.8
+   "shares": 81,
+   "taxa_engaj": 13.88
   },
   {
    "data": "2026-10-12",
    "formato": "reel",
    "legenda": "🌦️ Saber identificar as nuvens pode fazer a diferença na sua navegação e na prova de Arrais-Amador! 🚤 Aprenda meteorologia náutica com o Meu Arrais-Amador. Aces",
    "link": "https://www.instagram.com/reel/DeaXab_uApx/",
-   "reach": 4025,
+   "reach": 4032,
    "saved": 40,
    "shares": 99,
-   "taxa_engaj": 12.65
+   "taxa_engaj": 12.62
   },
   {
    "data": "2026-04-01",
@@ -297,10 +297,10 @@
    "formato": "carrossel",
    "legenda": "O través fica a quantos graus da proa? Essa é a pergunta que derruba gente boa na prova de Arrais-Amador.  Proa é 000°. A marcação relativa cresce no sentido ho",
    "link": "https://www.instagram.com/p/DgFp_qNn8SS/",
-   "reach": 1775,
+   "reach": 1777,
    "saved": 44,
    "shares": 22,
-   "taxa_engaj": 11.38
+   "taxa_engaj": 11.37
   },
   {
    "data": "2026-08-07",
@@ -314,23 +314,38 @@
   }
  ],
  "stories_medias": {
-  "alcance": 96.0,
+  "alcance": 96.3,
   "respostas": 0.3,
   "saidas": 13.5
  },
  "conta": [
   {
+   "data": "2026-11-29",
+   "views": 208,
+   "reach": 147,
+   "profile_views": 3,
+   "website_clicks": 1,
+   "accounts_engaged": 2,
+   "total_interactions": 2,
+   "likes": 2,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "replies": 0,
+   "follows_and_unfollows": ""
+  },
+  {
    "data": "2026-11-28",
-   "follower_count": "",
-   "views": 19865,
-   "reach": 12955,
+   "follower_count": 0,
+   "views": 20180,
+   "reach": 13118,
    "profile_views": 120,
    "website_clicks": 12,
-   "accounts_engaged": 533,
-   "total_interactions": 781,
-   "likes": 516,
+   "accounts_engaged": 543,
+   "total_interactions": 798,
+   "likes": 529,
    "comments": 12,
-   "shares": 88,
+   "shares": 90,
    "saves": 61,
    "replies": 0,
    "follows_and_unfollows": ""
@@ -785,7 +800,7 @@
   },
   {
    "data": "2026-10-30",
-   "follower_count": 25,
+   "follower_count": "25",
    "views": "4885",
    "reach": "3023",
    "profile_views": "23",
