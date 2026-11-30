@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-30T13:34-03:00",
+ "atualizado": "2026-11-30T16:41-03:00",
  "vturb": {
   "status": "ok",
   "players": [
@@ -27,8 +27,8 @@
   "dias": [
    {
     "data": "2026-11-30",
-    "plays": 16,
-    "views": 33,
+    "plays": 20,
+    "views": 46,
     "finalizados": 0,
     "cliques": 0,
     "acima_pitch": 0,
@@ -85,7 +85,7 @@
     "views": 187,
     "finalizados": 0,
     "cliques": 7,
-    "acima_pitch": 5,
+    "acima_pitch": 4,
     "conversoes": 3
    },
    {
@@ -94,7 +94,7 @@
     "views": 161,
     "finalizados": 1,
     "cliques": 8,
-    "acima_pitch": 11,
+    "acima_pitch": 7,
     "conversoes": 1
    },
    {
@@ -103,7 +103,7 @@
     "views": 235,
     "finalizados": 5,
     "cliques": 6,
-    "acima_pitch": 13,
+    "acima_pitch": 11,
     "conversoes": 3
    },
    {
@@ -112,7 +112,7 @@
     "views": 173,
     "finalizados": 4,
     "cliques": 10,
-    "acima_pitch": 14,
+    "acima_pitch": 8,
     "conversoes": 6
    },
    {
@@ -139,7 +139,7 @@
     "views": 131,
     "finalizados": 5,
     "cliques": 4,
-    "acima_pitch": 9,
+    "acima_pitch": 8,
     "conversoes": 1
    },
    {
@@ -166,7 +166,7 @@
     "views": 147,
     "finalizados": 5,
     "cliques": 2,
-    "acima_pitch": 14,
+    "acima_pitch": 12,
     "conversoes": 1
    },
    {
@@ -175,7 +175,7 @@
     "views": 83,
     "finalizados": 6,
     "cliques": 5,
-    "acima_pitch": 16,
+    "acima_pitch": 14,
     "conversoes": 2
    },
    {
@@ -193,7 +193,7 @@
     "views": 57,
     "finalizados": 7,
     "cliques": 6,
-    "acima_pitch": 12,
+    "acima_pitch": 11,
     "conversoes": 2
    },
    {
@@ -238,7 +238,7 @@
     "views": 68,
     "finalizados": 0,
     "cliques": 3,
-    "acima_pitch": 4,
+    "acima_pitch": 3,
     "conversoes": 3
    },
    {
@@ -256,7 +256,7 @@
     "views": 41,
     "finalizados": 0,
     "cliques": 1,
-    "acima_pitch": 3,
+    "acima_pitch": 2,
     "conversoes": 0
    },
    {
@@ -265,7 +265,7 @@
     "views": 38,
     "finalizados": 2,
     "cliques": 6,
-    "acima_pitch": 7,
+    "acima_pitch": 5,
     "conversoes": 1
    },
    {
@@ -283,7 +283,7 @@
     "views": 23,
     "finalizados": 1,
     "cliques": 5,
-    "acima_pitch": 9,
+    "acima_pitch": 8,
     "conversoes": 1
    },
    {
@@ -292,7 +292,7 @@
     "views": 29,
     "finalizados": 0,
     "cliques": 3,
-    "acima_pitch": 4,
+    "acima_pitch": 3,
     "conversoes": 0
    },
    {
@@ -301,7 +301,7 @@
     "views": 11,
     "finalizados": 0,
     "cliques": 2,
-    "acima_pitch": 2,
+    "acima_pitch": 1,
     "conversoes": 0
    },
    {
@@ -310,7 +310,7 @@
     "views": 15,
     "finalizados": 0,
     "cliques": 3,
-    "acima_pitch": 5,
+    "acima_pitch": 4,
     "conversoes": 0
    },
    {
@@ -337,7 +337,7 @@
     "views": 9,
     "finalizados": 0,
     "cliques": 0,
-    "acima_pitch": 2,
+    "acima_pitch": 1,
     "conversoes": 0
    },
    {
@@ -346,7 +346,7 @@
     "views": 13,
     "finalizados": 0,
     "cliques": 1,
-    "acima_pitch": 2,
+    "acima_pitch": 1,
     "conversoes": 0
    },
    {
@@ -983,15 +983,15 @@
      0,
      0
     ],
-    "instagram": [
-     13,
-     0,
-     0
-    ],
     "fb": [
      15,
      2,
      1
+    ],
+    "instagram": [
+     13,
+     0,
+     0
     ]
    },
    "2026-11-28": {
@@ -1017,13 +1017,13 @@
      0,
      0
     ],
-    "fb": [
-     28,
+    "instagram": [
+     14,
      1,
      0
     ],
-    "instagram": [
-     14,
+    "fb": [
+     28,
      1,
      0
     ]
@@ -1035,12 +1035,12 @@
      0
     ],
     "fb": [
-     8,
+     9,
      0,
      0
     ],
     "instagram": [
-     8,
+     11,
      0,
      0
     ]
@@ -1048,33 +1048,33 @@
   },
   "janelas": {
    "1": {
-    "tempo_medio_s": 27,
-    "retencao": 3.3,
+    "tempo_medio_s": 22,
+    "retencao": 2.6,
     "minutos": 7
    },
    "3": {
-    "tempo_medio_s": 95,
-    "retencao": 11.6,
+    "tempo_medio_s": 91,
+    "retencao": 11.2,
     "minutos": 162
    },
    "7": {
-    "tempo_medio_s": 92,
-    "retencao": 9.9,
+    "tempo_medio_s": 90,
+    "retencao": 9.8,
     "minutos": 507
    },
    "14": {
-    "tempo_medio_s": 137,
+    "tempo_medio_s": 136,
     "retencao": 13.1,
     "minutos": 2042
    },
    "30": {
-    "tempo_medio_s": 196,
+    "tempo_medio_s": 195,
     "retencao": 18.0,
     "minutos": 5064
    },
    "90": {
-    "tempo_medio_s": 201,
-    "retencao": 18.4,
+    "tempo_medio_s": 200,
+    "retencao": 18.3,
     "minutos": 5343
    }
   },
@@ -1303,15 +1303,15 @@
  },
  "kiwify": {
   "status": "ok",
-  "vendas_lidas": 284,
+  "vendas_lidas": 286,
   "dias": [
    {
     "data": "2026-11-30",
-    "vendas": 1,
-    "bruto": 244.49,
-    "liquido": 176.8,
-    "ig_vendas": 0,
-    "ig_liquido": 0.0,
+    "vendas": 3,
+    "bruto": 468.49,
+    "liquido": 378.17,
+    "ig_vendas": 2,
+    "ig_liquido": 201.37,
     "pendentes": 0,
     "devolvidas": 0,
     "recusadas": 0
@@ -2089,6 +2089,10 @@
   ],
   "por_origem": {
    "2026-11-30": {
+    "instagram": [
+     2,
+     201.37
+    ],
     "fb": [
      1,
      176.8
@@ -2569,6 +2573,10 @@
   },
   "por_campanha": {
    "2026-11-30": {
+    "organico": [
+     2,
+     201.37
+    ],
     "TESTE RVD NOVA - CBO - 5 Criativos|120252555160700190": [
      1,
      176.8
@@ -3057,6 +3065,10 @@
   },
   "por_meio": {
    "2026-11-30": {
+    "bio": [
+     2,
+     201.37
+    ],
     "Criativo 3|120252555161770190": [
      1,
      176.8
@@ -3573,9 +3585,13 @@
   },
   "produtos": {
    "2026-11-30": {
-    "Meu Arrais-Amador": [
+    "314 Questões Essenciais para Revisão -  Arrais-Amador e Motonauta": [
      1,
-     176.8
+     24.57
+    ],
+    "Meu Arrais-Amador": [
+     2,
+     353.6
     ]
    },
    "2026-11-29": {
