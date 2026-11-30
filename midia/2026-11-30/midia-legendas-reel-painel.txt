@@ -6,4 +6,4 @@ Macete: se der, desligue a energia. Desenergizou, virou Classe A.
 
 A: sólidos que deixam resíduo. B: líquidos, gases e graxas. C: eletricidade ligada.
 
-Toca no link da bio pra ser aprovado.
+Toque no link da bio pra ser aprovado.
