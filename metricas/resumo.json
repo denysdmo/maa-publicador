@@ -1,58 +1,58 @@
 {
- "atualizado": "2026-11-30T19:51-03:00",
- "seguidores": 21885,
+ "atualizado": "2026-11-30T23:02-03:00",
+ "seguidores": 21916,
  "publicacoes": 151,
  "por_formato": {
   "carrossel": {
    "posts": 42,
-   "alcance": 611.8,
-   "salvos": 6.3,
+   "alcance": 616.6,
+   "salvos": 6.4,
    "compart": 4.0,
    "engaj": 3.7
   },
   "post": {
    "posts": 18,
-   "alcance": 2422.5,
+   "alcance": 2423.3,
    "salvos": 30.6,
    "compart": 28.9,
    "engaj": 4.9
   },
   "reel": {
    "posts": 92,
-   "alcance": 9386.3,
-   "salvos": 78.1,
-   "compart": 136.1,
-   "engaj": 5.6
+   "alcance": 9410.8,
+   "salvos": 78.3,
+   "compart": 136.7,
+   "engaj": 5.7
   }
  },
  "por_dia": {
   "seg": {
    "posts": 30,
-   "alcance": 19143.3
+   "alcance": 19202.2
   },
   "ter": {
    "posts": 22,
-   "alcance": 2055.6
+   "alcance": 2069.0
   },
   "qua": {
    "posts": 22,
-   "alcance": 5798.4
+   "alcance": 5798.9
   },
   "qui": {
    "posts": 24,
-   "alcance": 3731.8
+   "alcance": 3738.4
   },
   "sex": {
    "posts": 33,
-   "alcance": 2399.4
+   "alcance": 2406.5
   },
   "sáb": {
    "posts": 10,
-   "alcance": 780.1
+   "alcance": 780.5
   },
   "dom": {
    "posts": 11,
-   "alcance": 837.2
+   "alcance": 837.5
   }
  },
  "por_hora": {
@@ -66,11 +66,11 @@
   },
   "12": {
    "posts": 19,
-   "alcance": 1079.9
+   "alcance": 1086.2
   },
   "13": {
    "posts": 50,
-   "alcance": 15087.1
+   "alcance": 15130.8
   },
   "14": {
    "posts": 14,
@@ -86,11 +86,11 @@
   },
   "17": {
    "posts": 5,
-   "alcance": 7107.0
+   "alcance": 7138.0
   },
   "18": {
    "posts": 9,
-   "alcance": 952.8
+   "alcance": 953.9
   },
   "19": {
    "posts": 18,
@@ -98,7 +98,7 @@
   },
   "20": {
    "posts": 6,
-   "alcance": 1568.0
+   "alcance": 1568.3
   },
   "21": {
    "posts": 1,
@@ -125,10 +125,10 @@
    "formato": "reel",
    "legenda": "Boia preta e amarela com dois cones no alto: por qual lado você passa? É a boia cardinal, e o nome dela já dá a resposta.  Cardinal Norte: passe pelo norte dela",
    "link": "https://www.instagram.com/reel/DfzvObpJGtM/",
-   "reach": 86539,
-   "saved": 993,
-   "shares": 1171,
-   "taxa_engaj": 9.94
+   "reach": 86962,
+   "saved": 995,
+   "shares": 1177,
+   "taxa_engaj": 9.93
   },
   {
    "data": "2026-08-05",
@@ -155,10 +155,10 @@
    "formato": "reel",
    "legenda": "Quem tem a preferência no canal?  A preferência entre embarcações é pegadinha clássica no exame de Arrais-Amador - e derruba muita gente.  Quer parar de cair ne",
    "link": "https://www.instagram.com/reel/DfiKlR1OSy9/",
-   "reach": 31774,
-   "saved": 289,
+   "reach": 31842,
+   "saved": 290,
    "shares": 567,
-   "taxa_engaj": 10.58
+   "taxa_engaj": 10.57
   },
   {
    "data": "2026-07-08",
@@ -185,10 +185,10 @@
    "formato": "reel",
    "legenda": "Tanque de 90 litros, motor que gasta 15 litros por hora. Quantas horas de IDA você pode planejar? A maioria responde 6 e erra.  Na náutica de esporte e recreio ",
    "link": "https://www.instagram.com/reel/DgIY7jThxS4/",
-   "reach": 15284,
-   "saved": 120,
-   "shares": 253,
-   "taxa_engaj": 9.67
+   "reach": 15569,
+   "saved": 121,
+   "shares": 258,
+   "taxa_engaj": 9.65
   },
   {
    "data": "2026-10-09",
@@ -205,8 +205,8 @@
    "formato": "reel",
    "legenda": "Você dá ré, com o leme a meio, e a popa foge sozinha para um lado. Para qual? São os efeitos do hélice, e eles caem na prova.  1. O jato no leme: o hélice empur",
    "link": "https://www.instagram.com/reel/Df7dj0RR1je/",
-   "reach": 13312,
-   "saved": 109,
+   "reach": 13377,
+   "saved": 110,
    "shares": 118,
    "taxa_engaj": 7.05
   }
@@ -247,20 +247,10 @@
    "formato": "reel",
    "legenda": "A carta náutica diz 1,5 metro de profundidade. Seu calado é 2 metros. Você encalha? Depende da maré — e maré cai na prova de Arrais-Amador.  Aula rápida do Meu ",
    "link": "https://www.instagram.com/reel/DgNfE1uJqqA/",
-   "reach": 4704,
+   "reach": 4744,
    "saved": 89,
-   "shares": 83,
-   "taxa_engaj": 13.81
-  },
-  {
-   "data": "2026-11-30",
-   "formato": "carrossel",
-   "legenda": "Qual nó faz uma alça que não corre? É o lais de guia, o rei dos nós, e ele cai na prova de Arrais-Amador.  Lais de guia: alça fixa, que não aperta sob carga. Vo",
-   "link": "https://www.instagram.com/p/DgYN21eIUoj/",
-   "reach": 296,
-   "saved": 10,
-   "shares": 4,
-   "taxa_engaj": 13.01
+   "shares": 85,
+   "taxa_engaj": 13.87
   },
   {
    "data": "2026-10-12",
@@ -307,31 +297,41 @@
    "formato": "carrossel",
    "legenda": "O través fica a quantos graus da proa? Essa é a pergunta que derruba gente boa na prova de Arrais-Amador.  Proa é 000°. A marcação relativa cresce no sentido ho",
    "link": "https://www.instagram.com/p/DgFp_qNn8SS/",
-   "reach": 1980,
-   "saved": 49,
+   "reach": 2001,
+   "saved": 50,
    "shares": 25,
-   "taxa_engaj": 11.44
+   "taxa_engaj": 11.52
+  },
+  {
+   "data": "2026-11-30",
+   "formato": "carrossel",
+   "legenda": "Qual nó faz uma alça que não corre? É o lais de guia, o rei dos nós, e ele cai na prova de Arrais-Amador.  Lais de guia: alça fixa, que não aperta sob carga. Vo",
+   "link": "https://www.instagram.com/p/DgYN21eIUoj/",
+   "reach": 383,
+   "saved": 10,
+   "shares": 4,
+   "taxa_engaj": 11.1
   }
  ],
  "stories_medias": {
-  "alcance": 98.4,
+  "alcance": 100.6,
   "respostas": 0.3,
-  "saidas": 13.9
+  "saidas": 14.2
  },
  "conta": [
   {
    "data": "2026-11-30",
    "follower_count": "",
-   "views": 14924,
-   "reach": 8917,
-   "profile_views": 100,
-   "website_clicks": 10,
-   "accounts_engaged": 453,
-   "total_interactions": 680,
-   "likes": 442,
-   "comments": 2,
-   "shares": 68,
-   "saves": 89,
+   "views": 20063,
+   "reach": 11604,
+   "profile_views": 132,
+   "website_clicks": 15,
+   "accounts_engaged": 627,
+   "total_interactions": 1044,
+   "likes": 657,
+   "comments": 4,
+   "shares": 124,
+   "saves": 116,
    "replies": 0,
    "follows_and_unfollows": ""
   },
