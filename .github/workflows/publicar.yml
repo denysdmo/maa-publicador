@@ -30,6 +30,7 @@ jobs:
         env:
           IG_TOKEN: ${{ secrets.IG_TOKEN }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          BUFFER_TOKEN: ${{ secrets.BUFFER_TOKEN }}
           TZ: America/Sao_Paulo
         run: python publicador.py | tee saida.txt
       - name: Coleta métricas do Instagram (no máximo a cada 3 h)

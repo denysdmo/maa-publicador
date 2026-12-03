@@ -73,6 +73,15 @@ def main():
             ultima = saida[-1] if saida else ""
             if r.returncode == 0:
                 l["status"], l["resultado"] = "publicado", ultima.replace("publicado:", "").strip()
+                if l["tipo"].strip() == "reel" and os.environ.get("BUFFER_TOKEN"):  # 03/12: reel também no TikTok e YouTube Shorts
+                    try:
+                        b = [sys.executable, "-I", os.path.join(AQUI, "buffer.py"), caminho(l["arquivos"].split("|")[0])]
+                        if l.get("legenda", "").strip():
+                            b += ["--legenda", caminho(l["legenda"])]
+                        rb = subprocess.run(b, capture_output=True, text=True, encoding="utf-8", errors="replace", timeout=900)
+                        print((rb.stdout + rb.stderr).strip())
+                    except Exception as e:  # o Instagram já saiu; falha aqui não muda nada na fila
+                        print(f"buffer: falhou: {e}")
                 if NUVEM:  # repositório público: apaga a mídia já postada
                     for a in l["arquivos"].split("|"):
                         try:
