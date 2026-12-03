@@ -1,58 +1,58 @@
 {
- "atualizado": "2026-12-02T18:53-03:00",
- "seguidores": 22110,
+ "atualizado": "2026-12-02T22:01-03:00",
+ "seguidores": 22131,
  "publicacoes": 153,
  "por_formato": {
   "carrossel": {
    "posts": 42,
-   "alcance": 639.0,
+   "alcance": 641.2,
    "salvos": 6.6,
-   "compart": 4.2,
+   "compart": 4.3,
    "engaj": 3.7
   },
   "post": {
    "posts": 19,
-   "alcance": 2307.2,
+   "alcance": 2309.8,
    "salvos": 29.1,
-   "compart": 27.4,
-   "engaj": 4.7
+   "compart": 27.5,
+   "engaj": 4.8
   },
   "reel": {
    "posts": 93,
-   "alcance": 9431.0,
-   "salvos": 78.5,
-   "compart": 136.5,
+   "alcance": 9436.8,
+   "salvos": 78.6,
+   "compart": 136.6,
    "engaj": 5.7
   }
  },
  "por_dia": {
   "seg": {
    "posts": 30,
-   "alcance": 19346.2
+   "alcance": 19351.0
   },
   "ter": {
    "posts": 23,
-   "alcance": 2198.3
+   "alcance": 2207.9
   },
   "qua": {
    "posts": 23,
-   "alcance": 5557.9
+   "alcance": 5560.2
   },
   "qui": {
    "posts": 24,
-   "alcance": 3792.6
+   "alcance": 3798.0
   },
   "sex": {
    "posts": 33,
-   "alcance": 2449.4
+   "alcance": 2453.3
   },
   "sáb": {
    "posts": 10,
-   "alcance": 787.0
+   "alcance": 787.6
   },
   "dom": {
    "posts": 11,
-   "alcance": 841.0
+   "alcance": 841.3
   }
  },
  "por_hora": {
@@ -66,19 +66,19 @@
   },
   "12": {
    "posts": 19,
-   "alcance": 1128.2
+   "alcance": 1133.2
   },
   "13": {
    "posts": 51,
-   "alcance": 14967.8
+   "alcance": 14977.3
   },
   "14": {
    "posts": 14,
-   "alcance": 1848.6
+   "alcance": 1848.7
   },
   "15": {
    "posts": 10,
-   "alcance": 1448.6
+   "alcance": 1455.8
   },
   "16": {
    "posts": 8,
@@ -86,19 +86,19 @@
   },
   "17": {
    "posts": 5,
-   "alcance": 7266.4
+   "alcance": 7269.4
   },
   "18": {
    "posts": 9,
-   "alcance": 960.2
+   "alcance": 960.6
   },
   "19": {
    "posts": 18,
-   "alcance": 3043.6
+   "alcance": 3043.9
   },
   "20": {
    "posts": 6,
-   "alcance": 1577.7
+   "alcance": 1578.7
   },
   "21": {
    "posts": 1,
@@ -125,10 +125,10 @@
    "formato": "reel",
    "legenda": "Boia preta e amarela com dois cones no alto: por qual lado você passa? É a boia cardinal, e o nome dela já dá a resposta.  Cardinal Norte: passe pelo norte dela",
    "link": "https://www.instagram.com/reel/DfzvObpJGtM/",
-   "reach": 88268,
-   "saved": 1013,
-   "shares": 1184,
-   "taxa_engaj": 9.9
+   "reach": 88288,
+   "saved": 1016,
+   "shares": 1187,
+   "taxa_engaj": 9.92
   },
   {
    "data": "2026-08-05",
@@ -155,7 +155,7 @@
    "formato": "reel",
    "legenda": "Quem tem a preferência no canal?  A preferência entre embarcações é pegadinha clássica no exame de Arrais-Amador - e derruba muita gente.  Quer parar de cair ne",
    "link": "https://www.instagram.com/reel/DfiKlR1OSy9/",
-   "reach": 32310,
+   "reach": 32320,
    "saved": 291,
    "shares": 576,
    "taxa_engaj": 10.56
@@ -175,10 +175,10 @@
    "formato": "reel",
    "legenda": "Tanque de 90 litros, motor que gasta 15 litros por hora. Quantas horas de IDA você pode planejar? A maioria responde 6 e erra.  Na náutica de esporte e recreio ",
    "link": "https://www.instagram.com/reel/DgIY7jThxS4/",
-   "reach": 16703,
+   "reach": 16840,
    "saved": 130,
-   "shares": 279,
-   "taxa_engaj": 9.74
+   "shares": 280,
+   "taxa_engaj": 9.72
   },
   {
    "data": "2026-08-21",
@@ -195,17 +195,17 @@
    "formato": "reel",
    "legenda": "🚤 Você conhece esses sinais de navegação fluvial? Eles podem fazer a diferença na sua prova!  Estude com método e prepare-se para passar de primeira! ⚓  👉 Acess",
    "link": "https://www.instagram.com/reel/DeSlfIkmzNn/",
-   "reach": 14331,
+   "reach": 14334,
    "saved": 133,
    "shares": 231,
-   "taxa_engaj": 9.95
+   "taxa_engaj": 9.96
   },
   {
    "data": "2026-11-19",
    "formato": "reel",
    "legenda": "Você dá ré, com o leme a meio, e a popa foge sozinha para um lado. Para qual? São os efeitos do hélice, e eles caem na prova.  1. O jato no leme: o hélice empur",
    "link": "https://www.instagram.com/reel/Df7dj0RR1je/",
-   "reach": 13773,
+   "reach": 13810,
    "saved": 112,
    "shares": 119,
    "taxa_engaj": 6.97
@@ -247,10 +247,10 @@
    "formato": "reel",
    "legenda": "A carta náutica diz 1,5 metro de profundidade. Seu calado é 2 metros. Você encalha? Depende da maré — e maré cai na prova de Arrais-Amador.  Aula rápida do Meu ",
    "link": "https://www.instagram.com/reel/DgNfE1uJqqA/",
-   "reach": 5279,
+   "reach": 5318,
    "saved": 92,
    "shares": 91,
-   "taxa_engaj": 13.15
+   "taxa_engaj": 13.12
   },
   {
    "data": "2026-10-12",
@@ -297,10 +297,10 @@
    "formato": "carrossel",
    "legenda": "O través fica a quantos graus da proa? Essa é a pergunta que derruba gente boa na prova de Arrais-Amador.  Proa é 000°. A marcação relativa cresce no sentido ho",
    "link": "https://www.instagram.com/p/DgFp_qNn8SS/",
-   "reach": 2216,
-   "saved": 54,
-   "shares": 26,
-   "taxa_engaj": 11.24
+   "reach": 2243,
+   "saved": 55,
+   "shares": 27,
+   "taxa_engaj": 11.35
   },
   {
    "data": "2026-08-07",
@@ -314,24 +314,24 @@
   }
  ],
  "stories_medias": {
-  "alcance": 104.6,
+  "alcance": 104.9,
   "respostas": 0.3,
-  "saidas": 14.9
+  "saidas": 15.0
  },
  "conta": [
   {
    "data": "2026-12-02",
    "follower_count": "",
-   "views": 12311,
-   "reach": 7609,
-   "profile_views": 83,
-   "website_clicks": 13,
-   "accounts_engaged": 264,
-   "total_interactions": 430,
-   "likes": 294,
+   "views": 16093,
+   "reach": 9659,
+   "profile_views": 107,
+   "website_clicks": 14,
+   "accounts_engaged": 344,
+   "total_interactions": 555,
+   "likes": 376,
    "comments": 5,
-   "shares": 42,
-   "saves": 30,
+   "shares": 56,
+   "saves": 44,
    "replies": 2,
    "follows_and_unfollows": ""
   },
