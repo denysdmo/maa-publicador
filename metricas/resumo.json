@@ -1,11 +1,11 @@
 {
- "atualizado": "2026-12-05T03:31-03:00",
- "seguidores": 22310,
+ "atualizado": "2026-12-05T06:41-03:00",
+ "seguidores": 22316,
  "publicacoes": 155,
  "por_formato": {
   "carrossel": {
    "posts": 43,
-   "alcance": 655.0,
+   "alcance": 656.7,
    "salvos": 6.9,
    "compart": 4.4,
    "engaj": 3.7
@@ -19,7 +19,7 @@
   },
   "reel": {
    "posts": 95,
-   "alcance": 9340.4,
+   "alcance": 9342.7,
    "salvos": 78.0,
    "compart": 135.5,
    "engaj": 5.7
@@ -28,11 +28,11 @@
  "por_dia": {
   "seg": {
    "posts": 30,
-   "alcance": 19440.2
+   "alcance": 19441.3
   },
   "ter": {
    "posts": 23,
-   "alcance": 2309.0
+   "alcance": 2311.5
   },
   "qua": {
    "posts": 23,
@@ -40,11 +40,11 @@
   },
   "qui": {
    "posts": 25,
-   "alcance": 3691.6
+   "alcance": 3693.3
   },
   "sex": {
    "posts": 35,
-   "alcance": 2447.7
+   "alcance": 2452.0
   },
   "sáb": {
    "posts": 10,
@@ -58,7 +58,7 @@
  "por_hora": {
   "08": {
    "posts": 1,
-   "alcance": 518.0
+   "alcance": 533.0
   },
   "09": {
    "posts": 1,
@@ -70,11 +70,11 @@
   },
   "12": {
    "posts": 19,
-   "alcance": 1167.7
+   "alcance": 1170.6
   },
   "13": {
    "posts": 53,
-   "alcance": 14565.5
+   "alcance": 14568.6
   },
   "14": {
    "posts": 14,
@@ -82,7 +82,7 @@
   },
   "15": {
    "posts": 10,
-   "alcance": 1559.5
+   "alcance": 1563.9
   },
   "16": {
    "posts": 8,
@@ -90,7 +90,7 @@
   },
   "17": {
    "posts": 5,
-   "alcance": 7380.6
+   "alcance": 7381.2
   },
   "18": {
    "posts": 9,
@@ -179,10 +179,10 @@
    "formato": "reel",
    "legenda": "Tanque de 90 litros, motor que gasta 15 litros por hora. Quantas horas de IDA você pode planejar? A maioria responde 6 e erra.  Na náutica de esporte e recreio ",
    "link": "https://www.instagram.com/reel/DgIY7jThxS4/",
-   "reach": 18082,
+   "reach": 18096,
    "saved": 144,
    "shares": 305,
-   "taxa_engaj": 9.86
+   "taxa_engaj": 9.85
   },
   {
    "data": "2026-08-21",
@@ -301,10 +301,10 @@
    "formato": "carrossel",
    "legenda": "O través fica a quantos graus da proa? Essa é a pergunta que derruba gente boa na prova de Arrais-Amador.  Proa é 000°. A marcação relativa cresce no sentido ho",
    "link": "https://www.instagram.com/p/DgFp_qNn8SS/",
-   "reach": 2431,
+   "reach": 2444,
    "saved": 58,
    "shares": 28,
-   "taxa_engaj": 11.04
+   "taxa_engaj": 10.99
   },
   {
    "data": "2026-08-07",
@@ -324,18 +324,33 @@
  },
  "conta": [
   {
+   "data": "2026-12-05",
+   "views": 459,
+   "reach": 344,
+   "profile_views": 0,
+   "website_clicks": 0,
+   "accounts_engaged": 10,
+   "total_interactions": 10,
+   "likes": 9,
+   "comments": 0,
+   "shares": 0,
+   "saves": 1,
+   "replies": 0,
+   "follows_and_unfollows": ""
+  },
+  {
    "data": "2026-12-04",
-   "follower_count": "",
-   "views": 19620,
-   "reach": 11115,
+   "follower_count": 0,
+   "views": 19764,
+   "reach": 11195,
    "profile_views": 93,
    "website_clicks": 12,
-   "accounts_engaged": 540,
-   "total_interactions": 834,
-   "likes": 557,
+   "accounts_engaged": 550,
+   "total_interactions": 843,
+   "likes": 564,
    "comments": 2,
    "shares": 93,
-   "saves": 74,
+   "saves": 76,
    "replies": 2,
    "follows_and_unfollows": ""
   },
@@ -789,7 +804,7 @@
   },
   {
    "data": "2026-11-05",
-   "follower_count": 22,
+   "follower_count": "22",
    "views": "8581",
    "reach": "5347",
    "profile_views": "60",
