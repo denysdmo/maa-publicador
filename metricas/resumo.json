@@ -1,50 +1,50 @@
 {
- "atualizado": "2026-12-06T04:52-03:00",
- "seguidores": 22393,
+ "atualizado": "2026-12-06T08:01-03:00",
+ "seguidores": 22398,
  "publicacoes": 155,
  "por_formato": {
   "carrossel": {
    "posts": 43,
-   "alcance": 669.7,
+   "alcance": 670.7,
    "salvos": 7.1,
    "compart": 4.5,
    "engaj": 3.7
   },
   "post": {
    "posts": 19,
-   "alcance": 2324.2,
+   "alcance": 2324.3,
    "salvos": 29.1,
    "compart": 27.5,
    "engaj": 4.7
   },
   "reel": {
    "posts": 95,
-   "alcance": 9379.6,
+   "alcance": 9382.1,
    "salvos": 78.4,
-   "compart": 135.9,
+   "compart": 136.0,
    "engaj": 5.7
   }
  },
  "por_dia": {
   "seg": {
    "posts": 30,
-   "alcance": 19465.9
+   "alcance": 19469.8
   },
   "ter": {
    "posts": 23,
-   "alcance": 2351.7
+   "alcance": 2354.4
   },
   "qua": {
    "posts": 23,
-   "alcance": 5573.4
+   "alcance": 5573.5
   },
   "qui": {
    "posts": 25,
-   "alcance": 3712.6
+   "alcance": 3713.8
   },
   "sex": {
    "posts": 35,
-   "alcance": 2505.8
+   "alcance": 2507.8
   },
   "sáb": {
    "posts": 10,
@@ -58,7 +58,7 @@
  "por_hora": {
   "08": {
    "posts": 1,
-   "alcance": 661.0
+   "alcance": 665.0
   },
   "09": {
    "posts": 1,
@@ -70,11 +70,11 @@
   },
   "12": {
    "posts": 19,
-   "alcance": 1191.6
+   "alcance": 1193.8
   },
   "13": {
    "posts": 53,
-   "alcance": 14625.9
+   "alcance": 14629.6
   },
   "14": {
    "posts": 14,
@@ -82,7 +82,7 @@
   },
   "15": {
    "posts": 10,
-   "alcance": 1598.8
+   "alcance": 1599.8
   },
   "16": {
    "posts": 8,
@@ -90,7 +90,7 @@
   },
   "17": {
    "posts": 5,
-   "alcance": 7397.6
+   "alcance": 7402.0
   },
   "18": {
    "posts": 9,
@@ -98,7 +98,7 @@
   },
   "19": {
    "posts": 18,
-   "alcance": 3059.1
+   "alcance": 3059.4
   },
   "20": {
    "posts": 6,
@@ -129,9 +129,9 @@
    "formato": "reel",
    "legenda": "Boia preta e amarela com dois cones no alto: por qual lado você passa? É a boia cardinal, e o nome dela já dá a resposta.  Cardinal Norte: passe pelo norte dela",
    "link": "https://www.instagram.com/reel/DfzvObpJGtM/",
-   "reach": 89891,
+   "reach": 89953,
    "saved": 1054,
-   "shares": 1245,
+   "shares": 1246,
    "taxa_engaj": 10.14
   },
   {
@@ -159,10 +159,10 @@
    "formato": "reel",
    "legenda": "Quem tem a preferência no canal?  A preferência entre embarcações é pegadinha clássica no exame de Arrais-Amador - e derruba muita gente.  Quer parar de cair ne",
    "link": "https://www.instagram.com/reel/DfiKlR1OSy9/",
-   "reach": 32838,
+   "reach": 32860,
    "saved": 295,
    "shares": 579,
-   "taxa_engaj": 10.5
+   "taxa_engaj": 10.49
   },
   {
    "data": "2026-07-08",
@@ -179,9 +179,9 @@
    "formato": "reel",
    "legenda": "Tanque de 90 litros, motor que gasta 15 litros por hora. Quantas horas de IDA você pode planejar? A maioria responde 6 e erra.  Na náutica de esporte e recreio ",
    "link": "https://www.instagram.com/reel/DgIY7jThxS4/",
-   "reach": 18654,
+   "reach": 18707,
    "saved": 147,
-   "shares": 310,
+   "shares": 311,
    "taxa_engaj": 9.79
   },
   {
@@ -199,7 +199,7 @@
    "formato": "reel",
    "legenda": "🚤 Você conhece esses sinais de navegação fluvial? Eles podem fazer a diferença na sua prova!  Estude com método e prepare-se para passar de primeira! ⚓  👉 Acess",
    "link": "https://www.instagram.com/reel/DeSlfIkmzNn/",
-   "reach": 14596,
+   "reach": 14601,
    "saved": 136,
    "shares": 235,
    "taxa_engaj": 9.97
@@ -311,10 +311,10 @@
    "formato": "carrossel",
    "legenda": "O través fica a quantos graus da proa? Essa é a pergunta que derruba gente boa na prova de Arrais-Amador.  Proa é 000°. A marcação relativa cresce no sentido ho",
    "link": "https://www.instagram.com/p/DgFp_qNn8SS/",
-   "reach": 2535,
+   "reach": 2545,
    "saved": 59,
    "shares": 29,
-   "taxa_engaj": 10.85
+   "taxa_engaj": 10.81
   }
  ],
  "stories_medias": {
@@ -324,15 +324,30 @@
  },
  "conta": [
   {
+   "data": "2026-12-06",
+   "views": 1207,
+   "reach": 1079,
+   "profile_views": 10,
+   "website_clicks": 1,
+   "accounts_engaged": 33,
+   "total_interactions": 40,
+   "likes": 28,
+   "comments": 0,
+   "shares": 5,
+   "saves": 2,
+   "replies": 0,
+   "follows_and_unfollows": ""
+  },
+  {
    "data": "2026-12-05",
-   "follower_count": "",
-   "views": 18493,
-   "reach": 11428,
+   "follower_count": 0,
+   "views": 18540,
+   "reach": 11466,
    "profile_views": 113,
    "website_clicks": 15,
    "accounts_engaged": 417,
-   "total_interactions": 627,
-   "likes": 439,
+   "total_interactions": 628,
+   "likes": 440,
    "comments": 0,
    "shares": 62,
    "saves": 53,
@@ -789,7 +804,7 @@
   },
   {
    "data": "2026-11-06",
-   "follower_count": 31,
+   "follower_count": "31",
    "views": "4892",
    "reach": "3360",
    "profile_views": "31",
