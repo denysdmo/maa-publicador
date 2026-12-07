@@ -1,64 +1,64 @@
 {
- "atualizado": "2026-12-07T15:31-03:00",
- "seguidores": 22507,
- "publicacoes": 156,
+ "atualizado": "2026-12-07T18:43-03:00",
+ "seguidores": 22536,
+ "publicacoes": 157,
  "por_formato": {
   "carrossel": {
-   "posts": 43,
-   "alcance": 686.4,
+   "posts": 44,
+   "alcance": 679.7,
    "salvos": 7.3,
-   "compart": 4.7,
-   "engaj": 3.7
+   "compart": 4.6,
+   "engaj": 3.8
   },
   "post": {
    "posts": 19,
-   "alcance": 2328.7,
+   "alcance": 2329.6,
    "salvos": 29.1,
    "compart": 27.5,
    "engaj": 4.7
   },
   "reel": {
    "posts": 96,
-   "alcance": 9347.6,
-   "salvos": 78.3,
-   "compart": 135.3,
+   "alcance": 9379.3,
+   "salvos": 78.6,
+   "compart": 135.7,
    "engaj": 5.8
   }
  },
  "por_dia": {
   "seg": {
-   "posts": 31,
-   "alcance": 18937.0
+   "posts": 32,
+   "alcance": 18437.1
   },
   "ter": {
    "posts": 23,
-   "alcance": 2422.4
+   "alcance": 2431.0
   },
   "qua": {
    "posts": 23,
-   "alcance": 5577.7
+   "alcance": 5578.7
   },
   "qui": {
    "posts": 25,
-   "alcance": 3738.9
+   "alcance": 3742.5
   },
   "sex": {
    "posts": 35,
-   "alcance": 2552.3
+   "alcance": 2557.8
   },
   "sáb": {
    "posts": 10,
-   "alcance": 794.8
+   "alcance": 795.0
   },
   "dom": {
    "posts": 11,
-   "alcance": 848.2
+   "alcance": 849.0
   }
  },
  "por_hora": {
   "08": {
    "posts": 1,
-   "alcance": 753.0
+   "alcance": 757.0
   },
   "09": {
    "posts": 1,
@@ -70,11 +70,11 @@
   },
   "12": {
    "posts": 19,
-   "alcance": 1221.9
+   "alcance": 1224.4
   },
   "13": {
    "posts": 54,
-   "alcance": 14456.5
+   "alcance": 14511.1
   },
   "14": {
    "posts": 14,
@@ -82,27 +82,27 @@
   },
   "15": {
    "posts": 10,
-   "alcance": 1650.3
+   "alcance": 1656.4
   },
   "16": {
    "posts": 8,
-   "alcance": 735.6
+   "alcance": 736.1
   },
   "17": {
-   "posts": 5,
-   "alcance": 7455.2
+   "posts": 6,
+   "alcance": 6269.3
   },
   "18": {
    "posts": 9,
-   "alcance": 966.2
+   "alcance": 966.8
   },
   "19": {
    "posts": 18,
-   "alcance": 3065.5
+   "alcance": 3067.0
   },
   "20": {
    "posts": 6,
-   "alcance": 1590.3
+   "alcance": 1592.8
   },
   "21": {
    "posts": 1,
@@ -129,10 +129,10 @@
    "formato": "reel",
    "legenda": "Boia preta e amarela com dois cones no alto: por qual lado você passa? É a boia cardinal, e o nome dela já dá a resposta.  Cardinal Norte: passe pelo norte dela",
    "link": "https://www.instagram.com/reel/DfzvObpJGtM/",
-   "reach": 90805,
-   "saved": 1073,
-   "shares": 1259,
-   "taxa_engaj": 10.19
+   "reach": 90928,
+   "saved": 1074,
+   "shares": 1260,
+   "taxa_engaj": 10.18
   },
   {
    "data": "2026-08-05",
@@ -179,10 +179,10 @@
    "formato": "reel",
    "legenda": "Tanque de 90 litros, motor que gasta 15 litros por hora. Quantas horas de IDA você pode planejar? A maioria responde 6 e erra.  Na náutica de esporte e recreio ",
    "link": "https://www.instagram.com/reel/DgIY7jThxS4/",
-   "reach": 19726,
+   "reach": 19850,
    "saved": 154,
    "shares": 316,
-   "taxa_engaj": 9.56
+   "taxa_engaj": 9.51
   },
   {
    "data": "2026-08-21",
@@ -199,20 +199,20 @@
    "formato": "reel",
    "legenda": "🚤 Você conhece esses sinais de navegação fluvial? Eles podem fazer a diferença na sua prova!  Estude com método e prepare-se para passar de primeira! ⚓  👉 Acess",
    "link": "https://www.instagram.com/reel/DeSlfIkmzNn/",
-   "reach": 14707,
+   "reach": 14734,
    "saved": 136,
    "shares": 235,
-   "taxa_engaj": 9.92
+   "taxa_engaj": 9.91
   },
   {
    "data": "2026-11-19",
    "formato": "reel",
    "legenda": "Você dá ré, com o leme a meio, e a popa foge sozinha para um lado. Para qual? São os efeitos do hélice, e eles caem na prova.  1. O jato no leme: o hélice empur",
    "link": "https://www.instagram.com/reel/Df7dj0RR1je/",
-   "reach": 14330,
+   "reach": 14363,
    "saved": 115,
    "shares": 122,
-   "taxa_engaj": 6.98
+   "taxa_engaj": 6.97
   }
  ],
  "top_engajamento": [
@@ -247,34 +247,24 @@
    "taxa_engaj": "14.37"
   },
   {
-   "data": "2026-12-07",
-   "formato": "reel",
-   "legenda": "Boia preta e amarela com dois cones no alto, um apontando pra cima e outro pra baixo. Por qual lado você passa?  Toda boia cardinal leva o nome do lado seguro. ",
-   "link": "https://www.instagram.com/reel/Dgp3Vx7MQ9l/",
-   "reach": 1335,
-   "saved": 22,
-   "shares": 24,
-   "taxa_engaj": 13.63
-  },
-  {
    "data": "2026-11-26",
    "formato": "reel",
    "legenda": "A carta náutica diz 1,5 metro de profundidade. Seu calado é 2 metros. Você encalha? Depende da maré — e maré cai na prova de Arrais-Amador.  Aula rápida do Meu ",
    "link": "https://www.instagram.com/reel/DgNfE1uJqqA/",
-   "reach": 5865,
+   "reach": 5888,
    "saved": 103,
    "shares": 107,
-   "taxa_engaj": 13.54
+   "taxa_engaj": 13.51
   },
   {
    "data": "2026-10-12",
    "formato": "reel",
    "legenda": "🌦️ Saber identificar as nuvens pode fazer a diferença na sua navegação e na prova de Arrais-Amador! 🚤 Aprenda meteorologia náutica com o Meu Arrais-Amador. Aces",
    "link": "https://www.instagram.com/reel/DeaXab_uApx/",
-   "reach": 4082,
+   "reach": 4090,
    "saved": 40,
    "shares": 100,
-   "taxa_engaj": 12.58
+   "taxa_engaj": 12.56
   },
   {
    "data": "2026-04-01",
@@ -315,10 +305,20 @@
    "saved": "105",
    "shares": "114",
    "taxa_engaj": "10.97"
+  },
+  {
+   "data": "2026-12-07",
+   "formato": "reel",
+   "legenda": "Boia preta e amarela com dois cones no alto, um apontando pra cima e outro pra baixo. Por qual lado você passa?  Toda boia cardinal leva o nome do lado seguro. ",
+   "link": "https://www.instagram.com/reel/Dgp3Vx7MQ9l/",
+   "reach": 3696,
+   "saved": 43,
+   "shares": 51,
+   "taxa_engaj": 10.61
   }
  ],
  "stories_medias": {
-  "alcance": 107.5,
+  "alcance": 107.1,
   "respostas": 0.2,
   "saidas": 15.0
  },
@@ -326,23 +326,23 @@
   {
    "data": "2026-12-07",
    "follower_count": "",
-   "views": 8910,
-   "reach": 5407,
-   "profile_views": 59,
-   "website_clicks": 9,
-   "accounts_engaged": 251,
-   "total_interactions": 371,
-   "likes": 247,
+   "views": 14436,
+   "reach": 8467,
+   "profile_views": 92,
+   "website_clicks": 13,
+   "accounts_engaged": 507,
+   "total_interactions": 744,
+   "likes": 502,
    "comments": 1,
-   "shares": 37,
-   "saves": 44,
+   "shares": 78,
+   "saves": 76,
    "replies": 0,
    "follows_and_unfollows": ""
   },
   {
    "data": "2026-12-06",
    "follower_count": 0,
-   "views": 18200,
+   "views": 18201,
    "reach": 10644,
    "profile_views": 128,
    "website_clicks": 16,
@@ -2284,6 +2284,6 @@
   "2026-12-02": 1,
   "2026-12-03": 1,
   "2026-12-04": 2,
-  "2026-12-07": 1
+  "2026-12-07": 2
  }
 }
