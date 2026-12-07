@@ -1,0 +1,166 @@
+{
+ "semana": {
+  "ini": "2026-11-27",
+  "fim": "2026-12-03"
+ },
+ "gerado": "2026-12-04T10:00-03:00",
+ "seguidores": 22226,
+ "numeros": [
+  {
+   "rotulo": "Novos seguidores (27/11 a 01/12)",
+   "valor": 593,
+   "antes": null,
+   "delta": null
+  },
+  {
+   "rotulo": "Alcance da conta",
+   "valor": 84081,
+   "antes": 87023,
+   "delta": -3
+  },
+  {
+   "rotulo": "Visualizações",
+   "valor": 142493,
+   "antes": 149528,
+   "delta": -5
+  },
+  {
+   "rotulo": "Visitas ao perfil",
+   "valor": 828,
+   "antes": 873,
+   "delta": -5
+  },
+  {
+   "rotulo": "Cliques no link da bio",
+   "valor": 109,
+   "antes": 109,
+   "delta": 0
+  },
+  {
+   "rotulo": "Compartilhamentos",
+   "valor": 698,
+   "antes": 996,
+   "delta": -30
+  },
+  {
+   "rotulo": "Salvamentos",
+   "valor": 565,
+   "antes": 732,
+   "delta": -23
+  },
+  {
+   "rotulo": "Compradores da plataforma com origem Instagram",
+   "valor": 6,
+   "antes": 5,
+   "delta": 20
+  },
+  {
+   "rotulo": "Publicações no feed",
+   "valor": 6,
+   "antes": 8,
+   "delta": -25
+  },
+  {
+   "rotulo": "Stories publicados",
+   "valor": 25,
+   "antes": 23,
+   "delta": 9
+  }
+ ],
+ "certo": [
+  "**Teste da narração fechado, 2 a 0.** Sexta 13h30: fundeio narrado **13004** contra 2563 do reel sem narração (5.1×). Terça 13h30: combustível narrado 17517 contra 2859 (6.1×).",
+  "**Reel de sexta 27/11 (13:32)** chegou a **13004 contas**, 4.8× a mediana de 30 dias (2711). Tema: “Fundo de 5 metros, você solta 10 metros de cabo e acha que fundeou”. 171 compartilhamentos (1.3% do alcance).",
+  "**Os 3 reels com 3 dias ou mais passaram do molde** (3524): 13004, 6060 e 4496.",
+  "**Venda por clique subiu de novo:** 6 compradores da plataforma em 109 cliques (5.5%), contra 4.6% e 3.4% nas duas leituras anteriores. Líquido do orgânico: R$ 1262.84 (antes R$ 884.00).",
+  "**Stories:** mediana de alcance 132 (antes 113). As 5 respostas da semana vieram de quiz."
+ ],
+ "errado": [
+  "**Os dois temas campeões não deram pico:** perigo isolado 6060 (4 dias) e rumos cruzados 4496 (3 dias), contra 89095 da cardinal. Nenhum dos dois abre com pergunta de decisão.",
+  "**Cliques no link: 109 de 200** (55% da meta), igual à semana anterior. A taxa do perfil segue em 13.2%; falta visita (828).",
+  "**Carrossel de segunda 30/11 (17:02)** ficou abaixo: 617 contas (0.23× a mediana). A 2ª célula do teste das 17h não rodou: o carrossel 2 saiu sexta às 8h28.",
+  "**Post de quarta 02/12 (13:01)** ficou abaixo: 326 contas (0.12× a mediana). É o 4º post seguido abaixo de 0.22×.",
+  "**3 das 7 peças do feed saíram fora do dia ou da hora** (reel de terça às 15h56; reel de sexta na quinta; carrossel de quinta na sexta de manhã). O reel de homem ao mar ainda está como rascunho.",
+  "Seguidores novos de 02 e 03/12 vieram zerados (atraso da coleta, como em 25 e 26/11). O reel de 03/12 só tem a coleta de 3 horas."
+ ],
+ "passos": [
+  {
+   "acao": "Os 4 reels da semana abrem com uma **decisão**: segunda, cardinal leste × oeste (“por qual lado você passa?”); quinta, verde e encarnada na proa à noite.",
+   "base": "Os 5 maiores reels desde 28/10 abrem assim (89095, 32578, 17517, 13919, 13004). Os dois desta semana, sem decisão no gancho, fizeram 6060 e 4496."
+  },
+  {
+   "acao": "Reels de questão com **número no gancho**: terça, “a quantos metros da praia?”; sexta, “20 nós por meia hora: quantos quilômetros?”.",
+   "base": "Combustível 17517 (1.7% de envio) e fundeio 13004 (1.3%), os dois com número no 1º segundo."
+  },
+  {
+   "acao": "Refazer o teste do carrossel às **17h** nas duas células (segunda e quinta), com capa de decisão.",
+   "base": "17h tem 1 peça só (617). Os melhores carrosséis de 30 dias têm capa de decisão: 6109 e 4704."
+  },
+  {
+   "acao": "Manter os reels de questão **narrados** (proposta de regra, esperando o seu ok).",
+   "base": "Dois testes na mesma célula: 17517 × 2859 (terça) e 13004 × 2563 (sexta)."
+  },
+  {
+   "acao": "Decidir se o **post único** vira um 3º carrossel de questão.",
+   "base": "4 posts seguidos: 537, 599, 480 e 326 (0.12× a 0.22× da mediana), em dois horários."
+  }
+ ],
+ "auditoria": [
+  "Fila da semana de 30/11: 35 peças. Publicadas até 04/12 08:40: 20; rascunho: 14(inclui o reel de homem ao mar de hoje e os stories de sábado e domingo); canceladas: 1 (macete vetado no app).",
+  "Publicações medidas no feed: 6 · stories medidos: 25 (stories só têm números por 24 h).",
+  "Mediana de alcance do feed nos últimos 30 dias: **2711** contas (24 peças, 04/11 a 02/12), régua usada acima. O reel de 03/12 ficou fora (3 horas no ar).",
+  "“Vendas com origem Instagram” no arquivo: 12. Pelos valores, são 6 plataformas + 4 “314 Questões” + 2 “Aulão de Véspera”. Conferir na Kiwify.",
+  "A nota de métricas das 8h não foi gerada; o sincronizar foi rodado às 9h58. Métricas atualizadas em 2026-12-04 08:40."
+ ],
+ "top": [
+  {
+   "data": "2026-11-27",
+   "hora": "13:32",
+   "formato": "reel",
+   "legenda": "Fundo de 5 metros, você solta 10 metros de cabo e acha que fundeou. Vai garrar — e isso cai na prova de Arrais-Amador. O que faltou chama FILAME: a pr",
+   "link": "https://www.instagram.com/reel/DgQHYOMh6S6/",
+   "reach": "13004",
+   "saved": "96",
+   "shares": "171"
+  },
+  {
+   "data": "2026-11-30",
+   "hora": "13:34",
+   "formato": "reel",
+   "legenda": "Duas boias com encarnado. Uma marca um perigo, a outra marca água segura. Você sabe qual é qual? ⚫🔴 Perigo isolado: preta com faixa(s) encarnada(s) de",
+   "link": "https://www.instagram.com/reel/DgX1-yRBQVb/",
+   "reach": "6060",
+   "saved": "79",
+   "shares": "62"
+  },
+  {
+   "data": "2026-12-01",
+   "hora": "15:56",
+   "formato": "reel",
+   "legenda": "Duas lanchas em rumos cruzados. A outra aparece pelo seu boreste. Quem manobra? Você. Pela Regra 15 do RIPEAM, quem vê a outra por boreste sai do cami",
+   "link": "https://www.instagram.com/reel/DgarGBxhu-D/",
+   "reach": "4496",
+   "saved": "30",
+   "shares": "42"
+  },
+  {
+   "data": "2026-11-30",
+   "hora": "17:02",
+   "formato": "carrossel",
+   "legenda": "Qual nó faz uma alça que não corre? É o lais de guia, o rei dos nós, e ele cai na prova de Arrais-Amador. Lais de guia: alça fixa, que não aperta sob ",
+   "link": "https://www.instagram.com/p/DgYN21eIUoj/",
+   "reach": "617",
+   "saved": "12",
+   "shares": "7"
+  },
+  {
+   "data": "2026-12-02",
+   "hora": "13:01",
+   "formato": "post",
+   "legenda": "Esqueceu a carteira em casa, mas a CHA digital está no celular. Pode conduzir? Resposta: B. Pela NORMAM-211 (5.3.3), a habilitação de amador é comprov",
+   "link": "https://www.instagram.com/p/Dgc72OjjMAA/",
+   "reach": "326",
+   "saved": "1",
+   "shares": "1"
+  }
+ ]
+}

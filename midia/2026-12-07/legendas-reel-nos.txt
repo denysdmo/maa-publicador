@@ -1,0 +1,10 @@
+Sua lancha anda a 20 nós. Em meia hora, quantos quilômetros você andou? Quem responde 10, erra.
+
+1 nó = 1 milha náutica por hora.
+20 nós por meia hora = 10 milhas náuticas.
+1 milha náutica = 1.852 metros.
+10 milhas = 18,52 km.
+
+Macete: de milha pra quilômetro, quase dobra. E não existe "nós por hora": o nó já é por hora.
+
+Toque no link da bio e treine com questões no formato da prova.
