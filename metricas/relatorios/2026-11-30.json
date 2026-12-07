@@ -1,0 +1,158 @@
+{
+ "semana": {
+  "ini": "2026-11-30",
+  "fim": "2026-12-06"
+ },
+ "gerado": "2026-12-07T09:00-03:00",
+ "seguidores": 22471,
+ "numeros": [
+  {
+   "rotulo": "Novos seguidores",
+   "valor": 528,
+   "antes": 1041,
+   "delta": -49
+  },
+  {
+   "rotulo": "Alcance da conta",
+   "valor": 78434,
+   "antes": 90605,
+   "delta": -13
+  },
+  {
+   "rotulo": "Visualizações",
+   "valor": 137016,
+   "antes": 152256,
+   "delta": -10
+  },
+  {
+   "rotulo": "Visitas ao perfil",
+   "valor": 822,
+   "antes": 869,
+   "delta": -5
+  },
+  {
+   "rotulo": "Cliques no link da bio",
+   "valor": 108,
+   "antes": 117,
+   "delta": -8
+  },
+  {
+   "rotulo": "Compartilhamentos",
+   "valor": 632,
+   "antes": 1006,
+   "delta": -37
+  },
+  {
+   "rotulo": "Salvamentos",
+   "valor": 500,
+   "antes": 733,
+   "delta": -32
+  },
+  {
+   "rotulo": "Publicações no feed",
+   "valor": 7,
+   "antes": 7,
+   "delta": 0
+  },
+  {
+   "rotulo": "Stories publicados",
+   "valor": 30,
+   "antes": null,
+   "delta": null
+  }
+ ],
+ "certo": [
+  "**Reel de segunda 30/11 (13:34)** chegou a **6559 contas**, 2.7× a mediana dos últimos 30 dias (2438). Tema: “Duas boias com encarnado”.",
+  "**Reel de terça 01/12 (15:56)** chegou a **5676 contas**, 2.3× a mediana dos últimos 30 dias (2438). Tema: “Duas lanchas em rumos cruzados”.",
+  "**Reel de sexta 04/12 (13:33)** chegou a **4724 contas**, 1.9× a mediana dos últimos 30 dias (2438). Tema: “Alguém caiu da sua lancha”.",
+  "Mais **enviado** da semana: Reel de sexta 04/12 (13:33), 59 compartilhamentos (1.2% do alcance). É o sinal que mais leva o perfil a quem ainda não segue.",
+  "Mais **salvo**: Carrossel de segunda 30/11 (17:02), 14 salvamentos (2.0% do alcance): conteúdo que a pessoa guarda para estudar.",
+  "Story com mais respostas: qui 03/12 09:01 (2 respostas)."
+ ],
+ "errado": [
+  "**Reel de quinta 03/12 (13:31)** ficou abaixo: 268 contas (0.1× a mediana). Tema: “Fumaça saindo do painel elétrico ligado”.",
+  "**Post de quarta 02/12 (13:01)** ficou abaixo: 422 contas (0.2× a mediana). Tema: “Esqueceu a carteira em casa, mas a CHA digital está no celular”.",
+  "**Carrossel de segunda 30/11 (17:02)** ficou abaixo: 707 contas (0.3× a mediana). Tema: “Qual nó faz uma alça que não corre”.",
+  "**Novos seguidores** caiu 49% (1041 → 528).",
+  "**Compartilhamentos** caiu 37% (1006 → 632).",
+  "**Salvamentos** caiu 32% (733 → 500).",
+  "3 story(s) com muita saída (mais de 20% de quem viu saiu da sequência): rever o que vem antes deles."
+ ],
+ "passos": [
+  {
+   "acao": "Repetir o **molde** do campeão (Reel, “Duas boias com encarnado”) com **outro ângulo** ou outro tema da prova.",
+   "base": "6559 contas = 2.7× a mediana de 30 dias (2438); 66 envios e 86 salvamentos. Regra: o que passa de 1,3× a mediana vira molde; repostar igual divide o público."
+  },
+  {
+   "acao": "Manter o carro-chefe às **13h**.",
+   "base": "Alcance médio às 13h: 14684 em 53 posts, contra 7449 às 17h (2º melhor, 5 posts). Só comparo horários com 3 posts ou mais."
+  },
+  {
+   "acao": "Garantir pelo menos 2 **Reels** por semana.",
+   "base": "Alcance médio de Reel: 9418 (95 peças), contra 2327 de Post (19 peças)."
+  },
+  {
+   "acao": "Testar uma **série** (“Pegadinha da semana nº X”) para quem gostou de uma peça ir atrás da próxima; medir seguidores na semana do teste.",
+   "base": "Novos seguidores: 528 contra 1041 na semana anterior (-49%)."
+  }
+ ],
+ "auditoria": [
+  "Planejado na fila: **35** peças (2 carrossel, 1 post, 4 reel, 28 story).",
+  "Publicadas: **34** · agendadas: 0 · sem aprovação: 0 · canceladas/vetadas: 1 · falhas: 0.",
+  "Publicações medidas no feed: 7 · stories medidos: 30 (stories só têm números por 24 h).",
+  "Mediana de alcance do feed nos últimos 30 dias: **2438** contas (régua usada acima).",
+  "Métricas atualizadas em 2026-12-07 06:01."
+ ],
+ "top": [
+  {
+   "data": "2026-11-30",
+   "hora": "13:34",
+   "formato": "reel",
+   "legenda": "Duas boias com encarnado. Uma marca um perigo, a outra marca água segura. Você sabe qual é qual?  ⚫🔴 Perigo isolado: preta com faixa(s) encarnada(s) deitada(s),",
+   "link": "https://www.instagram.com/reel/DgX1-yRBQVb/",
+   "reach": "6559",
+   "saved": "86",
+   "shares": "66"
+  },
+  {
+   "data": "2026-12-01",
+   "hora": "15:56",
+   "formato": "reel",
+   "legenda": "Duas lanchas em rumos cruzados. A outra aparece pelo seu boreste. Quem manobra?  Você. Pela Regra 15 do RIPEAM, quem vê a outra por boreste sai do caminho dela ",
+   "link": "https://www.instagram.com/reel/DgarGBxhu-D/",
+   "reach": "5676",
+   "saved": "41",
+   "shares": "54"
+  },
+  {
+   "data": "2026-12-04",
+   "hora": "13:33",
+   "formato": "reel",
+   "legenda": "Alguém caiu da sua lancha. O que você faz nos primeiros segundos?  1. Grite \"homem ao mar por boreste\" (ou bombordo) e guine para o lado da queda, pra afastar o",
+   "link": "https://www.instagram.com/reel/DgiJGtaJXbo/",
+   "reach": "4724",
+   "saved": "23",
+   "shares": "59"
+  },
+  {
+   "data": "2026-12-04",
+   "hora": "08:28",
+   "formato": "carrossel",
+   "legenda": "À deriva, de dia, passa um helicóptero. Qual sinal você acende? O fumígeno laranja.  🔴 Foguete com paraquedas: sobe a 300 m, luz encarnada por 40 s, visto de lo",
+   "link": "https://www.instagram.com/p/DghmN9iEQJi/",
+   "reach": "726",
+   "saved": "8",
+   "shares": "4"
+  },
+  {
+   "data": "2026-11-30",
+   "hora": "17:02",
+   "formato": "carrossel",
+   "legenda": "Qual nó faz uma alça que não corre? É o lais de guia, o rei dos nós, e ele cai na prova de Arrais-Amador.  Lais de guia: alça fixa, que não aperta sob carga. Vo",
+   "link": "https://www.instagram.com/p/DgYN21eIUoj/",
+   "reach": "707",
+   "saved": "14",
+   "shares": "8"
+  }
+ ]
+}
