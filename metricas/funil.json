@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-08T04:11-03:00",
+ "atualizado": "2026-12-08T07:21-03:00",
  "vturb": {
   "status": "ok",
   "players": [
@@ -8,12 +8,12 @@
     "nome": "RVD NOVA_2.mp4"
    },
    {
-    "id": "6b07b7c9a0d24b46feda3146",
-    "nome": "RVD NOVA_1.mp4"
-   },
-   {
     "id": "6b07b7d7561f3dcf355dd99e",
     "nome": "RVD NOVA_3.mp4"
+   },
+   {
+    "id": "6b07b7c9a0d24b46feda3146",
+    "nome": "RVD NOVA_1.mp4"
    },
    {
     "id": "6add517c76c006ae2950898e",
@@ -27,12 +27,12 @@
   "dias": [
    {
     "data": "2026-12-08",
-    "plays": 2,
-    "views": 4,
-    "finalizados": 0,
-    "cliques": 0,
-    "acima_pitch": 0,
-    "conversoes": 0
+    "plays": 15,
+    "views": 18,
+    "finalizados": 1,
+    "cliques": 2,
+    "acima_pitch": 1,
+    "conversoes": 1
    },
    {
     "data": "2026-12-07",
@@ -157,7 +157,7 @@
     "views": 138,
     "finalizados": 0,
     "cliques": 6,
-    "acima_pitch": 5,
+    "acima_pitch": 3,
     "conversoes": 3
    },
    {
@@ -166,7 +166,7 @@
     "views": 104,
     "finalizados": 1,
     "cliques": 5,
-    "acima_pitch": 9,
+    "acima_pitch": 6,
     "conversoes": 1
    },
    {
@@ -175,7 +175,7 @@
     "views": 135,
     "finalizados": 4,
     "cliques": 5,
-    "acima_pitch": 7,
+    "acima_pitch": 6,
     "conversoes": 3
    },
    {
@@ -184,7 +184,7 @@
     "views": 142,
     "finalizados": 3,
     "cliques": 8,
-    "acima_pitch": 12,
+    "acima_pitch": 9,
     "conversoes": 4
    },
    {
@@ -193,7 +193,7 @@
     "views": 34,
     "finalizados": 2,
     "cliques": 3,
-    "acima_pitch": 4,
+    "acima_pitch": 2,
     "conversoes": 0
    },
    {
@@ -202,7 +202,7 @@
     "views": 35,
     "finalizados": 1,
     "cliques": 1,
-    "acima_pitch": 5,
+    "acima_pitch": 3,
     "conversoes": 0
    },
    {
@@ -220,7 +220,7 @@
     "views": 100,
     "finalizados": 3,
     "cliques": 4,
-    "acima_pitch": 12,
+    "acima_pitch": 10,
     "conversoes": 5
    },
    {
@@ -247,7 +247,7 @@
     "views": 56,
     "finalizados": 5,
     "cliques": 5,
-    "acima_pitch": 13,
+    "acima_pitch": 12,
     "conversoes": 2
    },
    {
@@ -256,7 +256,7 @@
     "views": 60,
     "finalizados": 5,
     "cliques": 5,
-    "acima_pitch": 6,
+    "acima_pitch": 5,
     "conversoes": 4
    },
    {
@@ -274,7 +274,7 @@
     "views": 21,
     "finalizados": 3,
     "cliques": 1,
-    "acima_pitch": 5,
+    "acima_pitch": 4,
     "conversoes": 1
    },
    {
@@ -459,15 +459,15 @@
     ]
    },
    "2026-11-26": {
-    "fb": [
-     19,
-     2,
-     1
-    ],
     "instagram": [
      44,
      2,
      0
+    ],
+    "fb": [
+     19,
+     2,
+     1
     ],
     "meta": [
      1,
@@ -510,15 +510,15 @@
     ]
    },
    "2026-11-29": {
-    "instagram": [
-     44,
-     3,
-     1
-    ],
     "fb": [
      78,
      7,
      2
+    ],
+    "instagram": [
+     44,
+     3,
+     1
     ],
     "sem UTM": [
      0,
@@ -544,15 +544,15 @@
     ]
    },
    "2026-12-01": {
-    "instagram": [
-     46,
-     2,
-     0
-    ],
     "fb": [
      83,
      9,
      2
+    ],
+    "instagram": [
+     46,
+     2,
+     0
     ],
     "sem UTM": [
      0,
@@ -561,15 +561,15 @@
     ]
    },
    "2026-12-02": {
-    "instagram": [
-     44,
-     7,
-     2
-    ],
     "fb": [
      98,
      9,
      3
+    ],
+    "instagram": [
+     44,
+     7,
+     2
     ],
     "sem UTM": [
      0,
@@ -578,15 +578,15 @@
     ]
    },
    "2026-12-03": {
-    "instagram": [
-     21,
-     4,
-     1
-    ],
     "fb": [
      54,
      7,
      3
+    ],
+    "instagram": [
+     21,
+     4,
+     1
     ],
     "sem UTM": [
      0,
@@ -629,15 +629,15 @@
     ]
    },
    "2026-12-06": {
-    "fb": [
-     76,
-     6,
-     1
-    ],
     "instagram": [
      48,
      2,
      0
+    ],
+    "fb": [
+     76,
+     6,
+     1
     ],
     "sem UTM": [
      0,
@@ -663,18 +663,18 @@
     ]
    },
    "2026-12-08": {
-    "sem UTM": [
-     0,
-     0,
-     0
-    ],
     "instagram": [
+     5,
      1,
-     0,
      0
     ],
     "fb": [
+     11,
      1,
+     1
+    ],
+    "sem UTM": [
+     0,
      0,
      0
     ]
@@ -706,11 +706,6 @@
     ]
    },
    "2026-10-27": {
-    "facebook_mobile_reels": [
-     1,
-     0,
-     0
-    ],
     "instagram": [
      1,
      0,
@@ -720,16 +715,21 @@
      1,
      0,
      0
+    ],
+    "facebook_mobile_reels": [
+     1,
+     0,
+     0
     ]
    },
    "2026-10-28": {
-    "instagram": [
-     2,
+    "facebook_mobile_feed": [
+     1,
      1,
      0
     ],
-    "facebook_mobile_feed": [
-     1,
+    "instagram": [
+     2,
      1,
      0
     ]
@@ -742,22 +742,22 @@
     ]
    },
    "2026-10-30": {
-    "facebook_notification": [
-     1,
-     0,
-     0
-    ],
     "instagram": [
      3,
      1,
      0
     ],
-    "facebook_mobile_feed": [
+    "facebook_mobile_reels": [
      1,
      0,
      0
     ],
-    "facebook_mobile_reels": [
+    "facebook_notification": [
+     1,
+     0,
+     0
+    ],
+    "facebook_mobile_feed": [
      1,
      0,
      0
@@ -776,26 +776,26 @@
     ]
    },
    "2026-11-01": {
-    "facebook_mobile_feed": [
-     3,
-     0,
-     0
-    ],
     "instagram": [
      8,
      3,
      0
+    ],
+    "facebook_mobile_feed": [
+     3,
+     0,
+     0
     ]
    },
    "2026-11-02": {
-    "instagram": [
-     5,
-     2,
-     0
-    ],
     "facebook_mobile_reels": [
      0,
      0,
+     0
+    ],
+    "instagram": [
+     5,
+     2,
      0
     ],
     "facebook_stories": [
@@ -805,11 +805,6 @@
     ]
    },
    "2026-11-03": {
-    "facebook_mobile_reels": [
-     1,
-     1,
-     1
-    ],
     "instagram": [
      3,
      1,
@@ -819,14 +814,14 @@
      2,
      0,
      0
+    ],
+    "facebook_mobile_reels": [
+     1,
+     1,
+     1
     ]
    },
    "2026-11-04": {
-    "facebook_mobile_feed": [
-     1,
-     1,
-     0
-    ],
     "facebook_mobile_reels": [
      2,
      0,
@@ -836,6 +831,11 @@
      8,
      3,
      1
+    ],
+    "facebook_mobile_feed": [
+     1,
+     1,
+     0
     ],
     "facebook_instream_video": [
      1,
@@ -844,6 +844,11 @@
     ]
    },
    "2026-11-05": {
+    "facebook_mobile_reels": [
+     1,
+     0,
+     0
+    ],
     "instagram": [
      8,
      1,
@@ -858,19 +863,9 @@
      1,
      0,
      0
-    ],
-    "facebook_mobile_reels": [
-     1,
-     0,
-     0
     ]
    },
    "2026-11-06": {
-    "facebook_mobile_feed": [
-     1,
-     0,
-     0
-    ],
     "fb": [
      2,
      0,
@@ -883,6 +878,11 @@
     ],
     "instagram": [
      3,
+     0,
+     0
+    ],
+    "facebook_mobile_feed": [
+     1,
      0,
      0
     ],
@@ -898,23 +898,23 @@
      0,
      0
     ],
-    "facebook_instream_video": [
-     1,
-     0,
-     0
-    ],
     "instagram": [
      9,
      1,
      1
+    ],
+    "facebook_mobile_reels": [
+     0,
+     0,
+     0
     ],
     "facebook_mobile_feed": [
      9,
      0,
      0
     ],
-    "facebook_mobile_reels": [
-     0,
+    "facebook_instream_video": [
+     1,
      0,
      0
     ],
@@ -925,12 +925,7 @@
     ]
    },
    "2026-11-08": {
-    "facebook_mobile_feed": [
-     2,
-     0,
-     0
-    ],
-    "facebook_stories": [
+    "facebook_instream_video": [
      0,
      0,
      0
@@ -940,23 +935,18 @@
      0,
      0
     ],
-    "facebook_instream_video": [
+    "facebook_mobile_feed": [
+     2,
+     0,
+     0
+    ],
+    "facebook_stories": [
      0,
      0,
      0
     ]
    },
    "2026-11-09": {
-    "facebook_mobile_reels": [
-     1,
-     0,
-     0
-    ],
-    "facebook_mobile_feed": [
-     3,
-     0,
-     0
-    ],
     "fb": [
      1,
      0,
@@ -967,6 +957,16 @@
      4,
      1
     ],
+    "facebook_mobile_feed": [
+     3,
+     0,
+     0
+    ],
+    "facebook_mobile_reels": [
+     1,
+     0,
+     0
+    ],
     "facebook_instream_video": [
      0,
      0,
@@ -974,19 +974,9 @@
     ]
    },
    "2026-11-10": {
-    "facebook_mobile_feed": [
-     3,
-     2,
-     1
-    ],
-    "instagram": [
-     5,
+    "facebook_instream_video": [
      0,
-     0
-    ],
-    "fb": [
-     1,
-     1,
+     0,
      0
     ],
     "facebook_mobile_reels": [
@@ -994,9 +984,19 @@
      1,
      1
     ],
-    "facebook_instream_video": [
+    "instagram": [
+     5,
      0,
-     0,
+     0
+    ],
+    "facebook_mobile_feed": [
+     3,
+     2,
+     1
+    ],
+    "fb": [
+     1,
+     1,
      0
     ]
    },
@@ -1027,15 +1027,15 @@
     ]
    },
    "2026-11-14": {
-    "instagram": [
-     3,
-     1,
-     0
-    ],
     "fb": [
      39,
      4,
      2
+    ],
+    "instagram": [
+     3,
+     1,
+     0
     ]
    },
    "2026-11-15": {
@@ -1051,15 +1051,15 @@
     ]
    },
    "2026-11-16": {
-    "instagram": [
-     11,
-     0,
-     0
-    ],
     "fb": [
      54,
      4,
      1
+    ],
+    "instagram": [
+     11,
+     0,
+     0
     ]
    },
    "2026-11-17": {
@@ -1068,13 +1068,13 @@
      0,
      0
     ],
-    "fb": [
-     41,
+    "instagram": [
+     25,
      2,
      2
     ],
-    "instagram": [
-     25,
+    "fb": [
+     41,
      2,
      2
     ]
@@ -1085,26 +1085,26 @@
      0,
      0
     ],
-    "fb": [
-     45,
-     2,
-     0
-    ],
     "facebook_mobile_feed": [
      0,
      0,
      0
+    ],
+    "fb": [
+     45,
+     2,
+     0
     ]
    },
    "2026-11-19": {
-    "instagram": [
-     7,
-     0,
-     0
-    ],
     "fb": [
      15,
      1,
+     0
+    ],
+    "instagram": [
+     7,
+     0,
      0
     ]
    },
@@ -1121,27 +1121,27 @@
     ]
    },
    "2026-11-21": {
-    "fb": [
-     47,
-     4,
-     3
-    ],
     "instagram": [
      19,
      2,
      1
+    ],
+    "fb": [
+     47,
+     4,
+     3
     ]
    },
    "2026-11-22": {
-    "fb": [
-     48,
-     4,
-     2
-    ],
     "instagram": [
      29,
      1,
      1
+    ],
+    "fb": [
+     48,
+     4,
+     2
     ]
    },
    "2026-11-23": {
@@ -1171,34 +1171,34 @@
   },
   "janelas": {
    "1": {
-    "tempo_medio_s": 12,
-    "retencao": 1.5,
-    "minutos": 0
+    "tempo_medio_s": 109,
+    "retencao": 13.4,
+    "minutos": 27
    },
    "3": {
-    "tempo_medio_s": 85,
-    "retencao": 10.5,
-    "minutos": 390
+    "tempo_medio_s": 87,
+    "retencao": 10.7,
+    "minutos": 417
    },
    "7": {
     "tempo_medio_s": 112,
     "retencao": 13.7,
-    "minutos": 1299
+    "minutos": 1326
    },
    "14": {
     "tempo_medio_s": 113,
     "retencao": 13.7,
-    "minutos": 2760
+    "minutos": 2788
    },
    "30": {
     "tempo_medio_s": 140,
     "retencao": 15.0,
-    "minutos": 5121
+    "minutos": 5149
    },
    "90": {
     "tempo_medio_s": 150,
     "retencao": 15.7,
-    "minutos": 5792
+    "minutos": 5819
    }
   },
   "curva": {
@@ -1215,15 +1215,15 @@
     ],
     [
      10,
-     16.5
+     18.0
     ],
     [
      15,
-     8.0
+     8.5
     ],
     [
      20,
-     4.5
+     5.0
     ],
     [
      25,
@@ -1267,7 +1267,7 @@
     ],
     [
      75,
-     1.0
+     1.5
     ],
     [
      80,
@@ -1303,7 +1303,7 @@
     ],
     [
      135,
-     1.0
+     1.5
     ],
     [
      140,
@@ -1511,15 +1511,26 @@
     ],
     [
      818,
-     9.0
+     9.5
     ]
    ]
   }
  },
  "kiwify": {
   "status": "ok",
-  "vendas_lidas": 323,
+  "vendas_lidas": 326,
   "dias": [
+   {
+    "data": "2026-12-08",
+    "vendas": 3,
+    "bruto": 281.0,
+    "liquido": 250.76,
+    "ig_vendas": 0,
+    "ig_liquido": 0.0,
+    "pendentes": 0,
+    "devolvidas": 0,
+    "recusadas": 0
+   },
    {
     "data": "2026-12-07",
     "vendas": 4,
@@ -2314,6 +2325,12 @@
    }
   ],
   "por_origem": {
+   "2026-12-08": {
+    "fb": [
+     3,
+     250.76
+    ]
+   },
    "2026-12-07": {
     "fb": [
      3,
@@ -2828,6 +2845,12 @@
    }
   },
   "por_campanha": {
+   "2026-12-08": {
+    "RVD - CBO|120252058419090190": [
+     3,
+     250.76
+    ]
+   },
    "2026-12-07": {
     "RVD - CBO|120252058419090190": [
      3,
@@ -3362,6 +3385,12 @@
    }
   },
   "por_meio": {
+   "2026-12-08": {
+    "VD01 — Cópia|120252058419120190": [
+     3,
+     250.76
+    ]
+   },
    "2026-12-07": {
     "VD01 — Cópia|120252058419120190": [
      3,
@@ -3932,6 +3961,20 @@
    }
   },
   "produtos": {
+   "2026-12-08": {
+    "Aulão de Véspera": [
+     1,
+     49.39
+    ],
+    "Meu Arrais-Amador": [
+     1,
+     176.8
+    ],
+    "314 Questões Essenciais para Revisão -  Arrais-Amador e Motonauta": [
+     1,
+     24.57
+    ]
+   },
    "2026-12-07": {
     "Meu Arrais-Amador": [
      4,
