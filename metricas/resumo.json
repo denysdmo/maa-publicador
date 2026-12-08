@@ -1,64 +1,64 @@
 {
- "atualizado": "2026-12-08T07:21-03:00",
- "seguidores": 22631,
+ "atualizado": "2026-12-08T10:21-03:00",
+ "seguidores": 22659,
  "publicacoes": 157,
  "por_formato": {
   "carrossel": {
    "posts": 44,
-   "alcance": 694.9,
-   "salvos": 7.6,
+   "alcance": 698.0,
+   "salvos": 7.7,
    "compart": 4.9,
-   "engaj": 3.8
+   "engaj": 3.9
   },
   "post": {
    "posts": 19,
-   "alcance": 2331.2,
+   "alcance": 2331.5,
    "salvos": 29.1,
    "compart": 27.7,
    "engaj": 4.8
   },
   "reel": {
    "posts": 96,
-   "alcance": 9437.1,
-   "salvos": 79.1,
-   "compart": 136.6,
+   "alcance": 9453.8,
+   "salvos": 79.4,
+   "compart": 136.9,
    "engaj": 5.8
   }
  },
  "por_dia": {
   "seg": {
    "posts": 32,
-   "alcance": 18585.6
+   "alcance": 18627.1
   },
   "ter": {
    "posts": 23,
-   "alcance": 2453.9
+   "alcance": 2460.0
   },
   "qua": {
    "posts": 23,
-   "alcance": 5581.3
+   "alcance": 5581.7
   },
   "qui": {
    "posts": 25,
-   "alcance": 3754.2
+   "alcance": 3758.0
   },
   "sex": {
    "posts": 35,
-   "alcance": 2574.5
+   "alcance": 2579.3
   },
   "sáb": {
    "posts": 10,
-   "alcance": 795.7
+   "alcance": 795.8
   },
   "dom": {
    "posts": 11,
-   "alcance": 851.3
+   "alcance": 851.5
   }
  },
  "por_hora": {
   "08": {
    "posts": 1,
-   "alcance": 789.0
+   "alcance": 795.0
   },
   "09": {
    "posts": 1,
@@ -70,11 +70,11 @@
   },
   "12": {
    "posts": 19,
-   "alcance": 1231.9
+   "alcance": 1233.4
   },
   "13": {
    "posts": 54,
-   "alcance": 14608.4
+   "alcance": 14636.9
   },
   "14": {
    "posts": 14,
@@ -82,7 +82,7 @@
   },
   "15": {
    "posts": 10,
-   "alcance": 1676.8
+   "alcance": 1682.4
   },
   "16": {
    "posts": 8,
@@ -90,11 +90,11 @@
   },
   "17": {
    "posts": 6,
-   "alcance": 6353.0
+   "alcance": 6369.8
   },
   "18": {
    "posts": 9,
-   "alcance": 969.1
+   "alcance": 969.9
   },
   "19": {
    "posts": 18,
@@ -102,7 +102,7 @@
   },
   "20": {
    "posts": 6,
-   "alcance": 1597.2
+   "alcance": 1599.0
   },
   "21": {
    "posts": 1,
@@ -129,10 +129,10 @@
    "formato": "reel",
    "legenda": "Boia preta e amarela com dois cones no alto: por qual lado você passa? É a boia cardinal, e o nome dela já dá a resposta.  Cardinal Norte: passe pelo norte dela",
    "link": "https://www.instagram.com/reel/DfzvObpJGtM/",
-   "reach": 90992,
-   "saved": 1078,
-   "shares": 1264,
-   "taxa_engaj": 10.21
+   "reach": 91147,
+   "saved": 1082,
+   "shares": 1269,
+   "taxa_engaj": 10.23
   },
   {
    "data": "2026-08-05",
@@ -160,9 +160,9 @@
    "legenda": "Quem tem a preferência no canal?  A preferência entre embarcações é pegadinha clássica no exame de Arrais-Amador - e derruba muita gente.  Quer parar de cair ne",
    "link": "https://www.instagram.com/reel/DfiKlR1OSy9/",
    "reach": 33090,
-   "saved": 296,
+   "saved": 297,
    "shares": 583,
-   "taxa_engaj": 10.5
+   "taxa_engaj": 10.51
   },
   {
    "data": "2026-07-08",
@@ -179,10 +179,10 @@
    "formato": "reel",
    "legenda": "Tanque de 90 litros, motor que gasta 15 litros por hora. Quantas horas de IDA você pode planejar? A maioria responde 6 e erra.  Na náutica de esporte e recreio ",
    "link": "https://www.instagram.com/reel/DgIY7jThxS4/",
-   "reach": 20127,
+   "reach": 20210,
    "saved": 156,
    "shares": 320,
-   "taxa_engaj": 9.49
+   "taxa_engaj": 9.46
   },
   {
    "data": "2026-08-21",
@@ -202,17 +202,17 @@
    "reach": 14763,
    "saved": 137,
    "shares": 237,
-   "taxa_engaj": 9.96
+   "taxa_engaj": 9.97
   },
   {
    "data": "2026-11-27",
    "formato": "reel",
    "legenda": "Fundo de 5 metros, você solta 10 metros de cabo e acha que fundeou. Vai garrar — e isso cai na prova de Arrais-Amador.  O que faltou chama FILAME: a proporção e",
    "link": "https://www.instagram.com/reel/DgQHYOMh6S6/",
-   "reach": 14495,
+   "reach": 14546,
    "saved": 105,
    "shares": 190,
-   "taxa_engaj": 8.29
+   "taxa_engaj": 8.28
   }
  ],
  "top_engajamento": [
@@ -251,20 +251,20 @@
    "formato": "reel",
    "legenda": "A carta náutica diz 1,5 metro de profundidade. Seu calado é 2 metros. Você encalha? Depende da maré — e maré cai na prova de Arrais-Amador.  Aula rápida do Meu ",
    "link": "https://www.instagram.com/reel/DgNfE1uJqqA/",
-   "reach": 5973,
-   "saved": 106,
-   "shares": 108,
-   "taxa_engaj": 13.59
+   "reach": 6024,
+   "saved": 107,
+   "shares": 112,
+   "taxa_engaj": 13.75
   },
   {
    "data": "2026-10-12",
    "formato": "reel",
    "legenda": "🌦️ Saber identificar as nuvens pode fazer a diferença na sua navegação e na prova de Arrais-Amador! 🚤 Aprenda meteorologia náutica com o Meu Arrais-Amador. Aces",
    "link": "https://www.instagram.com/reel/DeaXab_uApx/",
-   "reach": 4097,
+   "reach": 4105,
    "saved": 40,
    "shares": 100,
-   "taxa_engaj": 12.55
+   "taxa_engaj": 12.52
   },
   {
    "data": "2026-04-01",
@@ -311,37 +311,38 @@
    "formato": "carrossel",
    "legenda": "O través fica a quantos graus da proa? Essa é a pergunta que derruba gente boa na prova de Arrais-Amador.  Proa é 000°. A marcação relativa cresce no sentido ho",
    "link": "https://www.instagram.com/p/DgFp_qNn8SS/",
-   "reach": 2761,
+   "reach": 2765,
    "saved": 65,
    "shares": 29,
-   "taxa_engaj": 10.63
+   "taxa_engaj": 10.61
   }
  ],
  "stories_medias": {
-  "alcance": 108.0,
+  "alcance": 107.0,
   "respostas": 0.2,
-  "saidas": 15.1
+  "saidas": 15.0
  },
  "conta": [
   {
    "data": "2026-12-08",
-   "views": 1572,
-   "reach": 1242,
-   "profile_views": 13,
-   "website_clicks": 3,
-   "accounts_engaged": 63,
-   "total_interactions": 96,
-   "likes": 59,
-   "comments": 0,
-   "shares": 11,
-   "saves": 8,
+   "follower_count": "",
+   "views": 5583,
+   "reach": 3595,
+   "profile_views": 32,
+   "website_clicks": 6,
+   "accounts_engaged": 219,
+   "total_interactions": 375,
+   "likes": 233,
+   "comments": 2,
+   "shares": 46,
+   "saves": 34,
    "replies": 0,
    "follows_and_unfollows": ""
   },
   {
    "data": "2026-12-07",
    "follower_count": 0,
-   "views": 25898,
+   "views": 25904,
    "reach": 13780,
    "profile_views": 167,
    "website_clicks": 18,

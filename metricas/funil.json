@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-08T07:21-03:00",
+ "atualizado": "2026-12-08T10:21-03:00",
  "vturb": {
   "status": "ok",
   "players": [
@@ -27,12 +27,12 @@
   "dias": [
    {
     "data": "2026-12-08",
-    "plays": 15,
-    "views": 18,
-    "finalizados": 1,
-    "cliques": 2,
-    "acima_pitch": 1,
-    "conversoes": 1
+    "plays": 27,
+    "views": 32,
+    "finalizados": 2,
+    "cliques": 4,
+    "acima_pitch": 3,
+    "conversoes": 2
    },
    {
     "data": "2026-12-07",
@@ -157,7 +157,7 @@
     "views": 138,
     "finalizados": 0,
     "cliques": 6,
-    "acima_pitch": 3,
+    "acima_pitch": 2,
     "conversoes": 3
    },
    {
@@ -166,7 +166,7 @@
     "views": 104,
     "finalizados": 1,
     "cliques": 5,
-    "acima_pitch": 6,
+    "acima_pitch": 2,
     "conversoes": 1
    },
    {
@@ -175,7 +175,7 @@
     "views": 135,
     "finalizados": 4,
     "cliques": 5,
-    "acima_pitch": 6,
+    "acima_pitch": 4,
     "conversoes": 3
    },
    {
@@ -184,7 +184,7 @@
     "views": 142,
     "finalizados": 3,
     "cliques": 8,
-    "acima_pitch": 9,
+    "acima_pitch": 3,
     "conversoes": 4
    },
    {
@@ -211,7 +211,7 @@
     "views": 81,
     "finalizados": 4,
     "cliques": 2,
-    "acima_pitch": 7,
+    "acima_pitch": 6,
     "conversoes": 0
    },
    {
@@ -238,7 +238,7 @@
     "views": 104,
     "finalizados": 4,
     "cliques": 2,
-    "acima_pitch": 8,
+    "acima_pitch": 6,
     "conversoes": 1
    },
    {
@@ -247,7 +247,7 @@
     "views": 56,
     "finalizados": 5,
     "cliques": 5,
-    "acima_pitch": 12,
+    "acima_pitch": 10,
     "conversoes": 2
    },
    {
@@ -265,7 +265,7 @@
     "views": 32,
     "finalizados": 5,
     "cliques": 4,
-    "acima_pitch": 6,
+    "acima_pitch": 5,
     "conversoes": 1
    },
    {
@@ -310,7 +310,7 @@
     "views": 33,
     "finalizados": 0,
     "cliques": 1,
-    "acima_pitch": 3,
+    "acima_pitch": 2,
     "conversoes": 1
    },
    {
@@ -328,7 +328,7 @@
     "views": 17,
     "finalizados": 0,
     "cliques": 1,
-    "acima_pitch": 3,
+    "acima_pitch": 2,
     "conversoes": 0
    },
    {
@@ -337,7 +337,7 @@
     "views": 17,
     "finalizados": 1,
     "cliques": 4,
-    "acima_pitch": 6,
+    "acima_pitch": 4,
     "conversoes": 1
    },
    {
@@ -355,7 +355,7 @@
     "views": 9,
     "finalizados": 0,
     "cliques": 2,
-    "acima_pitch": 4,
+    "acima_pitch": 3,
     "conversoes": 0
    },
    {
@@ -364,7 +364,7 @@
     "views": 17,
     "finalizados": 0,
     "cliques": 3,
-    "acima_pitch": 4,
+    "acima_pitch": 3,
     "conversoes": 0
    },
    {
@@ -373,7 +373,7 @@
     "views": 7,
     "finalizados": 0,
     "cliques": 1,
-    "acima_pitch": 2,
+    "acima_pitch": 1,
     "conversoes": 0
    },
    {
@@ -382,7 +382,7 @@
     "views": 10,
     "finalizados": 0,
     "cliques": 1,
-    "acima_pitch": 3,
+    "acima_pitch": 2,
     "conversoes": 0
    },
    {
@@ -409,7 +409,7 @@
     "views": 5,
     "finalizados": 0,
     "cliques": 0,
-    "acima_pitch": 1,
+    "acima_pitch": 0,
     "conversoes": 0
    },
    {
@@ -418,7 +418,7 @@
     "views": 9,
     "finalizados": 0,
     "cliques": 1,
-    "acima_pitch": 2,
+    "acima_pitch": 1,
     "conversoes": 0
    },
    {
@@ -510,15 +510,15 @@
     ]
    },
    "2026-11-29": {
-    "fb": [
-     78,
-     7,
-     2
-    ],
     "instagram": [
      44,
      3,
      1
+    ],
+    "fb": [
+     78,
+     7,
+     2
     ],
     "sem UTM": [
      0,
@@ -544,15 +544,15 @@
     ]
    },
    "2026-12-01": {
-    "fb": [
-     83,
-     9,
-     2
-    ],
     "instagram": [
      46,
      2,
      0
+    ],
+    "fb": [
+     83,
+     9,
+     2
     ],
     "sem UTM": [
      0,
@@ -578,15 +578,15 @@
     ]
    },
    "2026-12-03": {
-    "fb": [
-     54,
-     7,
-     3
-    ],
     "instagram": [
      21,
      4,
      1
+    ],
+    "fb": [
+     54,
+     7,
+     3
     ],
     "sem UTM": [
      0,
@@ -595,15 +595,15 @@
     ]
    },
    "2026-12-04": {
-    "instagram": [
-     41,
-     3,
-     1
-    ],
     "fb": [
-     58,
+     59,
      4,
      3
+    ],
+    "instagram": [
+     40,
+     3,
+     1
     ],
     "sem UTM": [
      0,
@@ -612,15 +612,15 @@
     ]
    },
    "2026-12-05": {
-    "fb": [
-     59,
-     2,
-     1
-    ],
     "instagram": [
      36,
-     3,
+     2,
      0
+    ],
+    "fb": [
+     59,
+     3,
+     1
     ],
     "sem UTM": [
      0,
@@ -629,15 +629,15 @@
     ]
    },
    "2026-12-06": {
-    "instagram": [
-     48,
-     2,
-     0
-    ],
     "fb": [
      76,
      6,
      1
+    ],
+    "instagram": [
+     48,
+     2,
+     0
     ],
     "sem UTM": [
      0,
@@ -646,15 +646,15 @@
     ]
    },
    "2026-12-07": {
-    "instagram": [
-     95,
-     1,
-     0
-    ],
     "fb": [
      49,
      5,
      3
+    ],
+    "instagram": [
+     95,
+     1,
+     0
     ],
     "sem UTM": [
      0,
@@ -664,12 +664,12 @@
    },
    "2026-12-08": {
     "instagram": [
-     5,
-     1,
-     0
+     8,
+     3,
+     1
     ],
     "fb": [
-     11,
+     18,
      1,
      1
     ],
@@ -1171,34 +1171,34 @@
   },
   "janelas": {
    "1": {
-    "tempo_medio_s": 109,
-    "retencao": 13.4,
-    "minutos": 27
+    "tempo_medio_s": 150,
+    "retencao": 18.4,
+    "minutos": 67
    },
    "3": {
-    "tempo_medio_s": 87,
-    "retencao": 10.7,
-    "minutos": 417
+    "tempo_medio_s": 92,
+    "retencao": 11.2,
+    "minutos": 457
    },
    "7": {
-    "tempo_medio_s": 112,
-    "retencao": 13.7,
-    "minutos": 1326
+    "tempo_medio_s": 113,
+    "retencao": 13.9,
+    "minutos": 1367
    },
    "14": {
     "tempo_medio_s": 113,
-    "retencao": 13.7,
-    "minutos": 2788
+    "retencao": 13.8,
+    "minutos": 2828
    },
    "30": {
     "tempo_medio_s": 140,
-    "retencao": 15.0,
-    "minutos": 5149
+    "retencao": 15.1,
+    "minutos": 5189
    },
    "90": {
     "tempo_medio_s": 150,
     "retencao": 15.7,
-    "minutos": 5819
+    "minutos": 5860
    }
   },
   "curva": {
@@ -1211,7 +1211,7 @@
     ],
     [
      5,
-     21.0
+     22.0
     ],
     [
      10,
@@ -1219,7 +1219,7 @@
     ],
     [
      15,
-     8.5
+     9.0
     ],
     [
      20,
@@ -1431,7 +1431,7 @@
     ],
     [
      425,
-     0.5
+     1.0
     ],
     [
      430,
@@ -1518,18 +1518,18 @@
  },
  "kiwify": {
   "status": "ok",
-  "vendas_lidas": 326,
+  "vendas_lidas": 329,
   "dias": [
    {
     "data": "2026-12-08",
-    "vendas": 3,
-    "bruto": 281.0,
-    "liquido": 250.76,
-    "ig_vendas": 0,
-    "ig_liquido": 0.0,
+    "vendas": 5,
+    "bruto": 582.49,
+    "liquido": 479.44,
+    "ig_vendas": 2,
+    "ig_liquido": 228.68,
     "pendentes": 0,
     "devolvidas": 0,
-    "recusadas": 0
+    "recusadas": 1
    },
    {
     "data": "2026-12-07",
@@ -2326,6 +2326,10 @@
   ],
   "por_origem": {
    "2026-12-08": {
+    "instagram": [
+     2,
+     228.68
+    ],
     "fb": [
      3,
      250.76
@@ -2846,6 +2850,10 @@
   },
   "por_campanha": {
    "2026-12-08": {
+    "organico": [
+     2,
+     228.68
+    ],
     "RVD - CBO|120252058419090190": [
      3,
      250.76
@@ -3386,6 +3394,10 @@
   },
   "por_meio": {
    "2026-12-08": {
+    "bio": [
+     2,
+     228.68
+    ],
     "VD01 — Cópia|120252058419120190": [
      3,
      250.76
@@ -3962,13 +3974,13 @@
   },
   "produtos": {
    "2026-12-08": {
-    "Aulão de Véspera": [
-     1,
-     49.39
-    ],
     "Meu Arrais-Amador": [
-     1,
-     176.8
+     2,
+     353.6
+    ],
+    "Aulão de Véspera": [
+     2,
+     101.27
     ],
     "314 Questões Essenciais para Revisão -  Arrais-Amador e Motonauta": [
      1,
