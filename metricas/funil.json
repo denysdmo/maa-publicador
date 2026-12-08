@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-08T01:01-03:00",
+ "atualizado": "2026-12-08T04:11-03:00",
  "vturb": {
   "status": "ok",
   "players": [
@@ -28,7 +28,7 @@
    {
     "data": "2026-12-08",
     "plays": 2,
-    "views": 3,
+    "views": 4,
     "finalizados": 0,
     "cliques": 0,
     "acima_pitch": 0,
@@ -561,15 +561,15 @@
     ]
    },
    "2026-12-02": {
-    "fb": [
-     98,
-     9,
-     3
-    ],
     "instagram": [
      44,
      7,
      2
+    ],
+    "fb": [
+     98,
+     9,
+     3
     ],
     "sem UTM": [
      0,
@@ -706,12 +706,12 @@
     ]
    },
    "2026-10-27": {
-    "instagram": [
+    "facebook_mobile_reels": [
      1,
      0,
      0
     ],
-    "facebook_mobile_reels": [
+    "instagram": [
      1,
      0,
      0
@@ -742,14 +742,14 @@
     ]
    },
    "2026-10-30": {
+    "facebook_notification": [
+     1,
+     0,
+     0
+    ],
     "instagram": [
      3,
      1,
-     0
-    ],
-    "facebook_mobile_reels": [
-     1,
-     0,
      0
     ],
     "facebook_mobile_feed": [
@@ -757,21 +757,21 @@
      0,
      0
     ],
-    "facebook_notification": [
+    "facebook_mobile_reels": [
      1,
      0,
      0
     ]
    },
    "2026-10-31": {
-    "facebook_mobile_reels": [
-     2,
-     1,
-     0
-    ],
     "instagram": [
      2,
      0,
+     0
+    ],
+    "facebook_mobile_reels": [
+     2,
+     1,
      0
     ]
    },
@@ -788,9 +788,9 @@
     ]
    },
    "2026-11-02": {
-    "facebook_stories": [
-     1,
-     0,
+    "instagram": [
+     5,
+     2,
      0
     ],
     "facebook_mobile_reels": [
@@ -798,18 +798,13 @@
      0,
      0
     ],
-    "instagram": [
-     5,
-     2,
+    "facebook_stories": [
+     1,
+     0,
      0
     ]
    },
    "2026-11-03": {
-    "facebook_mobile_feed": [
-     2,
-     0,
-     0
-    ],
     "facebook_mobile_reels": [
      1,
      1,
@@ -819,6 +814,11 @@
      3,
      1,
      1
+    ],
+    "facebook_mobile_feed": [
+     2,
+     0,
+     0
     ]
    },
    "2026-11-04": {
@@ -827,15 +827,15 @@
      1,
      0
     ],
-    "instagram": [
-     8,
-     3,
-     1
-    ],
     "facebook_mobile_reels": [
      2,
      0,
      0
+    ],
+    "instagram": [
+     8,
+     3,
+     1
     ],
     "facebook_instream_video": [
      1,
@@ -844,22 +844,22 @@
     ]
    },
    "2026-11-05": {
-    "facebook_mobile_feed": [
-     3,
-     0,
-     0
-    ],
     "instagram": [
      8,
      1,
      0
     ],
-    "facebook_mobile_reels": [
-     1,
+    "facebook_mobile_feed": [
+     3,
      0,
      0
     ],
     "fb": [
+     1,
+     0,
+     0
+    ],
+    "facebook_mobile_reels": [
      1,
      0,
      0
@@ -893,20 +893,20 @@
     ]
    },
    "2026-11-07": {
-    "instagram": [
-     9,
-     1,
-     1
+    "facebook_stories": [
+     3,
+     0,
+     0
     ],
     "facebook_instream_video": [
      1,
      0,
      0
     ],
-    "facebook_stories": [
-     3,
-     0,
-     0
+    "instagram": [
+     9,
+     1,
+     1
     ],
     "facebook_mobile_feed": [
      9,
@@ -925,16 +925,6 @@
     ]
    },
    "2026-11-08": {
-    "facebook_instream_video": [
-     0,
-     0,
-     0
-    ],
-    "instagram": [
-     5,
-     0,
-     0
-    ],
     "facebook_mobile_feed": [
      2,
      0,
@@ -944,26 +934,9 @@
      0,
      0,
      0
-    ]
-   },
-   "2026-11-09": {
-    "fb": [
-     1,
-     0,
-     0
-    ],
-    "facebook_mobile_reels": [
-     1,
-     0,
-     0
     ],
     "instagram": [
-     12,
-     4,
-     1
-    ],
-    "facebook_mobile_feed": [
-     3,
+     5,
      0,
      0
     ],
@@ -973,7 +946,39 @@
      0
     ]
    },
+   "2026-11-09": {
+    "facebook_mobile_reels": [
+     1,
+     0,
+     0
+    ],
+    "facebook_mobile_feed": [
+     3,
+     0,
+     0
+    ],
+    "fb": [
+     1,
+     0,
+     0
+    ],
+    "instagram": [
+     12,
+     4,
+     1
+    ],
+    "facebook_instream_video": [
+     0,
+     0,
+     0
+    ]
+   },
    "2026-11-10": {
+    "facebook_mobile_feed": [
+     3,
+     2,
+     1
+    ],
     "instagram": [
      5,
      0,
@@ -984,20 +989,15 @@
      1,
      0
     ],
-    "facebook_instream_video": [
-     0,
-     0,
-     0
-    ],
-    "facebook_mobile_feed": [
-     3,
-     2,
-     1
-    ],
     "facebook_mobile_reels": [
      4,
      1,
      1
+    ],
+    "facebook_instream_video": [
+     0,
+     0,
+     0
     ]
    },
    "2026-11-11": {
@@ -1027,15 +1027,15 @@
     ]
    },
    "2026-11-14": {
-    "fb": [
-     39,
-     4,
-     2
-    ],
     "instagram": [
      3,
      1,
      0
+    ],
+    "fb": [
+     39,
+     4,
+     2
     ]
    },
    "2026-11-15": {
@@ -1063,11 +1063,6 @@
     ]
    },
    "2026-11-17": {
-    "instagram": [
-     25,
-     2,
-     2
-    ],
     "facebook_mobile_reels": [
      0,
      0,
@@ -1077,17 +1072,22 @@
      41,
      2,
      2
+    ],
+    "instagram": [
+     25,
+     2,
+     2
     ]
    },
    "2026-11-18": {
-    "fb": [
-     45,
-     2,
-     0
-    ],
     "instagram": [
      9,
      0,
+     0
+    ],
+    "fb": [
+     45,
+     2,
      0
     ],
     "facebook_mobile_feed": [
@@ -1157,15 +1157,15 @@
     ]
    },
    "2026-11-24": {
-    "instagram": [
-     34,
-     3,
-     2
-    ],
     "fb": [
      21,
      2,
      1
+    ],
+    "instagram": [
+     34,
+     3,
+     2
     ]
    }
   },
