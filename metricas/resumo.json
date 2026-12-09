@@ -1,64 +1,64 @@
 {
- "atualizado": "2026-12-08T19:41-03:00",
- "seguidores": 22749,
+ "atualizado": "2026-12-08T22:51-03:00",
+ "seguidores": 22772,
  "publicacoes": 158,
  "por_formato": {
   "carrossel": {
    "posts": 44,
-   "alcance": 705.4,
-   "salvos": 7.8,
+   "alcance": 708.2,
+   "salvos": 7.9,
    "compart": 5.0,
    "engaj": 3.9
   },
   "post": {
    "posts": 19,
-   "alcance": 2332.4,
+   "alcance": 2333.4,
    "salvos": 29.1,
    "compart": 27.7,
    "engaj": 4.8
   },
   "reel": {
    "posts": 97,
-   "alcance": 9418.5,
-   "salvos": 79.1,
-   "compart": 136.2,
+   "alcance": 9434.0,
+   "salvos": 79.2,
+   "compart": 136.5,
    "engaj": 5.8
   }
  },
  "por_dia": {
   "seg": {
    "posts": 32,
-   "alcance": 18740.9
+   "alcance": 18771.0
   },
   "ter": {
    "posts": 24,
-   "alcance": 2440.7
+   "alcance": 2457.0
   },
   "qua": {
    "posts": 23,
-   "alcance": 5583.2
+   "alcance": 5584.5
   },
   "qui": {
    "posts": 25,
-   "alcance": 3767.8
+   "alcance": 3771.5
   },
   "sex": {
    "posts": 35,
-   "alcance": 2591.7
+   "alcance": 2596.2
   },
   "sáb": {
    "posts": 10,
-   "alcance": 796.3
+   "alcance": 796.6
   },
   "dom": {
    "posts": 11,
-   "alcance": 852.9
+   "alcance": 853.4
   }
  },
  "por_hora": {
   "08": {
    "posts": 1,
-   "alcance": 814.0
+   "alcance": 823.0
   },
   "09": {
    "posts": 1,
@@ -70,11 +70,11 @@
   },
   "12": {
    "posts": 19,
-   "alcance": 1240.0
+   "alcance": 1242.9
   },
   "13": {
    "posts": 55,
-   "alcance": 14473.0
+   "alcance": 14497.6
   },
   "14": {
    "posts": 14,
@@ -82,19 +82,19 @@
   },
   "15": {
    "posts": 10,
-   "alcance": 1709.2
+   "alcance": 1715.2
   },
   "16": {
    "posts": 8,
-   "alcance": 741.0
+   "alcance": 742.6
   },
   "17": {
    "posts": 6,
-   "alcance": 6417.7
+   "alcance": 6442.0
   },
   "18": {
    "posts": 9,
-   "alcance": 971.1
+   "alcance": 971.4
   },
   "19": {
    "posts": 18,
@@ -102,7 +102,7 @@
   },
   "20": {
    "posts": 6,
-   "alcance": 1601.8
+   "alcance": 1602.3
   },
   "21": {
    "posts": 1,
@@ -129,9 +129,9 @@
    "formato": "reel",
    "legenda": "Boia preta e amarela com dois cones no alto: por qual lado você passa? É a boia cardinal, e o nome dela já dá a resposta.  Cardinal Norte: passe pelo norte dela",
    "link": "https://www.instagram.com/reel/DfzvObpJGtM/",
-   "reach": 91298,
+   "reach": 91417,
    "saved": 1089,
-   "shares": 1271,
+   "shares": 1275,
    "taxa_engaj": 10.25
   },
   {
@@ -159,10 +159,10 @@
    "formato": "reel",
    "legenda": "Quem tem a preferência no canal?  A preferência entre embarcações é pegadinha clássica no exame de Arrais-Amador - e derruba muita gente.  Quer parar de cair ne",
    "link": "https://www.instagram.com/reel/DfiKlR1OSy9/",
-   "reach": 33195,
+   "reach": 33281,
    "saved": 297,
-   "shares": 585,
-   "taxa_engaj": 10.5
+   "shares": 586,
+   "taxa_engaj": 10.48
   },
   {
    "data": "2026-07-08",
@@ -179,10 +179,10 @@
    "formato": "reel",
    "legenda": "Tanque de 90 litros, motor que gasta 15 litros por hora. Quantas horas de IDA você pode planejar? A maioria responde 6 e erra.  Na náutica de esporte e recreio ",
    "link": "https://www.instagram.com/reel/DgIY7jThxS4/",
-   "reach": 20497,
+   "reach": 20632,
    "saved": 159,
    "shares": 324,
-   "taxa_engaj": 9.45
+   "taxa_engaj": 9.4
   },
   {
    "data": "2026-08-21",
@@ -195,6 +195,16 @@
    "taxa_engaj": "11.81"
   },
   {
+   "data": "2026-11-27",
+   "formato": "reel",
+   "legenda": "Fundo de 5 metros, você solta 10 metros de cabo e acha que fundeou. Vai garrar — e isso cai na prova de Arrais-Amador.  O que faltou chama FILAME: a proporção e",
+   "link": "https://www.instagram.com/reel/DgQHYOMh6S6/",
+   "reach": 14776,
+   "saved": 105,
+   "shares": 194,
+   "taxa_engaj": 8.28
+  },
+  {
    "data": "2026-10-09",
    "formato": "reel",
    "legenda": "🚤 Você conhece esses sinais de navegação fluvial? Eles podem fazer a diferença na sua prova!  Estude com método e prepare-se para passar de primeira! ⚓  👉 Acess",
@@ -203,16 +213,6 @@
    "saved": "137",
    "shares": "238",
    "taxa_engaj": "9.99"
-  },
-  {
-   "data": "2026-11-27",
-   "formato": "reel",
-   "legenda": "Fundo de 5 metros, você solta 10 metros de cabo e acha que fundeou. Vai garrar — e isso cai na prova de Arrais-Amador.  O que faltou chama FILAME: a proporção e",
-   "link": "https://www.instagram.com/reel/DgQHYOMh6S6/",
-   "reach": 14697,
-   "saved": 105,
-   "shares": 190,
-   "taxa_engaj": 8.22
   }
  ],
  "top_engajamento": [
@@ -251,10 +251,10 @@
    "formato": "reel",
    "legenda": "A carta náutica diz 1,5 metro de profundidade. Seu calado é 2 metros. Você encalha? Depende da maré — e maré cai na prova de Arrais-Amador.  Aula rápida do Meu ",
    "link": "https://www.instagram.com/reel/DgNfE1uJqqA/",
-   "reach": 6113,
-   "saved": 109,
+   "reach": 6144,
+   "saved": 110,
    "shares": 113,
-   "taxa_engaj": 13.7
+   "taxa_engaj": 13.68
   },
   {
    "data": "2026-10-12",
@@ -318,7 +318,7 @@
   }
  ],
  "stories_medias": {
-  "alcance": 107.9,
+  "alcance": 107.7,
   "respostas": 0.2,
   "saidas": 15.1
  },
@@ -326,23 +326,23 @@
   {
    "data": "2026-12-08",
    "follower_count": "",
-   "views": 18430,
-   "reach": 11487,
-   "profile_views": 107,
+   "views": 23367,
+   "reach": 13730,
+   "profile_views": 130,
    "website_clicks": 12,
-   "accounts_engaged": 588,
-   "total_interactions": 985,
-   "likes": 611,
-   "comments": 4,
-   "shares": 126,
-   "saves": 100,
+   "accounts_engaged": 710,
+   "total_interactions": 1196,
+   "likes": 746,
+   "comments": 5,
+   "shares": 152,
+   "saves": 122,
    "replies": 0,
    "follows_and_unfollows": ""
   },
   {
    "data": "2026-12-07",
    "follower_count": 0,
-   "views": 25911,
+   "views": 25912,
    "reach": 13780,
    "profile_views": 167,
    "website_clicks": 18,
