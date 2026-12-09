@@ -1,25 +1,25 @@
 {
- "atualizado": "2026-12-09T02:01-03:00",
- "seguidores": 22783,
+ "atualizado": "2026-12-09T05:01-03:00",
+ "seguidores": 22785,
  "publicacoes": 158,
  "por_formato": {
   "carrossel": {
    "posts": 44,
-   "alcance": 709.5,
+   "alcance": 709.7,
    "salvos": 8.0,
    "compart": 5.0,
    "engaj": 3.9
   },
   "post": {
    "posts": 19,
-   "alcance": 2333.6,
+   "alcance": 2333.7,
    "salvos": 29.1,
    "compart": 27.7,
    "engaj": 4.8
   },
   "reel": {
    "posts": 97,
-   "alcance": 9440.7,
+   "alcance": 9442.1,
    "salvos": 79.3,
    "compart": 136.6,
    "engaj": 5.8
@@ -28,23 +28,23 @@
  "por_dia": {
   "seg": {
    "posts": 32,
-   "alcance": 18783.8
+   "alcance": 18785.8
   },
   "ter": {
    "posts": 24,
-   "alcance": 2463.6
+   "alcance": 2465.9
   },
   "qua": {
    "posts": 23,
-   "alcance": 5584.6
+   "alcance": 5584.7
   },
   "qui": {
    "posts": 25,
-   "alcance": 3772.9
+   "alcance": 3773.3
   },
   "sex": {
    "posts": 35,
-   "alcance": 2599.3
+   "alcance": 2599.7
   },
   "sáb": {
    "posts": 10,
@@ -58,7 +58,7 @@
  "por_hora": {
   "08": {
    "posts": 1,
-   "alcance": 834.0
+   "alcance": 835.0
   },
   "09": {
    "posts": 1,
@@ -70,11 +70,11 @@
   },
   "12": {
    "posts": 19,
-   "alcance": 1244.5
+   "alcance": 1244.8
   },
   "13": {
    "posts": 55,
-   "alcance": 14508.9
+   "alcance": 14510.5
   },
   "14": {
    "posts": 14,
@@ -82,7 +82,7 @@
   },
   "15": {
    "posts": 10,
-   "alcance": 1718.3
+   "alcance": 1720.7
   },
   "16": {
    "posts": 8,
@@ -90,7 +90,7 @@
   },
   "17": {
    "posts": 6,
-   "alcance": 6445.7
+   "alcance": 6449.7
   },
   "18": {
    "posts": 9,
@@ -132,7 +132,7 @@
    "reach": 91427,
    "saved": 1090,
    "shares": 1277,
-   "taxa_engaj": 10.26
+   "taxa_engaj": 10.27
   },
   {
    "data": "2026-08-05",
@@ -159,10 +159,10 @@
    "formato": "reel",
    "legenda": "Quem tem a preferência no canal?  A preferência entre embarcações é pegadinha clássica no exame de Arrais-Amador - e derruba muita gente.  Quer parar de cair ne",
    "link": "https://www.instagram.com/reel/DfiKlR1OSy9/",
-   "reach": 33281,
+   "reach": 33304,
    "saved": 297,
    "shares": 586,
-   "taxa_engaj": 10.49
+   "taxa_engaj": 10.48
   },
   {
    "data": "2026-07-08",
@@ -179,7 +179,7 @@
    "formato": "reel",
    "legenda": "Tanque de 90 litros, motor que gasta 15 litros por hora. Quantas horas de IDA você pode planejar? A maioria responde 6 e erra.  Na náutica de esporte e recreio ",
    "link": "https://www.instagram.com/reel/DgIY7jThxS4/",
-   "reach": 20689,
+   "reach": 20701,
    "saved": 159,
    "shares": 324,
    "taxa_engaj": 9.38
@@ -199,7 +199,7 @@
    "formato": "reel",
    "legenda": "Fundo de 5 metros, você solta 10 metros de cabo e acha que fundeou. Vai garrar — e isso cai na prova de Arrais-Amador.  O que faltou chama FILAME: a proporção e",
    "link": "https://www.instagram.com/reel/DgQHYOMh6S6/",
-   "reach": 14823,
+   "reach": 14833,
    "saved": 105,
    "shares": 194,
    "taxa_engaj": 8.27
@@ -251,7 +251,7 @@
    "formato": "reel",
    "legenda": "A carta náutica diz 1,5 metro de profundidade. Seu calado é 2 metros. Você encalha? Depende da maré — e maré cai na prova de Arrais-Amador.  Aula rápida do Meu ",
    "link": "https://www.instagram.com/reel/DgNfE1uJqqA/",
-   "reach": 6153,
+   "reach": 6158,
    "saved": 111,
    "shares": 114,
    "taxa_engaj": 13.77
@@ -320,22 +320,37 @@
  "stories_medias": {
   "alcance": 108.1,
   "respostas": 0.2,
-  "saidas": 15.1
+  "saidas": 15.2
  },
  "conta": [
   {
+   "data": "2026-12-09",
+   "views": 0,
+   "reach": 0,
+   "profile_views": 0,
+   "website_clicks": 0,
+   "accounts_engaged": 0,
+   "total_interactions": 0,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "replies": 0,
+   "follows_and_unfollows": ""
+  },
+  {
    "data": "2026-12-08",
-   "follower_count": "",
-   "views": 25244,
-   "reach": 14595,
-   "profile_views": 142,
+   "follower_count": 0,
+   "views": 25666,
+   "reach": 14790,
+   "profile_views": 146,
    "website_clicks": 14,
-   "accounts_engaged": 766,
-   "total_interactions": 1302,
-   "likes": 829,
+   "accounts_engaged": 773,
+   "total_interactions": 1321,
+   "likes": 846,
    "comments": 5,
    "shares": 159,
-   "saves": 130,
+   "saves": 132,
    "replies": 0,
    "follows_and_unfollows": ""
   },
@@ -789,7 +804,7 @@
   },
   {
    "data": "2026-11-09",
-   "follower_count": 72,
+   "follower_count": "72",
    "views": "10557",
    "reach": "6833",
    "profile_views": "79",
