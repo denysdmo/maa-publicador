@@ -1,25 +1,25 @@
 {
- "atualizado": "2026-12-10T02:41-03:00",
- "seguidores": 22862,
+ "atualizado": "2026-12-10T05:51-03:00",
+ "seguidores": 22863,
  "publicacoes": 159,
  "por_formato": {
   "carrossel": {
    "posts": 44,
-   "alcance": 719.7,
+   "alcance": 720.0,
    "salvos": 8.1,
    "compart": 5.1,
    "engaj": 3.9
   },
   "post": {
    "posts": 20,
-   "alcance": 2233.9,
+   "alcance": 2234.2,
    "salvos": 27.6,
    "compart": 26.3,
    "engaj": 4.6
   },
   "reel": {
    "posts": 97,
-   "alcance": 9481.6,
+   "alcance": 9482.8,
    "salvos": 79.8,
    "compart": 137.3,
    "engaj": 5.8
@@ -28,27 +28,27 @@
  "por_dia": {
   "seg": {
    "posts": 32,
-   "alcance": 18853.4
+   "alcance": 18855.3
   },
   "ter": {
    "posts": 24,
-   "alcance": 2507.8
+   "alcance": 2508.5
   },
   "qua": {
    "posts": 24,
-   "alcance": 5366.1
+   "alcance": 5366.3
   },
   "qui": {
    "posts": 25,
-   "alcance": 3792.0
+   "alcance": 3792.6
   },
   "sex": {
    "posts": 35,
-   "alcance": 2617.1
+   "alcance": 2618.0
   },
   "sáb": {
    "posts": 10,
-   "alcance": 797.4
+   "alcance": 797.6
   },
   "dom": {
    "posts": 11,
@@ -70,11 +70,11 @@
   },
   "12": {
    "posts": 19,
-   "alcance": 1258.7
+   "alcance": 1259.6
   },
   "13": {
    "posts": 56,
-   "alcance": 14317.1
+   "alcance": 14319.1
   },
   "14": {
    "posts": 14,
@@ -82,11 +82,11 @@
   },
   "15": {
    "posts": 10,
-   "alcance": 1761.7
+   "alcance": 1762.4
   },
   "16": {
    "posts": 8,
-   "alcance": 743.2
+   "alcance": 743.8
   },
   "17": {
    "posts": 6,
@@ -102,7 +102,7 @@
   },
   "20": {
    "posts": 6,
-   "alcance": 1606.3
+   "alcance": 1606.5
   },
   "21": {
    "posts": 1,
@@ -130,7 +130,7 @@
    "legenda": "Boia preta e amarela com dois cones no alto: por qual lado você passa? É a boia cardinal, e o nome dela já dá a resposta.  Cardinal Norte: passe pelo norte dela",
    "link": "https://www.instagram.com/reel/DfzvObpJGtM/",
    "reach": 91845,
-   "saved": 1101,
+   "saved": 1103,
    "shares": 1286,
    "taxa_engaj": 10.29
   },
@@ -179,10 +179,10 @@
    "formato": "reel",
    "legenda": "Tanque de 90 litros, motor que gasta 15 litros por hora. Quantas horas de IDA você pode planejar? A maioria responde 6 e erra.  Na náutica de esporte e recreio ",
    "link": "https://www.instagram.com/reel/DgIY7jThxS4/",
-   "reach": 21052,
-   "saved": 159,
+   "reach": 21059,
+   "saved": 160,
    "shares": 327,
-   "taxa_engaj": 9.31
+   "taxa_engaj": 9.32
   },
   {
    "data": "2026-08-21",
@@ -199,7 +199,7 @@
    "formato": "reel",
    "legenda": "Fundo de 5 metros, você solta 10 metros de cabo e acha que fundeou. Vai garrar — e isso cai na prova de Arrais-Amador.  O que faltou chama FILAME: a proporção e",
    "link": "https://www.instagram.com/reel/DgQHYOMh6S6/",
-   "reach": 15073,
+   "reach": 15090,
    "saved": 110,
    "shares": 199,
    "taxa_engaj": 8.36
@@ -324,18 +324,33 @@
  },
  "conta": [
   {
+   "data": "2026-12-10",
+   "views": 136,
+   "reach": 125,
+   "profile_views": 0,
+   "website_clicks": 0,
+   "accounts_engaged": 2,
+   "total_interactions": 2,
+   "likes": 1,
+   "comments": 0,
+   "shares": 0,
+   "saves": 1,
+   "replies": 0,
+   "follows_and_unfollows": ""
+  },
+  {
    "data": "2026-12-09",
-   "follower_count": "",
-   "views": 19103,
-   "reach": 11117,
+   "follower_count": 0,
+   "views": 19364,
+   "reach": 11299,
    "profile_views": 113,
    "website_clicks": 12,
-   "accounts_engaged": 329,
-   "total_interactions": 597,
-   "likes": 343,
+   "accounts_engaged": 331,
+   "total_interactions": 606,
+   "likes": 347,
    "comments": 2,
-   "shares": 88,
-   "saves": 61,
+   "shares": 89,
+   "saves": 64,
    "replies": 1,
    "follows_and_unfollows": ""
   },
@@ -789,7 +804,7 @@
   },
   {
    "data": "2026-11-10",
-   "follower_count": 33,
+   "follower_count": "33",
    "views": "11441",
    "reach": "7144",
    "profile_views": "73",
