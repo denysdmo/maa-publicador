@@ -1,26 +1,26 @@
 {
- "atualizado": "2026-12-10T05:51-03:00",
- "seguidores": 22863,
+ "atualizado": "2026-12-10T09:01-03:00",
+ "seguidores": 22871,
  "publicacoes": 159,
  "por_formato": {
   "carrossel": {
    "posts": 44,
-   "alcance": 720.0,
+   "alcance": 720.9,
    "salvos": 8.1,
    "compart": 5.1,
    "engaj": 3.9
   },
   "post": {
    "posts": 20,
-   "alcance": 2234.2,
+   "alcance": 2234.7,
    "salvos": 27.6,
    "compart": 26.3,
    "engaj": 4.6
   },
   "reel": {
    "posts": 97,
-   "alcance": 9482.8,
-   "salvos": 79.8,
+   "alcance": 9485.9,
+   "salvos": 79.9,
    "compart": 137.3,
    "engaj": 5.8
   }
@@ -28,27 +28,27 @@
  "por_dia": {
   "seg": {
    "posts": 32,
-   "alcance": 18855.3
+   "alcance": 18860.8
   },
   "ter": {
    "posts": 24,
-   "alcance": 2508.5
+   "alcance": 2511.5
   },
   "qua": {
    "posts": 24,
-   "alcance": 5366.3
+   "alcance": 5366.8
   },
   "qui": {
    "posts": 25,
-   "alcance": 3792.6
+   "alcance": 3793.7
   },
   "sex": {
    "posts": 35,
-   "alcance": 2618.0
+   "alcance": 2620.0
   },
   "sáb": {
    "posts": 10,
-   "alcance": 797.6
+   "alcance": 797.7
   },
   "dom": {
    "posts": 11,
@@ -58,7 +58,7 @@
  "por_hora": {
   "08": {
    "posts": 1,
-   "alcance": 881.0
+   "alcance": 886.0
   },
   "09": {
    "posts": 1,
@@ -70,11 +70,11 @@
   },
   "12": {
    "posts": 19,
-   "alcance": 1259.6
+   "alcance": 1261.1
   },
   "13": {
    "posts": 56,
-   "alcance": 14319.1
+   "alcance": 14324.1
   },
   "14": {
    "posts": 14,
@@ -82,7 +82,7 @@
   },
   "15": {
    "posts": 10,
-   "alcance": 1762.4
+   "alcance": 1764.8
   },
   "16": {
    "posts": 8,
@@ -90,7 +90,7 @@
   },
   "17": {
    "posts": 6,
-   "alcance": 6477.5
+   "alcance": 6479.0
   },
   "18": {
    "posts": 9,
@@ -129,8 +129,8 @@
    "formato": "reel",
    "legenda": "Boia preta e amarela com dois cones no alto: por qual lado você passa? É a boia cardinal, e o nome dela já dá a resposta.  Cardinal Norte: passe pelo norte dela",
    "link": "https://www.instagram.com/reel/DfzvObpJGtM/",
-   "reach": 91845,
-   "saved": 1103,
+   "reach": 91932,
+   "saved": 1104,
    "shares": 1286,
    "taxa_engaj": 10.29
   },
@@ -179,10 +179,10 @@
    "formato": "reel",
    "legenda": "Tanque de 90 litros, motor que gasta 15 litros por hora. Quantas horas de IDA você pode planejar? A maioria responde 6 e erra.  Na náutica de esporte e recreio ",
    "link": "https://www.instagram.com/reel/DgIY7jThxS4/",
-   "reach": 21059,
+   "reach": 21090,
    "saved": 160,
-   "shares": 327,
-   "taxa_engaj": 9.32
+   "shares": 329,
+   "taxa_engaj": 9.34
   },
   {
    "data": "2026-08-21",
@@ -199,8 +199,8 @@
    "formato": "reel",
    "legenda": "Fundo de 5 metros, você solta 10 metros de cabo e acha que fundeou. Vai garrar — e isso cai na prova de Arrais-Amador.  O que faltou chama FILAME: a proporção e",
    "link": "https://www.instagram.com/reel/DgQHYOMh6S6/",
-   "reach": 15090,
-   "saved": 110,
+   "reach": 15137,
+   "saved": 111,
    "shares": 199,
    "taxa_engaj": 8.36
   },
@@ -251,10 +251,10 @@
    "formato": "reel",
    "legenda": "A carta náutica diz 1,5 metro de profundidade. Seu calado é 2 metros. Você encalha? Depende da maré — e maré cai na prova de Arrais-Amador.  Aula rápida do Meu ",
    "link": "https://www.instagram.com/reel/DgNfE1uJqqA/",
-   "reach": 6264,
+   "reach": 6275,
    "saved": 111,
    "shares": 116,
-   "taxa_engaj": 13.71
+   "taxa_engaj": 13.69
   },
   {
    "data": "2026-10-12",
@@ -318,31 +318,32 @@
   }
  ],
  "stories_medias": {
-  "alcance": 107.4,
+  "alcance": 107.1,
   "respostas": 0.2,
   "saidas": 15.0
  },
  "conta": [
   {
    "data": "2026-12-10",
-   "views": 136,
-   "reach": 125,
-   "profile_views": 0,
+   "follower_count": "",
+   "views": 3334,
+   "reach": 2518,
+   "profile_views": 9,
    "website_clicks": 0,
-   "accounts_engaged": 2,
-   "total_interactions": 2,
-   "likes": 1,
+   "accounts_engaged": 43,
+   "total_interactions": 61,
+   "likes": 33,
    "comments": 0,
-   "shares": 0,
-   "saves": 1,
+   "shares": 11,
+   "saves": 6,
    "replies": 0,
    "follows_and_unfollows": ""
   },
   {
    "data": "2026-12-09",
    "follower_count": 0,
-   "views": 19364,
-   "reach": 11299,
+   "views": 19368,
+   "reach": 11305,
    "profile_views": 113,
    "website_clicks": 12,
    "accounts_engaged": 331,
