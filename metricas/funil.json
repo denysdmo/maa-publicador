@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T09:01-03:00",
+ "atualizado": "2026-12-10T12:11-03:00",
  "vturb": {
   "status": "ok",
   "players": [
@@ -27,12 +27,12 @@
   "dias": [
    {
     "data": "2026-12-10",
-    "plays": 34,
-    "views": 41,
-    "finalizados": 2,
-    "cliques": 1,
-    "acima_pitch": 4,
-    "conversoes": 1
+    "plays": 60,
+    "views": 77,
+    "finalizados": 4,
+    "cliques": 4,
+    "acima_pitch": 5,
+    "conversoes": 2
    },
    {
     "data": "2026-12-09",
@@ -175,7 +175,7 @@
     "views": 138,
     "finalizados": 0,
     "cliques": 6,
-    "acima_pitch": 2,
+    "acima_pitch": 5,
     "conversoes": 3
    },
    {
@@ -184,7 +184,7 @@
     "views": 104,
     "finalizados": 1,
     "cliques": 5,
-    "acima_pitch": 2,
+    "acima_pitch": 9,
     "conversoes": 1
    },
    {
@@ -193,7 +193,7 @@
     "views": 135,
     "finalizados": 4,
     "cliques": 5,
-    "acima_pitch": 4,
+    "acima_pitch": 7,
     "conversoes": 3
    },
    {
@@ -202,7 +202,7 @@
     "views": 142,
     "finalizados": 3,
     "cliques": 8,
-    "acima_pitch": 3,
+    "acima_pitch": 12,
     "conversoes": 4
    },
    {
@@ -211,7 +211,7 @@
     "views": 34,
     "finalizados": 2,
     "cliques": 3,
-    "acima_pitch": 2,
+    "acima_pitch": 4,
     "conversoes": 0
    },
    {
@@ -220,7 +220,7 @@
     "views": 35,
     "finalizados": 1,
     "cliques": 1,
-    "acima_pitch": 3,
+    "acima_pitch": 5,
     "conversoes": 0
    },
    {
@@ -229,7 +229,7 @@
     "views": 81,
     "finalizados": 4,
     "cliques": 2,
-    "acima_pitch": 6,
+    "acima_pitch": 7,
     "conversoes": 0
    },
    {
@@ -238,7 +238,7 @@
     "views": 100,
     "finalizados": 3,
     "cliques": 4,
-    "acima_pitch": 10,
+    "acima_pitch": 12,
     "conversoes": 5
    },
    {
@@ -256,7 +256,7 @@
     "views": 104,
     "finalizados": 4,
     "cliques": 2,
-    "acima_pitch": 6,
+    "acima_pitch": 8,
     "conversoes": 1
    },
    {
@@ -265,7 +265,7 @@
     "views": 56,
     "finalizados": 5,
     "cliques": 5,
-    "acima_pitch": 10,
+    "acima_pitch": 13,
     "conversoes": 2
    },
    {
@@ -274,7 +274,7 @@
     "views": 60,
     "finalizados": 5,
     "cliques": 5,
-    "acima_pitch": 5,
+    "acima_pitch": 6,
     "conversoes": 4
    },
    {
@@ -283,7 +283,7 @@
     "views": 32,
     "finalizados": 5,
     "cliques": 4,
-    "acima_pitch": 5,
+    "acima_pitch": 6,
     "conversoes": 1
    },
    {
@@ -292,7 +292,7 @@
     "views": 21,
     "finalizados": 3,
     "cliques": 1,
-    "acima_pitch": 4,
+    "acima_pitch": 5,
     "conversoes": 1
    },
    {
@@ -328,7 +328,7 @@
     "views": 33,
     "finalizados": 0,
     "cliques": 1,
-    "acima_pitch": 2,
+    "acima_pitch": 3,
     "conversoes": 1
    },
    {
@@ -346,7 +346,7 @@
     "views": 17,
     "finalizados": 0,
     "cliques": 1,
-    "acima_pitch": 2,
+    "acima_pitch": 3,
     "conversoes": 0
    },
    {
@@ -355,7 +355,7 @@
     "views": 17,
     "finalizados": 1,
     "cliques": 4,
-    "acima_pitch": 4,
+    "acima_pitch": 6,
     "conversoes": 1
    },
    {
@@ -373,7 +373,7 @@
     "views": 9,
     "finalizados": 0,
     "cliques": 2,
-    "acima_pitch": 3,
+    "acima_pitch": 4,
     "conversoes": 0
    },
    {
@@ -382,7 +382,7 @@
     "views": 17,
     "finalizados": 0,
     "cliques": 3,
-    "acima_pitch": 3,
+    "acima_pitch": 4,
     "conversoes": 0
    },
    {
@@ -391,7 +391,7 @@
     "views": 7,
     "finalizados": 0,
     "cliques": 1,
-    "acima_pitch": 1,
+    "acima_pitch": 2,
     "conversoes": 0
    },
    {
@@ -400,7 +400,7 @@
     "views": 10,
     "finalizados": 0,
     "cliques": 1,
-    "acima_pitch": 2,
+    "acima_pitch": 3,
     "conversoes": 0
    },
    {
@@ -427,7 +427,7 @@
     "views": 5,
     "finalizados": 0,
     "cliques": 0,
-    "acima_pitch": 0,
+    "acima_pitch": 1,
     "conversoes": 0
    },
    {
@@ -436,7 +436,7 @@
     "views": 9,
     "finalizados": 0,
     "cliques": 1,
-    "acima_pitch": 1,
+    "acima_pitch": 2,
     "conversoes": 0
    },
    {
@@ -545,14 +545,14 @@
     ]
    },
    "2026-11-30": {
-    "instagram": [
-     50,
-     4,
-     2
-    ],
     "fb": [
      71,
      7,
+     2
+    ],
+    "instagram": [
+     50,
+     4,
      2
     ],
     "sem UTM": [
@@ -562,15 +562,15 @@
     ]
    },
    "2026-12-01": {
-    "instagram": [
-     46,
-     2,
-     0
-    ],
     "fb": [
      83,
      9,
      2
+    ],
+    "instagram": [
+     46,
+     2,
+     0
     ],
     "sem UTM": [
      0,
@@ -630,15 +630,15 @@
     ]
    },
    "2026-12-05": {
-    "fb": [
-     59,
-     3,
-     1
-    ],
     "instagram": [
      36,
      2,
      0
+    ],
+    "fb": [
+     59,
+     3,
+     1
     ],
     "sem UTM": [
      0,
@@ -681,15 +681,15 @@
     ]
    },
    "2026-12-08": {
-    "instagram": [
-     9,
-     3,
-     1
-    ],
     "fb": [
      67,
      6,
      5
+    ],
+    "instagram": [
+     9,
+     3,
+     1
     ],
     "sem UTM": [
      0,
@@ -716,12 +716,12 @@
    },
    "2026-12-10": {
     "fb": [
-     36,
-     2,
-     1
+     57,
+     4,
+     2
     ],
     "instagram": [
-     0,
+     2,
      0,
      0
     ],
@@ -1223,34 +1223,34 @@
   },
   "janelas": {
    "1": {
-    "tempo_medio_s": 107,
-    "retencao": 13.1,
-    "minutos": 61
+    "tempo_medio_s": 100,
+    "retencao": 12.2,
+    "minutos": 100
    },
    "3": {
-    "tempo_medio_s": 168,
-    "retencao": 20.6,
-    "minutos": 508
+    "tempo_medio_s": 160,
+    "retencao": 19.6,
+    "minutos": 551
    },
    "7": {
-    "tempo_medio_s": 116,
-    "retencao": 14.3,
-    "minutos": 1259
+    "tempo_medio_s": 115,
+    "retencao": 14.1,
+    "minutos": 1299
    },
    "14": {
     "tempo_medio_s": 119,
     "retencao": 14.6,
-    "minutos": 3047
+    "minutos": 3088
    },
    "30": {
-    "tempo_medio_s": 140,
-    "retencao": 15.3,
-    "minutos": 5462
+    "tempo_medio_s": 139,
+    "retencao": 15.2,
+    "minutos": 5502
    },
    "90": {
-    "tempo_medio_s": 152,
-    "retencao": 16.1,
-    "minutos": 6314
+    "tempo_medio_s": 151,
+    "retencao": 16.0,
+    "minutos": 6354
    }
   },
   "curva": {
@@ -1263,15 +1263,15 @@
     ],
     [
      10,
-     17.5
+     17.1
     ],
     [
      20,
-     6.6
+     6.9
     ],
     [
      30,
-     4.7
+     4.6
     ],
     [
      40,
@@ -1302,133 +1302,137 @@
      0.9
     ],
     [
-     115,
+     110,
      1.4
     ],
     [
-     135,
+     120,
+     0.9
+    ],
+    [
+     140,
+     0.5
+    ],
+    [
+     155,
+     0.9
+    ],
+    [
+     165,
+     0.5
+    ],
+    [
+     175,
+     0.9
+    ],
+    [
+     185,
+     0.5
+    ],
+    [
+     200,
+     0.9
+    ],
+    [
+     210,
+     0.9
+    ],
+    [
+     220,
+     0.5
+    ],
+    [
+     230,
+     0.5
+    ],
+    [
+     255,
+     0.5
+    ],
+    [
+     265,
+     0.5
+    ],
+    [
+     290,
+     0.9
+    ],
+    [
+     310,
+     0.5
+    ],
+    [
+     340,
+     0.9
+    ],
+    [
+     360,
+     0.5
+    ],
+    [
+     380,
+     0.9
+    ],
+    [
+     410,
+     0.5
+    ],
+    [
+     430,
+     0.5
+    ],
+    [
+     485,
+     0.5
+    ],
+    [
+     510,
+     0.5
+    ],
+    [
+     705,
+     0.5
+    ],
+    [
+     730,
+     0.5
+    ],
+    [
+     745,
      1.9
     ],
     [
-     150,
+     755,
+     2.8
+    ],
+    [
+     775,
      0.5
     ],
     [
-     160,
+     795,
      0.9
     ],
     [
-     170,
-     1.4
-    ],
-    [
-     180,
-     0.5
-    ],
-    [
-     190,
-     1.9
-    ],
-    [
-     205,
-     0.5
-    ],
-    [
-     215,
+     810,
      0.9
     ],
     [
-     225,
-     0.5
-    ],
-    [
-     245,
-     0.5
-    ],
-    [
-     260,
-     0.5
-    ],
-    [
-     275,
-     0.5
-    ],
-    [
-     300,
-     0.9
-    ],
-    [
-     330,
-     0.5
-    ],
-    [
-     350,
-     0.5
-    ],
-    [
-     375,
-     0.5
-    ],
-    [
-     400,
-     0.5
-    ],
-    [
-     425,
-     0.9
-    ],
-    [
-     480,
-     0.5
-    ],
-    [
-     505,
-     0.5
-    ],
-    [
-     615,
-     0.5
-    ],
-    [
-     725,
-     0.5
-    ],
-    [
-     740,
-     0.5
-    ],
-    [
-     750,
-     0.5
-    ],
-    [
-     765,
-     0.9
-    ],
-    [
-     780,
-     0.9
-    ],
-    [
-     800,
-     0.5
-    ],
-    [
-     815,
-     1.4
+     818,
+     10.6
     ]
    ]
   }
  },
  "kiwify": {
   "status": "ok",
-  "vendas_lidas": 325,
+  "vendas_lidas": 326,
   "dias": [
    {
     "data": "2026-12-10",
-    "vendas": 1,
-    "bruto": 221.75,
-    "liquido": 176.8,
+    "vendas": 2,
+    "bruto": 436.23,
+    "liquido": 353.6,
     "ig_vendas": 0,
     "ig_liquido": 0.0,
     "pendentes": 0,
@@ -2231,8 +2235,8 @@
   "por_origem": {
    "2026-12-10": {
     "fb": [
-     1,
-     176.8
+     2,
+     353.6
     ]
    },
    "2026-12-09": {
@@ -2759,8 +2763,8 @@
   "por_campanha": {
    "2026-12-10": {
     "ESCALA - RVD - CBO|120252058419090190": [
-     1,
-     176.8
+     2,
+     353.6
     ]
    },
    "2026-12-09": {
@@ -3307,8 +3311,8 @@
   "por_meio": {
    "2026-12-10": {
     "CJ de Escala|120252058419120190": [
-     1,
-     176.8
+     2,
+     353.6
     ]
    },
    "2026-12-09": {
@@ -3895,8 +3899,8 @@
   "produtos": {
    "2026-12-10": {
     "Meu Arrais-Amador": [
-     1,
-     176.8
+     2,
+     353.6
     ]
    },
    "2026-12-09": {
