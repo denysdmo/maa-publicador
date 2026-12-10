@@ -1,50 +1,50 @@
 {
- "atualizado": "2026-12-10T12:11-03:00",
- "seguidores": 22878,
- "publicacoes": 159,
+ "atualizado": "2026-12-10T15:21-03:00",
+ "seguidores": 22896,
+ "publicacoes": 160,
  "por_formato": {
   "carrossel": {
    "posts": 44,
-   "alcance": 721.8,
+   "alcance": 723.1,
    "salvos": 8.1,
    "compart": 5.1,
    "engaj": 3.9
   },
   "post": {
    "posts": 20,
-   "alcance": 2235.6,
+   "alcance": 2236.2,
    "salvos": 27.6,
    "compart": 26.4,
    "engaj": 4.6
   },
   "reel": {
-   "posts": 97,
-   "alcance": 9490.7,
-   "salvos": 79.9,
-   "compart": 137.5,
-   "engaj": 5.8
+   "posts": 98,
+   "alcance": 9406.4,
+   "salvos": 79.2,
+   "compart": 136.2,
+   "engaj": 5.9
   }
  },
  "por_dia": {
   "seg": {
    "posts": 32,
-   "alcance": 18867.7
+   "alcance": 18875.4
   },
   "ter": {
    "posts": 24,
-   "alcance": 2516.2
+   "alcance": 2519.8
   },
   "qua": {
    "posts": 24,
-   "alcance": 5367.6
+   "alcance": 5368.1
   },
   "qui": {
-   "posts": 25,
-   "alcance": 3794.8
+   "posts": 26,
+   "alcance": 3680.9
   },
   "sex": {
    "posts": 35,
-   "alcance": 2623.9
+   "alcance": 2627.1
   },
   "sáb": {
    "posts": 10,
@@ -52,13 +52,13 @@
   },
   "dom": {
    "posts": 11,
-   "alcance": 855.3
+   "alcance": 855.6
   }
  },
  "por_hora": {
   "08": {
    "posts": 1,
-   "alcance": 889.0
+   "alcance": 893.0
   },
   "09": {
    "posts": 1,
@@ -70,11 +70,11 @@
   },
   "12": {
    "posts": 19,
-   "alcance": 1262.5
+   "alcance": 1264.1
   },
   "13": {
-   "posts": 56,
-   "alcance": 14330.9
+   "posts": 57,
+   "alcance": 14099.9
   },
   "14": {
    "posts": 14,
@@ -82,7 +82,7 @@
   },
   "15": {
    "posts": 10,
-   "alcance": 1768.3
+   "alcance": 1770.9
   },
   "16": {
    "posts": 8,
@@ -90,7 +90,7 @@
   },
   "17": {
    "posts": 6,
-   "alcance": 6490.5
+   "alcance": 6501.7
   },
   "18": {
    "posts": 9,
@@ -102,7 +102,7 @@
   },
   "20": {
    "posts": 6,
-   "alcance": 1607.2
+   "alcance": 1607.5
   },
   "21": {
    "posts": 1,
@@ -129,7 +129,7 @@
    "formato": "reel",
    "legenda": "Boia preta e amarela com dois cones no alto: por qual lado você passa? É a boia cardinal, e o nome dela já dá a resposta.  Cardinal Norte: passe pelo norte dela",
    "link": "https://www.instagram.com/reel/DfzvObpJGtM/",
-   "reach": 91954,
+   "reach": 91998,
    "saved": 1104,
    "shares": 1289,
    "taxa_engaj": 10.29
@@ -159,10 +159,10 @@
    "formato": "reel",
    "legenda": "Quem tem a preferência no canal?  A preferência entre embarcações é pegadinha clássica no exame de Arrais-Amador - e derruba muita gente.  Quer parar de cair ne",
    "link": "https://www.instagram.com/reel/DfiKlR1OSy9/",
-   "reach": 33393,
+   "reach": 33439,
    "saved": 300,
    "shares": 589,
-   "taxa_engaj": 10.52
+   "taxa_engaj": 10.51
   },
   {
    "data": "2026-07-08",
@@ -179,8 +179,8 @@
    "formato": "reel",
    "legenda": "Tanque de 90 litros, motor que gasta 15 litros por hora. Quantas horas de IDA você pode planejar? A maioria responde 6 e erra.  Na náutica de esporte e recreio ",
    "link": "https://www.instagram.com/reel/DgIY7jThxS4/",
-   "reach": 21137,
-   "saved": 160,
+   "reach": 21182,
+   "saved": 161,
    "shares": 330,
    "taxa_engaj": 9.34
   },
@@ -199,10 +199,10 @@
    "formato": "reel",
    "legenda": "Fundo de 5 metros, você solta 10 metros de cabo e acha que fundeou. Vai garrar — e isso cai na prova de Arrais-Amador.  O que faltou chama FILAME: a proporção e",
    "link": "https://www.instagram.com/reel/DgQHYOMh6S6/",
-   "reach": 15190,
+   "reach": 15234,
    "saved": 111,
-   "shares": 199,
-   "taxa_engaj": 8.33
+   "shares": 200,
+   "taxa_engaj": 8.34
   },
   {
    "data": "2026-10-09",
@@ -251,10 +251,20 @@
    "formato": "reel",
    "legenda": "A carta náutica diz 1,5 metro de profundidade. Seu calado é 2 metros. Você encalha? Depende da maré — e maré cai na prova de Arrais-Amador.  Aula rápida do Meu ",
    "link": "https://www.instagram.com/reel/DgNfE1uJqqA/",
-   "reach": 6287,
-   "saved": 111,
+   "reach": 6307,
+   "saved": 110,
    "shares": 116,
-   "taxa_engaj": 13.67
+   "taxa_engaj": 13.61
+  },
+  {
+   "data": "2026-12-10",
+   "formato": "reel",
+   "legenda": "Noite. Bem na sua proa, uma luz verde e uma encarnada ao mesmo tempo. Você guina pra qual lado?  Boreste. Verde é boreste, encarnada é bombordo. Se você vê as d",
+   "link": "https://www.instagram.com/reel/DgxiOsqohoK/",
+   "reach": 759,
+   "saved": 11,
+   "shares": 12,
+   "taxa_engaj": 12.71
   },
   {
    "data": "2026-10-12",
@@ -305,44 +315,34 @@
    "saved": "105",
    "shares": "114",
    "taxa_engaj": "10.97"
-  },
-  {
-   "data": "2026-11-23",
-   "formato": "carrossel",
-   "legenda": "O través fica a quantos graus da proa? Essa é a pergunta que derruba gente boa na prova de Arrais-Amador.  Proa é 000°. A marcação relativa cresce no sentido ho",
-   "link": "https://www.instagram.com/p/DgFp_qNn8SS/",
-   "reach": 2880,
-   "saved": 67,
-   "shares": 31,
-   "taxa_engaj": 10.61
   }
  ],
  "stories_medias": {
-  "alcance": 107.3,
+  "alcance": 107.8,
   "respostas": 0.2,
-  "saidas": 15.0
+  "saidas": 15.1
  },
  "conta": [
   {
    "data": "2026-12-10",
    "follower_count": "",
-   "views": 6455,
-   "reach": 4227,
-   "profile_views": 43,
-   "website_clicks": 4,
-   "accounts_engaged": 86,
-   "total_interactions": 134,
-   "likes": 73,
-   "comments": 0,
-   "shares": 26,
-   "saves": 9,
-   "replies": 0,
+   "views": 10096,
+   "reach": 6456,
+   "profile_views": 65,
+   "website_clicks": 7,
+   "accounts_engaged": 188,
+   "total_interactions": 331,
+   "likes": 194,
+   "comments": 2,
+   "shares": 56,
+   "saves": 21,
+   "replies": 1,
    "follows_and_unfollows": ""
   },
   {
    "data": "2026-12-09",
    "follower_count": 0,
-   "views": 19368,
+   "views": 19370,
    "reach": 11305,
    "profile_views": 113,
    "website_clicks": 12,
@@ -357,7 +357,7 @@
   },
   {
    "data": "2026-12-08",
-   "follower_count": 0,
+   "follower_count": 95,
    "views": 25731,
    "reach": 14791,
    "profile_views": 146,
@@ -2334,6 +2334,7 @@
   "2026-12-04": 2,
   "2026-12-07": 2,
   "2026-12-08": 1,
-  "2026-12-09": 1
+  "2026-12-09": 1,
+  "2026-12-10": 1
  }
 }

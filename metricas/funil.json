@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-10T12:11-03:00",
+ "atualizado": "2026-12-10T15:21-03:00",
  "vturb": {
   "status": "ok",
   "players": [
@@ -27,10 +27,10 @@
   "dias": [
    {
     "data": "2026-12-10",
-    "plays": 60,
-    "views": 77,
+    "plays": 72,
+    "views": 94,
     "finalizados": 4,
-    "cliques": 4,
+    "cliques": 5,
     "acima_pitch": 5,
     "conversoes": 2
    },
@@ -477,15 +477,15 @@
     ]
    },
    "2026-11-26": {
-    "instagram": [
-     44,
-     2,
-     0
-    ],
     "fb": [
      19,
      2,
      1
+    ],
+    "instagram": [
+     44,
+     2,
+     0
     ],
     "meta": [
      1,
@@ -716,13 +716,13 @@
    },
    "2026-12-10": {
     "fb": [
-     57,
+     67,
      4,
      2
     ],
     "instagram": [
-     2,
-     0,
+     4,
+     1,
      0
     ],
     "sem UTM": [
@@ -1223,34 +1223,34 @@
   },
   "janelas": {
    "1": {
-    "tempo_medio_s": 100,
-    "retencao": 12.2,
-    "minutos": 100
+    "tempo_medio_s": 95,
+    "retencao": 11.6,
+    "minutos": 114
    },
    "3": {
-    "tempo_medio_s": 160,
-    "retencao": 19.6,
-    "minutos": 551
+    "tempo_medio_s": 155,
+    "retencao": 18.9,
+    "minutos": 564
    },
    "7": {
     "tempo_medio_s": 115,
-    "retencao": 14.1,
-    "minutos": 1299
+    "retencao": 14.0,
+    "minutos": 1313
    },
    "14": {
     "tempo_medio_s": 119,
-    "retencao": 14.6,
-    "minutos": 3088
+    "retencao": 14.5,
+    "minutos": 3101
    },
    "30": {
     "tempo_medio_s": 139,
     "retencao": 15.2,
-    "minutos": 5502
+    "minutos": 5516
    },
    "90": {
     "tempo_medio_s": 151,
     "retencao": 16.0,
-    "minutos": 6354
+    "minutos": 6368
    }
   },
   "curva": {
@@ -1275,7 +1275,7 @@
     ],
     [
      40,
-     4.2
+     4.1
     ],
     [
      50,
@@ -1390,36 +1390,36 @@
      0.5
     ],
     [
-     705,
+     615,
      0.5
     ],
     [
-     730,
+     725,
      0.5
     ],
     [
-     745,
-     1.9
-    ],
-    [
-     755,
-     2.8
-    ],
-    [
-     775,
+     740,
      0.5
     ],
     [
-     795,
+     750,
+     0.5
+    ],
+    [
+     765,
      0.9
     ],
     [
-     810,
+     780,
      0.9
     ],
     [
-     818,
-     10.6
+     800,
+     0.5
+    ],
+    [
+     815,
+     1.4
     ]
    ]
   }
