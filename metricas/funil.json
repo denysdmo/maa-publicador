@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-11T00:51-03:00",
+ "atualizado": "2026-12-11T04:01-03:00",
  "vturb": {
   "status": "ok",
   "players": [
@@ -27,8 +27,8 @@
   "dias": [
    {
     "data": "2026-12-11",
-    "plays": 0,
-    "views": 0,
+    "plays": 6,
+    "views": 6,
     "finalizados": 0,
     "cliques": 0,
     "acima_pitch": 0,
@@ -184,7 +184,7 @@
     "views": 138,
     "finalizados": 0,
     "cliques": 6,
-    "acima_pitch": 2,
+    "acima_pitch": 4,
     "conversoes": 3
    },
    {
@@ -193,7 +193,7 @@
     "views": 104,
     "finalizados": 1,
     "cliques": 5,
-    "acima_pitch": 2,
+    "acima_pitch": 5,
     "conversoes": 1
    },
    {
@@ -202,7 +202,7 @@
     "views": 135,
     "finalizados": 4,
     "cliques": 5,
-    "acima_pitch": 4,
+    "acima_pitch": 5,
     "conversoes": 3
    },
    {
@@ -211,7 +211,7 @@
     "views": 142,
     "finalizados": 3,
     "cliques": 8,
-    "acima_pitch": 3,
+    "acima_pitch": 6,
     "conversoes": 4
    },
    {
@@ -220,7 +220,7 @@
     "views": 34,
     "finalizados": 2,
     "cliques": 3,
-    "acima_pitch": 2,
+    "acima_pitch": 4,
     "conversoes": 0
    },
    {
@@ -229,7 +229,7 @@
     "views": 35,
     "finalizados": 1,
     "cliques": 1,
-    "acima_pitch": 3,
+    "acima_pitch": 5,
     "conversoes": 0
    },
    {
@@ -247,7 +247,7 @@
     "views": 100,
     "finalizados": 3,
     "cliques": 4,
-    "acima_pitch": 10,
+    "acima_pitch": 12,
     "conversoes": 5
    },
    {
@@ -274,7 +274,7 @@
     "views": 56,
     "finalizados": 5,
     "cliques": 5,
-    "acima_pitch": 10,
+    "acima_pitch": 11,
     "conversoes": 2
    },
    {
@@ -283,7 +283,7 @@
     "views": 60,
     "finalizados": 5,
     "cliques": 5,
-    "acima_pitch": 5,
+    "acima_pitch": 6,
     "conversoes": 4
    },
    {
@@ -301,7 +301,7 @@
     "views": 21,
     "finalizados": 3,
     "cliques": 1,
-    "acima_pitch": 4,
+    "acima_pitch": 5,
     "conversoes": 1
    },
    {
@@ -554,14 +554,14 @@
     ]
    },
    "2026-11-30": {
-    "fb": [
-     71,
-     7,
-     2
-    ],
     "instagram": [
      50,
      4,
+     2
+    ],
+    "fb": [
+     71,
+     7,
      2
     ],
     "sem UTM": [
@@ -571,15 +571,15 @@
     ]
    },
    "2026-12-01": {
-    "fb": [
-     83,
-     9,
-     2
-    ],
     "instagram": [
      46,
      2,
      0
+    ],
+    "fb": [
+     83,
+     9,
+     2
     ],
     "sem UTM": [
      0,
@@ -588,15 +588,15 @@
     ]
    },
    "2026-12-02": {
-    "instagram": [
-     44,
-     7,
-     2
-    ],
     "fb": [
      98,
      9,
      3
+    ],
+    "instagram": [
+     44,
+     7,
+     2
     ],
     "sem UTM": [
      0,
@@ -622,15 +622,15 @@
     ]
    },
    "2026-12-04": {
-    "instagram": [
-     40,
-     3,
-     1
-    ],
     "fb": [
      59,
      4,
      3
+    ],
+    "instagram": [
+     40,
+     3,
+     1
     ],
     "sem UTM": [
      0,
@@ -673,15 +673,15 @@
     ]
    },
    "2026-12-07": {
-    "instagram": [
-     95,
-     2,
-     0
-    ],
     "fb": [
      49,
      4,
      3
+    ],
+    "instagram": [
+     95,
+     2,
+     0
     ],
     "sem UTM": [
      0,
@@ -742,7 +742,7 @@
    },
    "2026-12-11": {
     "fb": [
-     1,
+     4,
      0,
      0
     ],
@@ -1244,34 +1244,34 @@
   },
   "janelas": {
    "1": {
-    "tempo_medio_s": 0,
-    "retencao": 0,
-    "minutos": 0
+    "tempo_medio_s": 148,
+    "retencao": 18.1,
+    "minutos": 15
    },
    "3": {
-    "tempo_medio_s": 140,
-    "retencao": 17.2,
-    "minutos": 430
+    "tempo_medio_s": 141,
+    "retencao": 17.3,
+    "minutos": 447
    },
    "7": {
     "tempo_medio_s": 115,
-    "retencao": 14.0,
-    "minutos": 1206
+    "retencao": 14.1,
+    "minutos": 1223
    },
    "14": {
     "tempo_medio_s": 120,
     "retencao": 14.7,
-    "minutos": 2901
+    "minutos": 2918
    },
    "30": {
     "tempo_medio_s": 137,
     "retencao": 15.0,
-    "minutos": 5495
+    "minutos": 5511
    },
    "90": {
     "tempo_medio_s": 150,
-    "retencao": 15.9,
-    "minutos": 6448
+    "retencao": 16.0,
+    "minutos": 6464
    }
   },
   "curva": {
@@ -1284,7 +1284,7 @@
     ],
     [
      10,
-     18.3
+     18.7
     ],
     [
      20,
@@ -1296,7 +1296,7 @@
     ],
     [
      40,
-     4.1
+     4.6
     ],
     [
      50,
