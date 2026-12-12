@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T11:41-03:00",
+ "atualizado": "2026-12-12T14:51-03:00",
  "vturb": {
   "status": "ok",
   "players": [
@@ -193,7 +193,7 @@
     "views": 138,
     "finalizados": 0,
     "cliques": 6,
-    "acima_pitch": 4,
+    "acima_pitch": 3,
     "conversoes": 3
    },
    {
@@ -202,7 +202,7 @@
     "views": 104,
     "finalizados": 1,
     "cliques": 5,
-    "acima_pitch": 5,
+    "acima_pitch": 6,
     "conversoes": 1
    },
    {
@@ -211,7 +211,7 @@
     "views": 135,
     "finalizados": 4,
     "cliques": 5,
-    "acima_pitch": 5,
+    "acima_pitch": 6,
     "conversoes": 3
    },
    {
@@ -220,7 +220,7 @@
     "views": 142,
     "finalizados": 3,
     "cliques": 8,
-    "acima_pitch": 6,
+    "acima_pitch": 9,
     "conversoes": 4
    },
    {
@@ -229,7 +229,7 @@
     "views": 34,
     "finalizados": 2,
     "cliques": 3,
-    "acima_pitch": 4,
+    "acima_pitch": 2,
     "conversoes": 0
    },
    {
@@ -238,7 +238,7 @@
     "views": 35,
     "finalizados": 1,
     "cliques": 1,
-    "acima_pitch": 5,
+    "acima_pitch": 3,
     "conversoes": 0
    },
    {
@@ -247,7 +247,7 @@
     "views": 81,
     "finalizados": 4,
     "cliques": 2,
-    "acima_pitch": 6,
+    "acima_pitch": 7,
     "conversoes": 0
    },
    {
@@ -256,7 +256,7 @@
     "views": 100,
     "finalizados": 3,
     "cliques": 4,
-    "acima_pitch": 12,
+    "acima_pitch": 10,
     "conversoes": 5
    },
    {
@@ -274,7 +274,7 @@
     "views": 104,
     "finalizados": 4,
     "cliques": 2,
-    "acima_pitch": 6,
+    "acima_pitch": 8,
     "conversoes": 1
    },
    {
@@ -283,7 +283,7 @@
     "views": 56,
     "finalizados": 5,
     "cliques": 5,
-    "acima_pitch": 11,
+    "acima_pitch": 12,
     "conversoes": 2
    },
    {
@@ -292,7 +292,7 @@
     "views": 60,
     "finalizados": 5,
     "cliques": 5,
-    "acima_pitch": 6,
+    "acima_pitch": 5,
     "conversoes": 4
    },
    {
@@ -301,7 +301,7 @@
     "views": 32,
     "finalizados": 5,
     "cliques": 4,
-    "acima_pitch": 5,
+    "acima_pitch": 6,
     "conversoes": 1
    },
    {
@@ -310,7 +310,7 @@
     "views": 21,
     "finalizados": 3,
     "cliques": 1,
-    "acima_pitch": 5,
+    "acima_pitch": 4,
     "conversoes": 1
    },
    {
@@ -346,7 +346,7 @@
     "views": 33,
     "finalizados": 0,
     "cliques": 1,
-    "acima_pitch": 2,
+    "acima_pitch": 3,
     "conversoes": 1
    },
    {
@@ -364,7 +364,7 @@
     "views": 17,
     "finalizados": 0,
     "cliques": 1,
-    "acima_pitch": 2,
+    "acima_pitch": 3,
     "conversoes": 0
    },
    {
@@ -373,7 +373,7 @@
     "views": 17,
     "finalizados": 1,
     "cliques": 4,
-    "acima_pitch": 4,
+    "acima_pitch": 6,
     "conversoes": 1
    },
    {
@@ -391,7 +391,7 @@
     "views": 9,
     "finalizados": 0,
     "cliques": 2,
-    "acima_pitch": 3,
+    "acima_pitch": 4,
     "conversoes": 0
    },
    {
@@ -400,7 +400,7 @@
     "views": 17,
     "finalizados": 0,
     "cliques": 3,
-    "acima_pitch": 3,
+    "acima_pitch": 4,
     "conversoes": 0
    },
    {
@@ -409,7 +409,7 @@
     "views": 7,
     "finalizados": 0,
     "cliques": 1,
-    "acima_pitch": 1,
+    "acima_pitch": 2,
     "conversoes": 0
    },
    {
@@ -418,7 +418,7 @@
     "views": 10,
     "finalizados": 0,
     "cliques": 1,
-    "acima_pitch": 2,
+    "acima_pitch": 3,
     "conversoes": 0
    },
    {
@@ -445,7 +445,7 @@
     "views": 5,
     "finalizados": 0,
     "cliques": 0,
-    "acima_pitch": 0,
+    "acima_pitch": 1,
     "conversoes": 0
    },
    {
@@ -454,7 +454,7 @@
     "views": 9,
     "finalizados": 0,
     "cliques": 1,
-    "acima_pitch": 1,
+    "acima_pitch": 2,
     "conversoes": 0
    },
    {
@@ -563,14 +563,14 @@
     ]
    },
    "2026-11-30": {
-    "fb": [
-     71,
-     7,
-     2
-    ],
     "instagram": [
      50,
      4,
+     2
+    ],
+    "fb": [
+     71,
+     7,
      2
     ],
     "sem UTM": [
@@ -665,15 +665,15 @@
     ]
    },
    "2026-12-06": {
-    "fb": [
-     75,
-     5,
-     1
-    ],
     "instagram": [
      49,
      3,
      0
+    ],
+    "fb": [
+     75,
+     5,
+     1
     ],
     "sem UTM": [
      0,
