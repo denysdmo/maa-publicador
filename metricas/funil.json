@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-12T02:11-03:00",
+ "atualizado": "2026-12-12T05:21-03:00",
  "vturb": {
   "status": "ok",
   "players": [
@@ -193,7 +193,7 @@
     "views": 138,
     "finalizados": 0,
     "cliques": 6,
-    "acima_pitch": 5,
+    "acima_pitch": 4,
     "conversoes": 3
    },
    {
@@ -202,7 +202,7 @@
     "views": 104,
     "finalizados": 1,
     "cliques": 5,
-    "acima_pitch": 9,
+    "acima_pitch": 5,
     "conversoes": 1
    },
    {
@@ -211,7 +211,7 @@
     "views": 135,
     "finalizados": 4,
     "cliques": 5,
-    "acima_pitch": 7,
+    "acima_pitch": 5,
     "conversoes": 3
    },
    {
@@ -220,7 +220,7 @@
     "views": 142,
     "finalizados": 3,
     "cliques": 8,
-    "acima_pitch": 12,
+    "acima_pitch": 6,
     "conversoes": 4
    },
    {
@@ -247,7 +247,7 @@
     "views": 81,
     "finalizados": 4,
     "cliques": 2,
-    "acima_pitch": 7,
+    "acima_pitch": 6,
     "conversoes": 0
    },
    {
@@ -274,7 +274,7 @@
     "views": 104,
     "finalizados": 4,
     "cliques": 2,
-    "acima_pitch": 8,
+    "acima_pitch": 6,
     "conversoes": 1
    },
    {
@@ -283,7 +283,7 @@
     "views": 56,
     "finalizados": 5,
     "cliques": 5,
-    "acima_pitch": 13,
+    "acima_pitch": 11,
     "conversoes": 2
    },
    {
@@ -301,7 +301,7 @@
     "views": 32,
     "finalizados": 5,
     "cliques": 4,
-    "acima_pitch": 6,
+    "acima_pitch": 5,
     "conversoes": 1
    },
    {
@@ -346,7 +346,7 @@
     "views": 33,
     "finalizados": 0,
     "cliques": 1,
-    "acima_pitch": 3,
+    "acima_pitch": 2,
     "conversoes": 1
    },
    {
@@ -364,7 +364,7 @@
     "views": 17,
     "finalizados": 0,
     "cliques": 1,
-    "acima_pitch": 3,
+    "acima_pitch": 2,
     "conversoes": 0
    },
    {
@@ -373,7 +373,7 @@
     "views": 17,
     "finalizados": 1,
     "cliques": 4,
-    "acima_pitch": 6,
+    "acima_pitch": 4,
     "conversoes": 1
    },
    {
@@ -391,7 +391,7 @@
     "views": 9,
     "finalizados": 0,
     "cliques": 2,
-    "acima_pitch": 4,
+    "acima_pitch": 3,
     "conversoes": 0
    },
    {
@@ -400,7 +400,7 @@
     "views": 17,
     "finalizados": 0,
     "cliques": 3,
-    "acima_pitch": 4,
+    "acima_pitch": 3,
     "conversoes": 0
    },
    {
@@ -409,7 +409,7 @@
     "views": 7,
     "finalizados": 0,
     "cliques": 1,
-    "acima_pitch": 2,
+    "acima_pitch": 1,
     "conversoes": 0
    },
    {
@@ -418,7 +418,7 @@
     "views": 10,
     "finalizados": 0,
     "cliques": 1,
-    "acima_pitch": 3,
+    "acima_pitch": 2,
     "conversoes": 0
    },
    {
@@ -445,7 +445,7 @@
     "views": 5,
     "finalizados": 0,
     "cliques": 0,
-    "acima_pitch": 1,
+    "acima_pitch": 0,
     "conversoes": 0
    },
    {
@@ -454,7 +454,7 @@
     "views": 9,
     "finalizados": 0,
     "cliques": 1,
-    "acima_pitch": 2,
+    "acima_pitch": 1,
     "conversoes": 0
    },
    {
