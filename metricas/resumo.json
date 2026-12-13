@@ -1,50 +1,50 @@
 {
- "atualizado": "2026-12-13T06:41-03:00",
- "seguidores": 23145,
+ "atualizado": "2026-12-13T09:51-03:00",
+ "seguidores": 23156,
  "publicacoes": 162,
  "por_formato": {
   "carrossel": {
    "posts": 45,
-   "alcance": 726.4,
+   "alcance": 726.7,
    "salvos": 8.3,
    "compart": 5.2,
    "engaj": 3.9
   },
   "post": {
    "posts": 20,
-   "alcance": 2242.3,
+   "alcance": 2242.4,
    "salvos": 27.6,
    "compart": 26.4,
    "engaj": 4.6
   },
   "reel": {
    "posts": 99,
-   "alcance": 9471.9,
-   "salvos": 79.8,
-   "compart": 136.6,
+   "alcance": 9476.9,
+   "salvos": 79.9,
+   "compart": 136.7,
    "engaj": 5.8
   }
  },
  "por_dia": {
   "seg": {
    "posts": 32,
-   "alcance": 19004.7
+   "alcance": 19015.3
   },
   "ter": {
    "posts": 24,
-   "alcance": 2584.4
+   "alcance": 2586.8
   },
   "qua": {
    "posts": 24,
-   "alcance": 5373.8
+   "alcance": 5373.9
   },
   "qui": {
    "posts": 27,
-   "alcance": 3813.5
+   "alcance": 3814.4
   },
   "sex": {
    "posts": 36,
-   "alcance": 2658.4
+   "alcance": 2660.7
   },
   "sáb": {
    "posts": 10,
@@ -52,7 +52,7 @@
   },
   "dom": {
    "posts": 11,
-   "alcance": 859.2
+   "alcance": 859.3
   }
  },
  "por_hora": {
@@ -70,11 +70,11 @@
   },
   "12": {
    "posts": 19,
-   "alcance": 1274.6
+   "alcance": 1274.8
   },
   "13": {
    "posts": 58,
-   "alcance": 14115.3
+   "alcance": 14123.5
   },
   "14": {
    "posts": 14,
@@ -82,7 +82,7 @@
   },
   "15": {
    "posts": 10,
-   "alcance": 1848.4
+   "alcance": 1850.3
   },
   "16": {
    "posts": 8,
@@ -90,11 +90,11 @@
   },
   "17": {
    "posts": 7,
-   "alcance": 5679.0
+   "alcance": 5680.1
   },
   "18": {
    "posts": 9,
-   "alcance": 979.0
+   "alcance": 979.6
   },
   "19": {
    "posts": 18,
@@ -102,7 +102,7 @@
   },
   "20": {
    "posts": 6,
-   "alcance": 1615.0
+   "alcance": 1615.2
   },
   "21": {
    "posts": 1,
@@ -129,9 +129,9 @@
    "formato": "reel",
    "legenda": "Boia preta e amarela com dois cones no alto: por qual lado você passa? É a boia cardinal, e o nome dela já dá a resposta.  Cardinal Norte: passe pelo norte dela",
    "link": "https://www.instagram.com/reel/DfzvObpJGtM/",
-   "reach": 92898,
-   "saved": 1122,
-   "shares": 1306,
+   "reach": 93071,
+   "saved": 1124,
+   "shares": 1310,
    "taxa_engaj": 10.34
   },
   {
@@ -160,9 +160,9 @@
    "legenda": "Quem tem a preferência no canal?  A preferência entre embarcações é pegadinha clássica no exame de Arrais-Amador - e derruba muita gente.  Quer parar de cair ne",
    "link": "https://www.instagram.com/reel/DfiKlR1OSy9/",
    "reach": 33576,
-   "saved": 300,
-   "shares": 591,
-   "taxa_engaj": 10.51
+   "saved": 301,
+   "shares": 592,
+   "taxa_engaj": 10.52
   },
   {
    "data": "2026-07-08",
@@ -179,20 +179,20 @@
    "formato": "reel",
    "legenda": "Tanque de 90 litros, motor que gasta 15 litros por hora. Quantas horas de IDA você pode planejar? A maioria responde 6 e erra.  Na náutica de esporte e recreio ",
    "link": "https://www.instagram.com/reel/DgIY7jThxS4/",
-   "reach": 21794,
+   "reach": 21821,
    "saved": 165,
    "shares": 342,
-   "taxa_engaj": 9.37
+   "taxa_engaj": 9.36
   },
   {
    "data": "2026-12-07",
    "formato": "reel",
    "legenda": "Boia preta e amarela com dois cones no alto, um apontando pra cima e outro pra baixo. Por qual lado você passa?  Toda boia cardinal leva o nome do lado seguro. ",
    "link": "https://www.instagram.com/reel/Dgp3Vx7MQ9l/",
-   "reach": 16664,
-   "saved": 168,
-   "shares": 233,
-   "taxa_engaj": 9.56
+   "reach": 16769,
+   "saved": 169,
+   "shares": 236,
+   "taxa_engaj": 9.58
   },
   {
    "data": "2026-08-21",
@@ -212,7 +212,7 @@
    "reach": 15907,
    "saved": 118,
    "shares": 204,
-   "taxa_engaj": 8.3
+   "taxa_engaj": 8.31
   }
  ],
  "top_engajamento": [
@@ -251,10 +251,10 @@
    "formato": "reel",
    "legenda": "A carta náutica diz 1,5 metro de profundidade. Seu calado é 2 metros. Você encalha? Depende da maré — e maré cai na prova de Arrais-Amador.  Aula rápida do Meu ",
    "link": "https://www.instagram.com/reel/DgNfE1uJqqA/",
-   "reach": 6407,
+   "reach": 6421,
    "saved": 115,
    "shares": 118,
-   "taxa_engaj": 13.77
+   "taxa_engaj": 13.74
   },
   {
    "data": "2026-10-12",
@@ -297,16 +297,6 @@
    "taxa_engaj": "11.81"
   },
   {
-   "data": "2026-12-07",
-   "formato": "carrossel",
-   "legenda": "A lancha na sua frente dá um apito curto. Pra que lado ela vai? Boreste.  1 curto: guinando para boreste. 2 curtos: guinando para bombordo. 3 curtos: dando a ré",
-   "link": "https://www.instagram.com/p/DgqPZtgFw3S/",
-   "reach": 1452,
-   "saved": 28,
-   "shares": 19,
-   "taxa_engaj": 10.98
-  },
-  {
    "data": "2026-08-07",
    "formato": "reel",
    "legenda": "Aprenda os sinais sonoros que mais caem na prova de Arrais-Amador! (Pt.2) 🚤📢  ⚓ Quer passar de primeira? Estude com a plataforma **Meu Arrais-Amador**. Acesse o",
@@ -315,33 +305,44 @@
    "saved": "105",
    "shares": "114",
    "taxa_engaj": "10.97"
+  },
+  {
+   "data": "2026-12-07",
+   "formato": "carrossel",
+   "legenda": "A lancha na sua frente dá um apito curto. Pra que lado ela vai? Boreste.  1 curto: guinando para boreste. 2 curtos: guinando para bombordo. 3 curtos: dando a ré",
+   "link": "https://www.instagram.com/p/DgqPZtgFw3S/",
+   "reach": 1456,
+   "saved": 28,
+   "shares": 19,
+   "taxa_engaj": 10.95
   }
  ],
  "stories_medias": {
-  "alcance": 106.9,
+  "alcance": 105.7,
   "respostas": 0.2,
-  "saidas": 14.7
+  "saidas": 14.5
  },
  "conta": [
   {
    "data": "2026-12-13",
-   "views": 235,
-   "reach": 174,
-   "profile_views": 2,
-   "website_clicks": 0,
-   "accounts_engaged": 8,
-   "total_interactions": 9,
-   "likes": 9,
+   "follower_count": "",
+   "views": 2561,
+   "reach": 1850,
+   "profile_views": 13,
+   "website_clicks": 2,
+   "accounts_engaged": 52,
+   "total_interactions": 66,
+   "likes": 47,
    "comments": 0,
-   "shares": 0,
-   "saves": 0,
+   "shares": 13,
+   "saves": 6,
    "replies": 0,
    "follows_and_unfollows": ""
   },
   {
    "data": "2026-12-12",
    "follower_count": 0,
-   "views": 16278,
+   "views": 16285,
    "reach": 10321,
    "profile_views": 69,
    "website_clicks": 7,
