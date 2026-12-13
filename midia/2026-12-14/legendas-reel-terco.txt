@@ -1,0 +1,12 @@
+Tanque de 120 litros. Você gastou 60 na ida, e na volta pegou vento e corrente contra. Os 60 que sobraram te levam de volta?
+
+Pode não levar. Na ida, o certo era gastar só 40 litros. É a regra do terço:
+1/3 para a ida
+1/3 para a volta
+1/3 de reserva
+
+A reserva cobre vento e corrente contra, desvio de rota e socorro a outra embarcação.
+
+Com o motor gastando 20 litros por hora, são 2 horas de ida. Passou disso, volte.
+
+Toque no link da bio e treine com questões no formato da prova.

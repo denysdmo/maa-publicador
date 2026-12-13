@@ -1,0 +1,178 @@
+{
+ "semana": {
+  "ini": "2026-12-04",
+  "fim": "2026-12-10"
+ },
+ "gerado": "2026-12-11T10:40-03:00",
+ "seguidores": 22980,
+ "numeros": [
+  {
+   "rotulo": "Novos seguidores (04 a 08/12)",
+   "valor": 615,
+   "antes": 593,
+   "delta": 4
+  },
+  {
+   "rotulo": "Alcance da conta",
+   "valor": 85998,
+   "antes": 84081,
+   "delta": 2
+  },
+  {
+   "rotulo": "Visualizações",
+   "valor": 150212,
+   "antes": 142497,
+   "delta": 5
+  },
+  {
+   "rotulo": "Visitas ao perfil",
+   "valor": 895,
+   "antes": 828,
+   "delta": 8
+  },
+  {
+   "rotulo": "Cliques no link da bio",
+   "valor": 100,
+   "antes": 109,
+   "delta": -8
+  },
+  {
+   "rotulo": "Compartilhamentos",
+   "valor": 768,
+   "antes": 698,
+   "delta": 10
+  },
+  {
+   "rotulo": "Salvamentos",
+   "valor": 560,
+   "antes": 565,
+   "delta": -1
+  },
+  {
+   "rotulo": "Compradores da plataforma com origem Instagram",
+   "valor": 1,
+   "antes": 6,
+   "delta": -83
+  },
+  {
+   "rotulo": "Publicações no feed",
+   "valor": 8,
+   "antes": 6,
+   "delta": 33
+  },
+  {
+   "rotulo": "Stories publicados",
+   "valor": 35,
+   "antes": 25,
+   "delta": 40
+  }
+ ],
+ "certo": [
+  "**A fila saiu inteira no horário pela primeira vez:** os 4 reels, os 2 carrosséis e o post de 07 a 10/12 saíram no dia e na hora combinados. Os testes C e D estão valendo.",
+  "**Reel de segunda 07/12 (13:32)** chegou a **15009 contas** em 4 dias, 5.1× a mediana de 30 dias (2942). Tema: “Boia preta e amarela com dois cones no alto”. 212 compartilhamentos (1.4% do alcance), 23.6 s de tempo médio.",
+  "**Reel de quinta 10/12 (13:01)** já tem **4408 contas** com 1 dia (1.5×). Tema: “Verde e encarnada na sua proa, à noite”.",
+  "**Homem ao mar (sex 04/12) fechou 7 dias com 6332** (2.2×). Perigo isolado e rumos cruzados subiram depois do 4º dia: 7264 e 7214 (2.5×).",
+  "**Visitas ao perfil subiram 8%** (895) e os compartilhamentos da conta 10% (768)."
+ ],
+ "errado": [
+  "**Reel de terça 08/12 (13:31)** ficou abaixo: 1995 contas em 3 dias (0.68×) e 15.0 s de tempo médio, contra 23 s dos outros. Tema: “Praia cheia: a quantos metros?” (legislação).",
+  "**Cardinal repetida rendeu 16% do recordista:** 15009 contra 92074 com a mesma pergunta em 16/11.",
+  "**Cliques no link: 100 de 200** (-8%). A taxa visita → clique caiu para 11.2%, a mais baixa das 4 semanas.",
+  "**Compradores do Instagram: parece 1, contra 6.** 2 itens com UTM do Instagram (R$ 228.68). No mesmo período, 4 vendas sem UTM (R$ 512.36): vale conferir na Kiwify.",
+  "**Post de quarta 09/12 (13:01)** ficou abaixo: 372 contas (0.13×). É o 5º post seguido abaixo de 0.25×.",
+  "**Carrossel de segunda 07/12 (17:02):** 1320 contas em 4 dias (0.45×). Às 12h, a mediana de 30 dias é 2942.",
+  "**Stories:** mediana 109 (antes 132). Em 05/12, 5 stories saíram juntos às 7h14."
+ ],
+ "passos": [
+  {
+   "acao": "Seg 14/12, 13h30: reel explicando a boia encarnada voltando pro porto (balizamento), com pergunta nova.",
+   "base": "Cardinal 15009 (5.1×), mas 16% do recordista com a mesma pergunta; maior carrossel de 30 dias é a boia encarnada (6189)."
+  },
+  {
+   "acao": "Ter 15/12, 13h30: reel de questão de manobra (lancha × veleiro), no lugar de legislação.",
+   "base": "Praia 1995 e 15 s de tempo médio; manobra: canal 33468 e rumos cruzados 7214."
+  },
+  {
+   "acao": "Qui 17/12, 13h: reel da regra do terço do combustível, com conta no gancho.",
+   "base": "Combustível 21361 (7.3×), o maior reel de questão dos 30 dias."
+  },
+  {
+   "acao": "Sex 18/12, 13h30: reel de questão “bola preta na proa: o que quer dizer?”.",
+   "base": "Ganchos de “o que é isso?” com sinal na tela: cardinal 15009, homem ao mar 6332."
+  },
+  {
+   "acao": "Manter os carrosséis às 17h (seg e qui) até fechar o teste C em 18/12.",
+   "base": "17h: 825 e 1320; a 2ª célula desta semana tem só 1 dia (246)."
+  },
+  {
+   "acao": "Decidir a troca do post único por um 3º carrossel ou um quiz a mais nos stories.",
+   "base": "5 posts seguidos: 551, 649, 543, 540 e 372."
+  },
+  {
+   "acao": "Conferir na Kiwify de onde vieram as 4 vendas sem UTM de 06 a 08/12.",
+   "base": "Instagram caiu de 6 para 1 comprador; sem UTM: 4 vendas, R$ 512.36."
+  },
+  {
+   "acao": "Não publicar stories em lote; manter 8h, 9h, 18h, 20h e 21h.",
+   "base": "Horários entre 106 e 124 de mediana; o lote de 05/12 saiu às 7h14."
+  }
+ ],
+ "auditoria": [
+  "Conteúdo: as peças da semana de 14/12 passaram pelo Auditor Normativo; os pareceres estão no pacote 04-Entregas/_Para-Aprovar/2026-12-11-semana-2026-12-14.md do cofre.",
+  "Processo: fila de 07 a 13/12 com 7 peças do feed, todas no horário; o reel de hoje (13h30) está pendente. Stories de 12 e 13/12: 5 pendentes e 5 em rascunho.",
+  "Métricas: a nota das 8h não foi gerada pela 2ª sexta seguida; o sincronizar foi rodado às 10h11. Seguidores novos de 09 e 10/12 vieram zerados. O reel de 03/12 não é atualizado desde 03/12 16:40.",
+  "Risco: a semana nova só sai depois do Aprovar no app."
+ ],
+ "top": [
+  {
+   "data": "2026-12-07",
+   "hora": "13:32",
+   "formato": "reel",
+   "legenda": "Boia preta e amarela com dois cones no alto, um apontando pra cima e outro pra baixo. Por qual lado você passa?  Toda boia cardinal leva o n",
+   "link": "https://www.instagram.com/reel/Dgp3Vx7MQ9l/",
+   "reach": "15009",
+   "saved": "149",
+   "shares": "212"
+  },
+  {
+   "data": "2026-12-04",
+   "hora": "13:33",
+   "formato": "reel",
+   "legenda": "Alguém caiu da sua lancha. O que você faz nos primeiros segundos?  1. Grite \"homem ao mar por boreste\" (ou bombordo) e guine para o lado da ",
+   "link": "https://www.instagram.com/reel/DgiJGtaJXbo/",
+   "reach": "6332",
+   "saved": "33",
+   "shares": "86"
+  },
+  {
+   "data": "2026-12-10",
+   "hora": "13:01",
+   "formato": "reel",
+   "legenda": "Noite. Bem na sua proa, uma luz verde e uma encarnada ao mesmo tempo. Você guina pra qual lado?  Boreste. Verde é boreste, encarnada é bombo",
+   "link": "https://www.instagram.com/reel/DgxiOsqohoK/",
+   "reach": "4408",
+   "saved": "26",
+   "shares": "54"
+  },
+  {
+   "data": "2026-12-08",
+   "hora": "13:31",
+   "formato": "reel",
+   "legenda": "Praia cheia, e você de lancha. A quantos metros você tem que ficar?  200 metros. Pela NORMAM-211 (1.8.1), embarcação a motor só navega a par",
+   "link": "https://www.instagram.com/reel/DgscD8RCx3I/",
+   "reach": "1995",
+   "saved": "15",
+   "shares": "22"
+  },
+  {
+   "data": "2026-12-07",
+   "hora": "17:02",
+   "formato": "carrossel",
+   "legenda": "A lancha na sua frente dá um apito curto. Pra que lado ela vai? Boreste.  1 curto: guinando para boreste. 2 curtos: guinando para bombordo. ",
+   "link": "https://www.instagram.com/p/DgqPZtgFw3S/",
+   "reach": "1320",
+   "saved": "22",
+   "shares": "14"
+  }
+ ]
+}
