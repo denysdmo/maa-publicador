@@ -1,0 +1,167 @@
+{
+ "semana": {
+  "ini": "2026-12-07",
+  "fim": "2026-12-13"
+ },
+ "gerado": "2026-12-14T09:06-03:00",
+ "seguidores": 23229,
+ "numeros": [
+  {
+   "rotulo": "Novos seguidores",
+   "valor": 599,
+   "antes": 771,
+   "delta": -22
+  },
+  {
+   "rotulo": "Alcance da conta",
+   "valor": 82447,
+   "antes": 78435,
+   "delta": 5
+  },
+  {
+   "rotulo": "Visualizações",
+   "valor": 143766,
+   "antes": 137023,
+   "delta": 5
+  },
+  {
+   "rotulo": "Visitas ao perfil",
+   "valor": 843,
+   "antes": 822,
+   "delta": 3
+  },
+  {
+   "rotulo": "Cliques no link da bio",
+   "valor": 84,
+   "antes": 108,
+   "delta": -22
+  },
+  {
+   "rotulo": "Compartilhamentos",
+   "valor": 737,
+   "antes": 632,
+   "delta": 17
+  },
+  {
+   "rotulo": "Salvamentos",
+   "valor": 600,
+   "antes": 500,
+   "delta": 20
+  },
+  {
+   "rotulo": "Publicações no feed",
+   "valor": 7,
+   "antes": 7,
+   "delta": 0
+  },
+  {
+   "rotulo": "Stories publicados",
+   "valor": 33,
+   "antes": null,
+   "delta": null
+  }
+ ],
+ "certo": [
+  "**Reel de segunda 07/12 (13:32)** chegou a **17294 contas**, 6.2× a mediana dos últimos 30 dias (2784). Tema: “Boia preta e amarela com dois cones no alto, um apontando pra cima e outro pra b”.",
+  "**Reel de quinta 10/12 (13:01)** chegou a **7271 contas**, 2.6× a mediana dos últimos 30 dias (2784). Tema: “Noite”.",
+  "Mais **enviado** da semana: Carrossel de segunda 07/12 (17:02), 22 compartilhamentos (1.4% do alcance). É o sinal que mais leva o perfil a quem ainda não segue.",
+  "Mais **salvo**: Carrossel de segunda 07/12 (17:02), 29 salvamentos (1.9% do alcance): conteúdo que a pessoa guarda para estudar.",
+  "**Compartilhamentos** subiu 17% em relação à semana anterior (632 → 737).",
+  "**Salvamentos** subiu 20% em relação à semana anterior (500 → 600).",
+  "Story com mais respostas: qui 10/12 08:01 (1 respostas)."
+ ],
+ "errado": [
+  "**Post de quarta 09/12 (13:01)** ficou abaixo: 426 contas (0.2× a mediana). Tema: “Tirou a CHA de Arrais-Amador aos 30 anos”.",
+  "**Carrossel de quinta 10/12 (17:02)** ficou abaixo: 446 contas (0.2× a mediana). Tema: “O motor parou no meio da baía”.",
+  "**Carrossel de segunda 07/12 (17:02)** ficou abaixo: 1535 contas (0.6× a mediana). Tema: “A lancha na sua frente dá um apito curto”.",
+  "**Novos seguidores** caiu 22% (771 → 599).",
+  "**Cliques no link da bio** caiu 22% (108 → 84).",
+  "2 story(s) com muita saída (mais de 20% de quem viu saiu da sequência): rever o que vem antes deles.",
+  "Não saiu: story de 13/12 20:00 (atrasado: não publicado: PC desligado no horário (14/12 06:52))."
+ ],
+ "passos": [
+  {
+   "acao": "Repetir o **molde** do campeão (Reel, “Boia preta e amarela com dois cones no alto, um apontando pra cima e outro pra b”) com **outro ângulo** ou outro tema da prova.",
+   "base": "17294 contas = 6.2× a mediana de 30 dias (2784); 243 envios e 173 salvamentos. Regra: o que passa de 1,3× a mediana vira molde; repostar igual divide o público."
+  },
+  {
+   "acao": "Manter o carro-chefe às **13h**.",
+   "base": "Alcance médio às 13h: 14162 em 58 posts, contra 5708 às 17h (2º melhor, 7 posts). Só comparo horários com 3 posts ou mais."
+  },
+  {
+   "acao": "Garantir pelo menos 2 **Reels** por semana.",
+   "base": "Alcance médio de Reel: 9502 (99 peças), contra 2243 de Post (20 peças)."
+  },
+  {
+   "acao": "Reforçar o CTA da bio e o 2º CTA na legenda (“questões assim, com explicação, no link da bio”).",
+   "base": "84 cliques no link em 843 visitas ao perfil (10%), abaixo da meta de 10%."
+  },
+  {
+   "acao": "Testar uma **série** (“Pegadinha da semana nº X”) para quem gostou de uma peça ir atrás da próxima; medir seguidores na semana do teste.",
+   "base": "Novos seguidores: 599 contra 771 na semana anterior (-22%)."
+  },
+  {
+   "acao": "Conferir as falhas de publicação (aviso no GitHub) e reagendar o que não saiu.",
+   "base": "1 falha(s) de publicação registradas na fila nesta semana."
+  }
+ ],
+ "auditoria": [
+  "Planejado na fila: **35** peças (2 carrossel, 1 post, 4 reel, 28 story).",
+  "Publicadas: **34** · agendadas: 0 · sem aprovação: 0 · canceladas/vetadas: 0 · falhas: 1.",
+  "Publicações medidas no feed: 7 · stories medidos: 33 (stories só têm números por 24 h).",
+  "Mediana de alcance do feed nos últimos 30 dias: **2784** contas (régua usada acima).",
+  "Métricas atualizadas em 2026-12-14 06:52."
+ ],
+ "top": [
+  {
+   "data": "2026-12-07",
+   "hora": "13:32",
+   "formato": "reel",
+   "legenda": "Boia preta e amarela com dois cones no alto, um apontando pra cima e outro pra baixo. Por qual lado você passa?  Toda boia cardinal leva o nome do lado seguro. ",
+   "link": "https://www.instagram.com/reel/Dgp3Vx7MQ9l/",
+   "reach": "17294",
+   "saved": "173",
+   "shares": "243"
+  },
+  {
+   "data": "2026-12-10",
+   "hora": "13:01",
+   "formato": "reel",
+   "legenda": "Noite. Bem na sua proa, uma luz verde e uma encarnada ao mesmo tempo. Você guina pra qual lado?  Boreste. Verde é boreste, encarnada é bombordo. Se você vê as d",
+   "link": "https://www.instagram.com/reel/DgxiOsqohoK/",
+   "reach": "7271",
+   "saved": "41",
+   "shares": "69"
+  },
+  {
+   "data": "2026-12-11",
+   "hora": "13:31",
+   "formato": "reel",
+   "legenda": "Sua lancha anda a 20 nós. Em meia hora, quantos quilômetros você andou? Quem responde 10, erra.  1 nó = 1 milha náutica por hora. 20 nós por meia hora = 10 milh",
+   "link": "https://www.instagram.com/reel/Dg0KagwuwZg/",
+   "reach": "2252",
+   "saved": "30",
+   "shares": "30"
+  },
+  {
+   "data": "2026-12-08",
+   "hora": "13:31",
+   "formato": "reel",
+   "legenda": "Praia cheia, e você de lancha. A quantos metros você tem que ficar?  200 metros. Pela NORMAM-211 (1.8.1), embarcação a motor só navega a partir de 200 metros da",
+   "link": "https://www.instagram.com/reel/DgscD8RCx3I/",
+   "reach": "2088",
+   "saved": "18",
+   "shares": "24"
+  },
+  {
+   "data": "2026-12-07",
+   "hora": "17:02",
+   "formato": "carrossel",
+   "legenda": "A lancha na sua frente dá um apito curto. Pra que lado ela vai? Boreste.  1 curto: guinando para boreste. 2 curtos: guinando para bombordo. 3 curtos: dando a ré",
+   "link": "https://www.instagram.com/p/DgqPZtgFw3S/",
+   "reach": "1535",
+   "saved": "29",
+   "shares": "22"
+  }
+ ]
+}
