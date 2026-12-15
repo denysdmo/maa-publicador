@@ -1,50 +1,50 @@
 {
- "atualizado": "2026-12-14T06:52-03:00",
- "seguidores": 23229,
+ "atualizado": "2026-12-15T04:22-03:00",
+ "seguidores": 23282,
  "publicacoes": 162,
  "por_formato": {
   "carrossel": {
    "posts": 45,
-   "alcance": 731.7,
+   "alcance": 736.3,
    "salvos": 8.4,
    "compart": 5.2,
    "engaj": 3.9
   },
   "post": {
    "posts": 20,
-   "alcance": 2243.9,
+   "alcance": 2245.9,
    "salvos": 27.6,
    "compart": 26.4,
    "engaj": 4.6
   },
   "reel": {
    "posts": 99,
-   "alcance": 9502.4,
-   "salvos": 80.3,
-   "compart": 137.0,
+   "alcance": 9534.6,
+   "salvos": 80.4,
+   "compart": 137.4,
    "engaj": 5.9
   }
  },
  "por_dia": {
   "seg": {
    "posts": 32,
-   "alcance": 19051.9
+   "alcance": 19110.1
   },
   "ter": {
    "posts": 24,
-   "alcance": 2602.4
+   "alcance": 2625.5
   },
   "qua": {
    "posts": 24,
-   "alcance": 5375.2
+   "alcance": 5376.9
   },
   "qui": {
    "posts": 27,
-   "alcance": 3833.5
+   "alcance": 3845.6
   },
   "sex": {
    "posts": 36,
-   "alcance": 2679.4
+   "alcance": 2697.3
   },
   "sáb": {
    "posts": 10,
@@ -52,13 +52,13 @@
   },
   "dom": {
    "posts": 11,
-   "alcance": 860.2
+   "alcance": 860.7
   }
  },
  "por_hora": {
   "08": {
    "posts": 1,
-   "alcance": 964.0
+   "alcance": 983.0
   },
   "09": {
    "posts": 1,
@@ -70,19 +70,19 @@
   },
   "12": {
    "posts": 19,
-   "alcance": 1278.2
+   "alcance": 1280.6
   },
   "13": {
    "posts": 58,
-   "alcance": 14162.5
+   "alcance": 14210.9
   },
   "14": {
    "posts": 14,
-   "alcance": 1850.9
+   "alcance": 1851.0
   },
   "15": {
    "posts": 10,
-   "alcance": 1872.2
+   "alcance": 1910.8
   },
   "16": {
    "posts": 8,
@@ -90,11 +90,11 @@
   },
   "17": {
    "posts": 7,
-   "alcance": 5708.1
+   "alcance": 5731.6
   },
   "18": {
    "posts": 9,
-   "alcance": 981.4
+   "alcance": 981.8
   },
   "19": {
    "posts": 18,
@@ -102,7 +102,7 @@
   },
   "20": {
    "posts": 6,
-   "alcance": 1616.2
+   "alcance": 1617.0
   },
   "21": {
    "posts": 1,
@@ -129,10 +129,10 @@
    "formato": "reel",
    "legenda": "Boia preta e amarela com dois cones no alto: por qual lado você passa? É a boia cardinal, e o nome dela já dá a resposta.  Cardinal Norte: passe pelo norte dela",
    "link": "https://www.instagram.com/reel/DfzvObpJGtM/",
-   "reach": 93305,
-   "saved": 1133,
-   "shares": 1317,
-   "taxa_engaj": 10.39
+   "reach": 94500,
+   "saved": 1138,
+   "shares": 1320,
+   "taxa_engaj": 10.3
   },
   {
    "data": "2026-08-05",
@@ -159,7 +159,7 @@
    "formato": "reel",
    "legenda": "Quem tem a preferência no canal?  A preferência entre embarcações é pegadinha clássica no exame de Arrais-Amador - e derruba muita gente.  Quer parar de cair ne",
    "link": "https://www.instagram.com/reel/DfiKlR1OSy9/",
-   "reach": 33632,
+   "reach": 33655,
    "saved": 303,
    "shares": 592,
    "taxa_engaj": 10.53
@@ -179,30 +179,30 @@
    "formato": "reel",
    "legenda": "Tanque de 90 litros, motor que gasta 15 litros por hora. Quantas horas de IDA você pode planejar? A maioria responde 6 e erra.  Na náutica de esporte e recreio ",
    "link": "https://www.instagram.com/reel/DgIY7jThxS4/",
-   "reach": 21935,
-   "saved": 166,
-   "shares": 345,
-   "taxa_engaj": 9.38
+   "reach": 22014,
+   "saved": 167,
+   "shares": 346,
+   "taxa_engaj": 9.4
   },
   {
    "data": "2026-12-07",
    "formato": "reel",
    "legenda": "Boia preta e amarela com dois cones no alto, um apontando pra cima e outro pra baixo. Por qual lado você passa?  Toda boia cardinal leva o nome do lado seguro. ",
    "link": "https://www.instagram.com/reel/Dgp3Vx7MQ9l/",
-   "reach": 17294,
-   "saved": 173,
-   "shares": 243,
-   "taxa_engaj": 9.56
+   "reach": 17665,
+   "saved": 174,
+   "shares": 248,
+   "taxa_engaj": 9.55
   },
   {
    "data": "2026-11-27",
    "formato": "reel",
    "legenda": "Fundo de 5 metros, você solta 10 metros de cabo e acha que fundeou. Vai garrar — e isso cai na prova de Arrais-Amador.  O que faltou chama FILAME: a proporção e",
    "link": "https://www.instagram.com/reel/DgQHYOMh6S6/",
-   "reach": 16054,
+   "reach": 16178,
    "saved": 118,
    "shares": 204,
-   "taxa_engaj": 8.26
+   "taxa_engaj": 8.2
   },
   {
    "data": "2026-08-21",
@@ -251,9 +251,9 @@
    "formato": "reel",
    "legenda": "A carta náutica diz 1,5 metro de profundidade. Seu calado é 2 metros. Você encalha? Depende da maré — e maré cai na prova de Arrais-Amador.  Aula rápida do Meu ",
    "link": "https://www.instagram.com/reel/DgNfE1uJqqA/",
-   "reach": 6547,
-   "saved": 117,
-   "shares": 119,
+   "reach": 6614,
+   "saved": 118,
+   "shares": 120,
    "taxa_engaj": 13.61
   },
   {
@@ -297,16 +297,6 @@
    "taxa_engaj": "11.81"
   },
   {
-   "data": "2026-12-07",
-   "formato": "carrossel",
-   "legenda": "A lancha na sua frente dá um apito curto. Pra que lado ela vai? Boreste.  1 curto: guinando para boreste. 2 curtos: guinando para bombordo. 3 curtos: dando a ré",
-   "link": "https://www.instagram.com/p/DgqPZtgFw3S/",
-   "reach": 1535,
-   "saved": 29,
-   "shares": 22,
-   "taxa_engaj": 11.21
-  },
-  {
    "data": "2026-08-07",
    "formato": "reel",
    "legenda": "Aprenda os sinais sonoros que mais caem na prova de Arrais-Amador! (Pt.2) 🚤📢  ⚓ Quer passar de primeira? Estude com a plataforma **Meu Arrais-Amador**. Acesse o",
@@ -315,39 +305,50 @@
    "saved": "105",
    "shares": "114",
    "taxa_engaj": "10.97"
+  },
+  {
+   "data": "2026-12-07",
+   "formato": "carrossel",
+   "legenda": "A lancha na sua frente dá um apito curto. Pra que lado ela vai? Boreste.  1 curto: guinando para boreste. 2 curtos: guinando para bombordo. 3 curtos: dando a ré",
+   "link": "https://www.instagram.com/p/DgqPZtgFw3S/",
+   "reach": 1634,
+   "saved": 29,
+   "shares": 22,
+   "taxa_engaj": 10.68
   }
  ],
  "stories_medias": {
-  "alcance": 106.9,
+  "alcance": 107.0,
   "respostas": 0.2,
   "saidas": 14.6
  },
  "conta": [
   {
    "data": "2026-12-14",
-   "views": 0,
-   "reach": 0,
-   "profile_views": 0,
-   "website_clicks": 0,
-   "accounts_engaged": 0,
-   "total_interactions": 0,
-   "likes": 0,
+   "follower_count": "",
+   "views": 16254,
+   "reach": 8970,
+   "profile_views": 88,
+   "website_clicks": 10,
+   "accounts_engaged": 233,
+   "total_interactions": 327,
+   "likes": 246,
    "comments": 0,
-   "shares": 0,
-   "saves": 0,
+   "shares": 42,
+   "saves": 26,
    "replies": 0,
    "follows_and_unfollows": ""
   },
   {
    "data": "2026-12-13",
    "follower_count": 0,
-   "views": 15158,
-   "reach": 8863,
+   "views": 15266,
+   "reach": 8910,
    "profile_views": 93,
    "website_clicks": 9,
-   "accounts_engaged": 288,
+   "accounts_engaged": 293,
    "total_interactions": 453,
-   "likes": 331,
+   "likes": 337,
    "comments": 0,
    "shares": 57,
    "saves": 55,
@@ -356,7 +357,7 @@
   },
   {
    "data": "2026-12-12",
-   "follower_count": 0,
+   "follower_count": 87,
    "views": 16287,
    "reach": 10321,
    "profile_views": 69,
@@ -373,17 +374,17 @@
   {
    "data": "2026-12-11",
    "follower_count": 69,
-   "views": 18618,
-   "reach": 10570,
-   "profile_views": 120,
-   "website_clicks": 11,
-   "accounts_engaged": 502,
-   "total_interactions": 700,
-   "likes": 526,
-   "comments": 0,
-   "shares": 77,
-   "saves": 80,
-   "replies": 0,
+   "views": "18618",
+   "reach": "10570",
+   "profile_views": "120",
+   "website_clicks": "11",
+   "accounts_engaged": "502",
+   "total_interactions": "700",
+   "likes": "526",
+   "comments": "0",
+   "shares": "77",
+   "saves": "80",
+   "replies": "0",
    "follows_and_unfollows": ""
   },
   {
