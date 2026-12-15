@@ -1,0 +1,63 @@
+name: Vigia da fila
+# 15/12/2026: o cron do GitHub ficou 19 h sem rodar (14/12 09h07 -> 15/12 04h23) com o PC desligado, e 4 posts
+# viraram "atrasado". Este vigia não depende do cron: fica rodando ~5h40, olha a fila a cada 2 min e, quando um
+# post "pendente" vence, dispara o publicar.yml na hora. No fim, ele mesmo dispara o próximo vigia
+# (workflow_dispatch feito com o GITHUB_TOKEN cria run novo; é a exceção da regra do GitHub). O cron de hora em
+# hora só serve para ressuscitar a corrente se ela cair. Repositório público: os minutos não custam nada.
+on:
+  workflow_dispatch: {}
+  push:
+    branches: [main]
+    paths: [".github/workflows/vigia.yml"]
+  schedule:
+    - cron: "17 * * * *"
+permissions:
+  actions: write
+  contents: read
+concurrency:
+  group: vigia
+  cancel-in-progress: false
+jobs:
+  vigiar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      TZ: America/Sao_Paulo
+    steps:
+      - name: Olha a fila a cada 2 min
+        run: |
+          fim=$(( $(date +%s) + 340*60 ))
+          ultimo=0
+          while [ "$(date +%s)" -lt "$fim" ]; do
+            curl -fsSL -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/vnd.github.raw" \
+              "https://api.github.com/repos/$GH_REPO/contents/fila.csv?ref=main" -o fila.csv || { sleep 120; continue; }
+            vencidos=$(python3 - <<'PY'
+          import csv, datetime
+          agora = datetime.datetime.now()
+          n = 0
+          for l in csv.DictReader(open("fila.csv", encoding="utf-8-sig")):
+              if (l.get("status") or "").strip() != "pendente":
+                  continue
+              try:
+                  q = datetime.datetime.fromisoformat(l["quando"].strip())
+              except Exception:
+                  continue
+              if q <= agora <= q + datetime.timedelta(hours=3):
+                  n += 1
+          print(n)
+          PY
+            )
+            agora=$(date +%s)
+            # já tem publicador rodando ou na fila? então espera
+            ativos=$(gh run list --workflow publicar.yml --limit 5 --json status --jq '[.[]|select(.status!="completed")]|length' || echo 0)
+            if [ "${vencidos:-0}" -gt 0 ] && [ "${ativos:-0}" -eq 0 ] && [ $((agora - ultimo)) -ge 480 ]; then
+              echo "$(date '+%d/%m %H:%M') $vencidos vencido(s): disparando o publicador"
+              gh workflow run publicar.yml --ref main && ultimo=$agora
+            fi
+            sleep 120
+          done
+      - name: Passa o bastão para o próximo vigia
+        if: always()
+        run: gh workflow run vigia.yml --ref main
