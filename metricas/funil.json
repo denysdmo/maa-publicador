@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-16T00:05-03:00",
+ "atualizado": "2026-12-16T08:03-03:00",
  "vturb": {
   "status": "ok",
   "players": [
@@ -16,19 +16,19 @@
     "nome": "RVD NOVA_3.mp4"
    },
    {
-    "id": "6aeefbce882703ca9fa7658f",
-    "nome": "VSL Lead Cansado.mp4"
-   },
-   {
     "id": "6b1c62f8740fd4ebf8e5e7a9",
     "nome": "RVD 3.mp4"
+   },
+   {
+    "id": "6aeefbce882703ca9fa7658f",
+    "nome": "VSL Lead Cansado.mp4"
    }
   ],
   "dias": [
    {
     "data": "2026-12-16",
-    "plays": 0,
-    "views": 0,
+    "plays": 11,
+    "views": 16,
     "finalizados": 0,
     "cliques": 0,
     "acima_pitch": 0,
@@ -482,14 +482,14 @@
     ]
    },
    "2026-11-30": {
-    "fb": [
-     71,
-     7,
-     2
-    ],
     "instagram": [
      50,
      4,
+     2
+    ],
+    "fb": [
+     71,
+     7,
      2
     ],
     "sem UTM": [
@@ -516,15 +516,15 @@
     ]
    },
    "2026-12-02": {
-    "instagram": [
-     44,
-     7,
-     2
-    ],
     "fb": [
      98,
      9,
      3
+    ],
+    "instagram": [
+     44,
+     7,
+     2
     ],
     "sem UTM": [
      0,
@@ -550,15 +550,15 @@
     ]
    },
    "2026-12-04": {
-    "instagram": [
-     40,
-     3,
-     1
-    ],
     "fb": [
      59,
      4,
      3
+    ],
+    "instagram": [
+     40,
+     3,
+     1
     ],
     "sem UTM": [
      0,
@@ -567,15 +567,15 @@
     ]
    },
    "2026-12-05": {
-    "instagram": [
-     36,
-     2,
-     0
-    ],
     "fb": [
      59,
      3,
      1
+    ],
+    "instagram": [
+     36,
+     2,
+     0
     ],
     "sem UTM": [
      0,
@@ -601,15 +601,15 @@
     ]
    },
    "2026-12-07": {
-    "instagram": [
-     95,
-     2,
-     0
-    ],
     "fb": [
      49,
      4,
      3
+    ],
+    "instagram": [
+     95,
+     2,
+     0
     ],
     "sem UTM": [
      0,
@@ -618,15 +618,15 @@
     ]
    },
    "2026-12-08": {
-    "instagram": [
-     9,
-     3,
-     1
-    ],
     "fb": [
      67,
      6,
      5
+    ],
+    "instagram": [
+     9,
+     3,
+     1
     ],
     "sem UTM": [
      0,
@@ -635,15 +635,15 @@
     ]
    },
    "2026-12-09": {
-    "instagram": [
-     7,
-     5,
-     0
-    ],
     "fb": [
      61,
      1,
      1
+    ],
+    "instagram": [
+     7,
+     5,
+     0
     ],
     "sem UTM": [
      0,
@@ -756,6 +756,16 @@
    "2026-12-16": {
     "sem UTM": [
      0,
+     0,
+     0
+    ],
+    "instagram": [
+     1,
+     0,
+     0
+    ],
+    "fb": [
+     11,
      0,
      0
     ]
@@ -1001,34 +1011,34 @@
   },
   "janelas": {
    "1": {
-    "tempo_medio_s": 0,
-    "retencao": 0,
-    "minutos": 0
+    "tempo_medio_s": 80,
+    "retencao": 8.5,
+    "minutos": 15
    },
    "3": {
-    "tempo_medio_s": 159,
-    "retencao": 17.0,
-    "minutos": 331
+    "tempo_medio_s": 151,
+    "retencao": 16.1,
+    "minutos": 342
    },
    "7": {
-    "tempo_medio_s": 158,
-    "retencao": 17.6,
-    "minutos": 1139
+    "tempo_medio_s": 155,
+    "retencao": 17.3,
+    "minutos": 1150
    },
    "14": {
-    "tempo_medio_s": 134,
-    "retencao": 15.7,
-    "minutos": 2509
+    "tempo_medio_s": 133,
+    "retencao": 15.6,
+    "minutos": 2520
    },
    "30": {
     "tempo_medio_s": 130,
-    "retencao": 15.3,
-    "minutos": 4883
+    "retencao": 15.2,
+    "minutos": 4893
    },
    "90": {
     "tempo_medio_s": 136,
     "retencao": 15.7,
-    "minutos": 5448
+    "minutos": 5458
    }
   },
   "curva": {
