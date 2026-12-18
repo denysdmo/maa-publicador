@@ -1,50 +1,50 @@
 {
- "atualizado": "2026-12-18T05:46-03:00",
- "seguidores": 23437,
+ "atualizado": "2026-12-18T09:04-03:00",
+ "seguidores": 23442,
  "publicacoes": 168,
  "por_formato": {
   "carrossel": {
    "posts": 47,
-   "alcance": 728.5,
+   "alcance": 729.0,
    "salvos": 8.1,
    "compart": 5.1,
    "engaj": 3.9
   },
   "post": {
    "posts": 21,
-   "alcance": 2170.1,
+   "alcance": 2170.7,
    "salvos": 26.3,
    "compart": 25.1,
    "engaj": 4.4
   },
   "reel": {
    "posts": 102,
-   "alcance": 9379.3,
-   "salvos": 79.0,
-   "compart": 134.3,
+   "alcance": 9380.6,
+   "salvos": 79.1,
+   "compart": 134.4,
    "engaj": 5.8
   }
  },
  "por_dia": {
   "seg": {
    "posts": 32,
-   "alcance": 19199.9
+   "alcance": 19200.8
   },
   "ter": {
    "posts": 25,
-   "alcance": 2646.1
+   "alcance": 2647.1
   },
   "qua": {
    "posts": 27,
-   "alcance": 4946.6
+   "alcance": 4947.7
   },
   "qui": {
    "posts": 29,
-   "alcance": 3669.4
+   "alcance": 3672.1
   },
   "sex": {
    "posts": 36,
-   "alcance": 2735.7
+   "alcance": 2736.0
   },
   "sáb": {
    "posts": 10,
@@ -58,7 +58,7 @@
  "por_hora": {
   "08": {
    "posts": 1,
-   "alcance": 1044.0
+   "alcance": 1046.0
   },
   "09": {
    "posts": 1,
@@ -74,7 +74,7 @@
   },
   "13": {
    "posts": 62,
-   "alcance": 13495.6
+   "alcance": 13497.7
   },
   "14": {
    "posts": 14,
@@ -82,7 +82,7 @@
   },
   "15": {
    "posts": 10,
-   "alcance": 1991.9
+   "alcance": 1993.3
   },
   "16": {
    "posts": 8,
@@ -90,7 +90,7 @@
   },
   "17": {
    "posts": 9,
-   "alcance": 4573.8
+   "alcance": 4576.4
   },
   "18": {
    "posts": 9,
@@ -130,9 +130,9 @@
    "legenda": "Boia preta e amarela com dois cones no alto: por qual lado você passa? É a boia cardinal, e o nome dela já dá a resposta.  Cardinal Norte: passe pelo norte dela",
    "link": "https://www.instagram.com/reel/DfzvObpJGtM/",
    "reach": 95864,
-   "saved": 1161,
-   "shares": 1340,
-   "taxa_engaj": 10.32
+   "saved": 1162,
+   "shares": 1341,
+   "taxa_engaj": 10.33
   },
   {
    "data": "2026-08-05",
@@ -189,7 +189,7 @@
    "formato": "reel",
    "legenda": "Boia preta e amarela com dois cones no alto, um apontando pra cima e outro pra baixo. Por qual lado você passa?  Toda boia cardinal leva o nome do lado seguro. ",
    "link": "https://www.instagram.com/reel/Dgp3Vx7MQ9l/",
-   "reach": 18749,
+   "reach": 18764,
    "saved": 187,
    "shares": 255,
    "taxa_engaj": 9.45
@@ -199,7 +199,7 @@
    "formato": "reel",
    "legenda": "Fundo de 5 metros, você solta 10 metros de cabo e acha que fundeou. Vai garrar — e isso cai na prova de Arrais-Amador.  O que faltou chama FILAME: a proporção e",
    "link": "https://www.instagram.com/reel/DgQHYOMh6S6/",
-   "reach": 16421,
+   "reach": 16423,
    "saved": 119,
    "shares": 204,
    "taxa_engaj": 8.15
@@ -252,9 +252,9 @@
    "legenda": "A carta náutica diz 1,5 metro de profundidade. Seu calado é 2 metros. Você encalha? Depende da maré — e maré cai na prova de Arrais-Amador.  Aula rápida do Meu ",
    "link": "https://www.instagram.com/reel/DgNfE1uJqqA/",
    "reach": 6678,
-   "saved": 118,
+   "saved": 120,
    "shares": 120,
-   "taxa_engaj": 13.57
+   "taxa_engaj": 13.64
   },
   {
    "data": "2026-10-12",
@@ -318,30 +318,31 @@
   }
  ],
  "stories_medias": {
-  "alcance": 105.1,
+  "alcance": 105.0,
   "respostas": 0.2,
   "saidas": 14.2
  },
  "conta": [
   {
    "data": "2026-12-18",
-   "views": 94,
-   "reach": 83,
-   "profile_views": 0,
-   "website_clicks": 0,
-   "accounts_engaged": 1,
-   "total_interactions": 1,
-   "likes": 1,
+   "follower_count": "",
+   "views": 2012,
+   "reach": 1522,
+   "profile_views": 5,
+   "website_clicks": 1,
+   "accounts_engaged": 27,
+   "total_interactions": 41,
+   "likes": 31,
    "comments": 0,
-   "shares": 0,
-   "saves": 0,
+   "shares": 4,
+   "saves": 5,
    "replies": 0,
    "follows_and_unfollows": ""
   },
   {
    "data": "2026-12-17",
    "follower_count": 0,
-   "views": 16448,
+   "views": 16450,
    "reach": 10166,
    "profile_views": 87,
    "website_clicks": 5,

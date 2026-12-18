@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-18T05:46-03:00",
+ "atualizado": "2026-12-18T09:04-03:00",
  "vturb": {
   "status": "ok",
   "players": [
@@ -27,12 +27,12 @@
   "dias": [
    {
     "data": "2026-12-18",
-    "plays": 8,
-    "views": 15,
-    "finalizados": 0,
-    "cliques": 0,
-    "acima_pitch": 0,
-    "conversoes": 0
+    "plays": 20,
+    "views": 33,
+    "finalizados": 2,
+    "cliques": 1,
+    "acima_pitch": 3,
+    "conversoes": 1
    },
    {
     "data": "2026-12-17",
@@ -328,15 +328,15 @@
     ]
    },
    "2026-12-02": {
-    "fb": [
-     98,
-     9,
-     3
-    ],
     "instagram": [
      44,
      7,
      2
+    ],
+    "fb": [
+     98,
+     9,
+     3
     ]
    },
    "2026-12-03": {
@@ -475,15 +475,15 @@
      0,
      0
     ],
-    "fb": [
-     97,
-     6,
-     3
-    ],
     "instagram": [
      7,
      2,
      1
+    ],
+    "fb": [
+     97,
+     6,
+     3
     ]
    },
    "2026-12-14": {
@@ -492,13 +492,13 @@
      0,
      0
     ],
-    "instagram": [
-     8,
+    "fb": [
+     67,
      1,
      0
     ],
-    "fb": [
-     67,
+    "instagram": [
+     8,
      1,
      0
     ]
@@ -526,15 +526,15 @@
      0,
      0
     ],
-    "instagram": [
-     56,
-     4,
-     1
-    ],
     "fb": [
      85,
      7,
      2
+    ],
+    "instagram": [
+     56,
+     4,
+     1
     ]
    },
    "2026-12-17": {
@@ -561,47 +561,47 @@
      0
     ],
     "instagram": [
-     4,
+     5,
      0,
      0
     ],
     "fb": [
-     4,
-     0,
-     0
+     15,
+     1,
+     1
     ]
    }
   },
   "janelas": {
    "1": {
-    "tempo_medio_s": 8,
-    "retencao": 0.9,
-    "minutos": 1
+    "tempo_medio_s": 156,
+    "retencao": 16.7,
+    "minutos": 52
    },
    "3": {
-    "tempo_medio_s": 103,
-    "retencao": 10.9,
-    "minutos": 460
+    "tempo_medio_s": 110,
+    "retencao": 11.6,
+    "minutos": 511
    },
    "7": {
-    "tempo_medio_s": 165,
-    "retencao": 17.3,
-    "minutos": 1754
+    "tempo_medio_s": 167,
+    "retencao": 17.5,
+    "minutos": 1805
    },
    "14": {
-    "tempo_medio_s": 140,
-    "retencao": 15.7,
-    "minutos": 3138
+    "tempo_medio_s": 141,
+    "retencao": 15.8,
+    "minutos": 3189
    },
    "30": {
-    "tempo_medio_s": 132,
-    "retencao": 15.3,
-    "minutos": 5263
+    "tempo_medio_s": 133,
+    "retencao": 15.4,
+    "minutos": 5314
    },
    "90": {
-    "tempo_medio_s": 132,
-    "retencao": 15.3,
-    "minutos": 5263
+    "tempo_medio_s": 133,
+    "retencao": 15.4,
+    "minutos": 5314
    }
   },
   "curva": {
@@ -785,8 +785,19 @@
  },
  "kiwify": {
   "status": "ok",
-  "vendas_lidas": 337,
+  "vendas_lidas": 339,
   "dias": [
+   {
+    "data": "2026-12-18",
+    "vendas": 2,
+    "bruto": 315.23,
+    "liquido": 228.68,
+    "ig_vendas": 0,
+    "ig_liquido": 0.0,
+    "pendentes": 0,
+    "devolvidas": 0,
+    "recusadas": 0
+   },
    {
     "data": "2026-12-17",
     "vendas": 3,
@@ -1603,6 +1614,12 @@
    }
   ],
   "por_origem": {
+   "2026-12-18": {
+    "fb": [
+     2,
+     228.68
+    ]
+   },
    "2026-12-17": {
     "fb": [
      3,
@@ -2185,6 +2202,12 @@
    }
   },
   "por_campanha": {
+   "2026-12-18": {
+    "RVD - CBO|120252058419090190": [
+     2,
+     228.68
+    ]
+   },
    "2026-12-17": {
     "ESCALA - RVD - CBO|120252058419090190": [
      3,
@@ -2779,6 +2802,12 @@
    }
   },
   "por_meio": {
+   "2026-12-18": {
+    "VD01 — Cópia|120252058419120190": [
+     2,
+     228.68
+    ]
+   },
    "2026-12-17": {
     "CJ de Escala|120252058419120190": [
      3,
@@ -3413,6 +3442,16 @@
    }
   },
   "produtos": {
+   "2026-12-18": {
+    "Aulão de Véspera": [
+     1,
+     51.88
+    ],
+    "Meu Arrais-Amador": [
+     1,
+     176.8
+    ]
+   },
    "2026-12-17": {
     "Meu Arrais-Amador": [
      3,
