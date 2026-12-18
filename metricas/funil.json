@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-18T09:04-03:00",
+ "atualizado": "2026-12-18T12:26-03:00",
  "vturb": {
   "status": "ok",
   "players": [
@@ -27,11 +27,11 @@
   "dias": [
    {
     "data": "2026-12-18",
-    "plays": 20,
-    "views": 33,
+    "plays": 38,
+    "views": 65,
     "finalizados": 2,
     "cliques": 1,
-    "acima_pitch": 3,
+    "acima_pitch": 4,
     "conversoes": 1
    },
    {
@@ -316,15 +316,15 @@
     ]
    },
    "2026-12-01": {
-    "instagram": [
-     46,
-     2,
-     0
-    ],
     "fb": [
      83,
      9,
      2
+    ],
+    "instagram": [
+     46,
+     2,
+     0
     ]
    },
    "2026-12-02": {
@@ -364,39 +364,39 @@
     ]
    },
    "2026-12-05": {
-    "instagram": [
-     36,
-     2,
-     0
-    ],
     "fb": [
      59,
      3,
      1
+    ],
+    "instagram": [
+     36,
+     2,
+     0
     ]
    },
    "2026-12-06": {
-    "fb": [
-     75,
-     5,
-     1
-    ],
     "instagram": [
      49,
      3,
      0
+    ],
+    "fb": [
+     75,
+     5,
+     1
     ]
    },
    "2026-12-07": {
-    "instagram": [
-     95,
-     2,
-     0
-    ],
     "fb": [
      49,
      4,
      3
+    ],
+    "instagram": [
+     95,
+     2,
+     0
     ]
    },
    "2026-12-08": {
@@ -412,15 +412,15 @@
     ]
    },
    "2026-12-09": {
-    "instagram": [
-     7,
-     5,
-     0
-    ],
     "fb": [
      61,
      1,
      1
+    ],
+    "instagram": [
+     7,
+     5,
+     0
     ]
    },
    "2026-12-10": {
@@ -561,12 +561,12 @@
      0
     ],
     "instagram": [
-     5,
+     13,
      0,
      0
     ],
     "fb": [
-     15,
+     26,
      1,
      1
     ]
@@ -574,34 +574,34 @@
   },
   "janelas": {
    "1": {
-    "tempo_medio_s": 156,
-    "retencao": 16.7,
-    "minutos": 52
+    "tempo_medio_s": 131,
+    "retencao": 13.9,
+    "minutos": 83
    },
    "3": {
     "tempo_medio_s": 110,
     "retencao": 11.6,
-    "minutos": 511
+    "minutos": 542
    },
    "7": {
-    "tempo_medio_s": 167,
-    "retencao": 17.5,
-    "minutos": 1805
+    "tempo_medio_s": 165,
+    "retencao": 17.3,
+    "minutos": 1834
    },
    "14": {
     "tempo_medio_s": 141,
-    "retencao": 15.8,
-    "minutos": 3189
+    "retencao": 15.7,
+    "minutos": 3218
    },
    "30": {
-    "tempo_medio_s": 133,
+    "tempo_medio_s": 132,
     "retencao": 15.4,
-    "minutos": 5314
+    "minutos": 5343
    },
    "90": {
-    "tempo_medio_s": 133,
+    "tempo_medio_s": 132,
     "retencao": 15.4,
-    "minutos": 5314
+    "minutos": 5343
    }
   },
   "curva": {
@@ -785,7 +785,7 @@
  },
  "kiwify": {
   "status": "ok",
-  "vendas_lidas": 339,
+  "vendas_lidas": 342,
   "dias": [
    {
     "data": "2026-12-18",
@@ -795,7 +795,7 @@
     "ig_vendas": 0,
     "ig_liquido": 0.0,
     "pendentes": 0,
-    "devolvidas": 0,
+    "devolvidas": 3,
     "recusadas": 0
    },
    {
