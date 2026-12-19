@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-18T18:02-03:00",
+ "atualizado": "2026-12-18T23:27-03:00",
  "vturb": {
   "status": "ok",
   "players": [
@@ -27,12 +27,12 @@
   "dias": [
    {
     "data": "2026-12-18",
-    "plays": 69,
-    "views": 117,
-    "finalizados": 3,
-    "cliques": 1,
-    "acima_pitch": 7,
-    "conversoes": 1
+    "plays": 110,
+    "views": 182,
+    "finalizados": 6,
+    "cliques": 2,
+    "acima_pitch": 11,
+    "conversoes": 2
    },
    {
     "data": "2026-12-17",
@@ -376,51 +376,51 @@
     ]
    },
    "2026-12-06": {
+    "instagram": [
+     49,
+     3,
+     0
+    ],
     "fb": [
      75,
      5,
      1
-    ],
-    "instagram": [
-     49,
-     3,
-     0
     ]
    },
    "2026-12-07": {
-    "instagram": [
-     95,
-     2,
-     0
-    ],
     "fb": [
      49,
      4,
      3
+    ],
+    "instagram": [
+     95,
+     2,
+     0
     ]
    },
    "2026-12-08": {
-    "instagram": [
-     9,
-     3,
-     1
-    ],
     "fb": [
      67,
      6,
      5
+    ],
+    "instagram": [
+     9,
+     3,
+     1
     ]
    },
    "2026-12-09": {
-    "instagram": [
-     7,
-     5,
-     0
-    ],
     "fb": [
      61,
      1,
      1
+    ],
+    "instagram": [
+     7,
+     5,
+     0
     ]
    },
    "2026-12-10": {
@@ -475,15 +475,15 @@
      0,
      0
     ],
-    "instagram": [
-     7,
-     2,
-     1
-    ],
     "fb": [
      97,
      6,
      3
+    ],
+    "instagram": [
+     7,
+     2,
+     1
     ]
    },
    "2026-12-14": {
@@ -492,13 +492,13 @@
      0,
      0
     ],
-    "fb": [
-     67,
+    "instagram": [
+     8,
      1,
      0
     ],
-    "instagram": [
-     8,
+    "fb": [
+     67,
      1,
      0
     ]
@@ -510,12 +510,12 @@
      0
     ],
     "fb": [
-     92,
+     91,
      8,
      4
     ],
     "instagram": [
-     6,
+     7,
      3,
      1
     ]
@@ -526,15 +526,15 @@
      0,
      0
     ],
-    "fb": [
-     85,
-     7,
-     2
-    ],
     "instagram": [
      56,
      4,
      1
+    ],
+    "fb": [
+     85,
+     7,
+     2
     ]
    },
    "2026-12-17": {
@@ -561,47 +561,47 @@
      0
     ],
     "instagram": [
-     25,
+     49,
      0,
      0
     ],
     "fb": [
-     45,
-     1,
-     1
+     60,
+     2,
+     2
     ]
    }
   },
   "janelas": {
    "1": {
-    "tempo_medio_s": 125,
-    "retencao": 13.3,
-    "minutos": 144
+    "tempo_medio_s": 119,
+    "retencao": 12.6,
+    "minutos": 219
    },
    "3": {
-    "tempo_medio_s": 111,
-    "retencao": 11.7,
-    "minutos": 604
+    "tempo_medio_s": 110,
+    "retencao": 11.6,
+    "minutos": 679
    },
    "7": {
-    "tempo_medio_s": 163,
-    "retencao": 17.1,
-    "minutos": 1899
+    "tempo_medio_s": 160,
+    "retencao": 16.8,
+    "minutos": 1971
    },
    "14": {
-    "tempo_medio_s": 140,
-    "retencao": 15.7,
-    "minutos": 3283
+    "tempo_medio_s": 139,
+    "retencao": 15.6,
+    "minutos": 3355
    },
    "30": {
     "tempo_medio_s": 132,
     "retencao": 15.3,
-    "minutos": 5408
+    "minutos": 5480
    },
    "90": {
     "tempo_medio_s": 132,
     "retencao": 15.3,
-    "minutos": 5408
+    "minutos": 5480
    }
   },
   "curva": {
@@ -785,13 +785,13 @@
  },
  "kiwify": {
   "status": "ok",
-  "vendas_lidas": 342,
+  "vendas_lidas": 345,
   "dias": [
    {
     "data": "2026-12-18",
-    "vendas": 2,
-    "bruto": 315.23,
-    "liquido": 228.68,
+    "vendas": 5,
+    "bruto": 596.23,
+    "liquido": 481.93,
     "ig_vendas": 0,
     "ig_liquido": 0.0,
     "pendentes": 0,
@@ -1616,8 +1616,8 @@
   "por_origem": {
    "2026-12-18": {
     "fb": [
-     2,
-     228.68
+     5,
+     481.93
     ]
    },
    "2026-12-17": {
@@ -2203,6 +2203,10 @@
   },
   "por_campanha": {
    "2026-12-18": {
+    "ESCALA - RVD - CBO|120252058419090190": [
+     3,
+     253.25
+    ],
     "RVD - CBO|120252058419090190": [
      2,
      228.68
@@ -2803,6 +2807,10 @@
   },
   "por_meio": {
    "2026-12-18": {
+    "CJ de Escala|120252058419120190": [
+     3,
+     253.25
+    ],
     "VD01 — Cópia|120252058419120190": [
      2,
      228.68
@@ -3444,12 +3452,16 @@
   "produtos": {
    "2026-12-18": {
     "Aulão de Véspera": [
-     1,
-     51.88
+     2,
+     103.76
     ],
     "Meu Arrais-Amador": [
+     2,
+     353.6
+    ],
+    "314 Questões Essenciais para Revisão -  Arrais-Amador e Motonauta": [
      1,
-     176.8
+     24.57
     ]
    },
    "2026-12-17": {
