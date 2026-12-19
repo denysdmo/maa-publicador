@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-18T23:27-03:00",
+ "atualizado": "2026-12-19T05:23-03:00",
  "vturb": {
   "status": "ok",
   "players": [
@@ -26,9 +26,18 @@
   ],
   "dias": [
    {
+    "data": "2026-12-19",
+    "plays": 16,
+    "views": 31,
+    "finalizados": 0,
+    "cliques": 1,
+    "acima_pitch": 1,
+    "conversoes": 0
+   },
+   {
     "data": "2026-12-18",
-    "plays": 110,
-    "views": 182,
+    "plays": 115,
+    "views": 192,
     "finalizados": 6,
     "cliques": 2,
     "acima_pitch": 11,
@@ -316,27 +325,27 @@
     ]
    },
    "2026-12-01": {
-    "instagram": [
-     46,
-     2,
-     0
-    ],
     "fb": [
      83,
      9,
      2
+    ],
+    "instagram": [
+     46,
+     2,
+     0
     ]
    },
    "2026-12-02": {
-    "fb": [
-     98,
-     9,
-     3
-    ],
     "instagram": [
      44,
      7,
      2
+    ],
+    "fb": [
+     98,
+     9,
+     3
     ]
    },
    "2026-12-03": {
@@ -475,15 +484,15 @@
      0,
      0
     ],
-    "fb": [
-     97,
-     6,
-     3
-    ],
     "instagram": [
      7,
      2,
      1
+    ],
+    "fb": [
+     97,
+     6,
+     3
     ]
    },
    "2026-12-14": {
@@ -492,13 +501,13 @@
      0,
      0
     ],
-    "instagram": [
-     8,
+    "fb": [
+     67,
      1,
      0
     ],
-    "fb": [
-     67,
+    "instagram": [
+     8,
      1,
      0
     ]
@@ -526,15 +535,15 @@
      0,
      0
     ],
-    "instagram": [
-     56,
-     4,
-     1
-    ],
     "fb": [
      85,
      7,
      2
+    ],
+    "instagram": [
+     56,
+     4,
+     1
     ]
    },
    "2026-12-17": {
@@ -561,7 +570,7 @@
      0
     ],
     "instagram": [
-     49,
+     53,
      0,
      0
     ],
@@ -570,38 +579,55 @@
      2,
      2
     ]
+   },
+   "2026-12-19": {
+    "sem UTM": [
+     0,
+     0,
+     0
+    ],
+    "fb": [
+     7,
+     1,
+     0
+    ],
+    "instagram": [
+     9,
+     0,
+     0
+    ]
    }
   },
   "janelas": {
    "1": {
-    "tempo_medio_s": 119,
-    "retencao": 12.6,
-    "minutos": 219
+    "tempo_medio_s": 57,
+    "retencao": 6.1,
+    "minutos": 15
    },
    "3": {
-    "tempo_medio_s": 110,
-    "retencao": 11.6,
-    "minutos": 679
+    "tempo_medio_s": 105,
+    "retencao": 11.1,
+    "minutos": 436
    },
    "7": {
-    "tempo_medio_s": 160,
-    "retencao": 16.8,
-    "minutos": 1971
+    "tempo_medio_s": 142,
+    "retencao": 14.9,
+    "minutos": 1591
    },
    "14": {
-    "tempo_medio_s": 139,
+    "tempo_medio_s": 140,
     "retencao": 15.6,
-    "minutos": 3355
+    "minutos": 3206
    },
    "30": {
-    "tempo_medio_s": 132,
-    "retencao": 15.3,
-    "minutos": 5480
+    "tempo_medio_s": 131,
+    "retencao": 15.2,
+    "minutos": 5499
    },
    "90": {
-    "tempo_medio_s": 132,
-    "retencao": 15.3,
-    "minutos": 5480
+    "tempo_medio_s": 131,
+    "retencao": 15.2,
+    "minutos": 5499
    }
   },
   "curva": {
@@ -785,7 +811,7 @@
  },
  "kiwify": {
   "status": "ok",
-  "vendas_lidas": 345,
+  "vendas_lidas": 341,
   "dias": [
    {
     "data": "2026-12-18",
@@ -1600,17 +1626,6 @@
     "pendentes": 0,
     "devolvidas": 1,
     "recusadas": 0
-   },
-   {
-    "data": "2026-09-20",
-    "vendas": 4,
-    "bruto": 334.85,
-    "liquido": 291.04,
-    "ig_vendas": 0,
-    "ig_liquido": 0.0,
-    "pendentes": 0,
-    "devolvidas": 0,
-    "recusadas": 0
    }
   ],
   "por_origem": {
@@ -2192,12 +2207,6 @@
     "sem UTM": [
      5,
      184.07
-    ]
-   },
-   "2026-09-20": {
-    "sem UTM": [
-     4,
-     291.04
     ]
    }
   },
@@ -2796,12 +2805,6 @@
     "-": [
      5,
      184.07
-    ]
-   },
-   "2026-09-20": {
-    "-": [
-     4,
-     291.04
     ]
    }
   },
@@ -3441,12 +3444,6 @@
      5,
      184.07
     ]
-   },
-   "2026-09-20": {
-    "-": [
-     4,
-     291.04
-    ]
    }
   },
   "produtos": {
@@ -4084,16 +4081,6 @@
     "Mapas Mentais para Exame de Arrais-Amador": [
      1,
      15.47
-    ]
-   },
-   "2026-09-20": {
-    "Meu Arrais-Amador": [
-     3,
-     257.37
-    ],
-    "314 Questões Essenciais para Revisão -  Arrais-Amador e Motonauta": [
-     1,
-     33.67
     ]
    }
   }
