@@ -1,0 +1,11 @@
+Dois cones pretos, os dois de ponta pra cima. Você passa por onde? Pelo norte da boia.
+
+O cardinal leva o nome do lado em que você deve ficar:
+⬆️ Norte: cones pra cima. Preto sobre amarelo.
+⬇️ Sul: cones pra baixo. Amarelo sobre preto.
+➡️ Leste: cones base com base. Preto com faixa amarela.
+⬅️ Oeste: cones ponta com ponta. Amarelo com faixa preta.
+
+À noite, luz branca: 3 lampejos no leste, 6 e um longo no sul, 9 no oeste, contínuos no norte.
+
+Salve pra revisar e mande pra quem vai fazer a prova com você. Comente ARRAIS e receba no direct o método para passar de primeira.
