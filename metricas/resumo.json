@@ -1,25 +1,25 @@
 {
- "atualizado": "2026-12-20T01:53-03:00",
- "seguidores": 23550,
+ "atualizado": "2026-12-20T07:36-03:00",
+ "seguidores": 23555,
  "publicacoes": 170,
  "por_formato": {
   "carrossel": {
    "posts": 47,
-   "alcance": 734.9,
+   "alcance": 735.1,
    "salvos": 8.2,
    "compart": 5.2,
    "engaj": 3.9
   },
   "post": {
    "posts": 21,
-   "alcance": 2176.0,
+   "alcance": 2176.2,
    "salvos": 26.3,
    "compart": 25.1,
    "engaj": 4.4
   },
   "reel": {
    "posts": 104,
-   "alcance": 9261.4,
+   "alcance": 9262.3,
    "salvos": 78.0,
    "compart": 132.2,
    "engaj": 5.8
@@ -28,27 +28,27 @@
  "por_dia": {
   "seg": {
    "posts": 32,
-   "alcance": 19242.1
+   "alcance": 19242.8
   },
   "ter": {
    "posts": 25,
-   "alcance": 2690.2
+   "alcance": 2690.8
   },
   "qua": {
    "posts": 27,
-   "alcance": 4963.1
+   "alcance": 4963.9
   },
   "qui": {
    "posts": 29,
-   "alcance": 3690.1
+   "alcance": 3690.3
   },
   "sex": {
    "posts": 37,
-   "alcance": 2748.4
+   "alcance": 2749.2
   },
   "sáb": {
    "posts": 11,
-   "alcance": 746.9
+   "alcance": 747.7
   },
   "dom": {
    "posts": 11,
@@ -74,7 +74,7 @@
   },
   "13": {
    "posts": 63,
-   "alcance": 13374.0
+   "alcance": 13375.4
   },
   "14": {
    "posts": 14,
@@ -90,7 +90,7 @@
   },
   "17": {
    "posts": 9,
-   "alcance": 4610.8
+   "alcance": 4611.7
   },
   "18": {
    "posts": 9,
@@ -102,7 +102,7 @@
   },
   "20": {
    "posts": 7,
-   "alcance": 1419.3
+   "alcance": 1420.6
   },
   "21": {
    "posts": 1,
@@ -179,7 +179,7 @@
    "formato": "reel",
    "legenda": "Tanque de 90 litros, motor que gasta 15 litros por hora. Quantas horas de IDA você pode planejar? A maioria responde 6 e erra.  Na náutica de esporte e recreio ",
    "link": "https://www.instagram.com/reel/DgIY7jThxS4/",
-   "reach": 22814,
+   "reach": 22825,
    "saved": 170,
    "shares": 351,
    "taxa_engaj": 9.23
@@ -189,17 +189,17 @@
    "formato": "reel",
    "legenda": "Boia preta e amarela com dois cones no alto, um apontando pra cima e outro pra baixo. Por qual lado você passa?  Toda boia cardinal leva o nome do lado seguro. ",
    "link": "https://www.instagram.com/reel/Dgp3Vx7MQ9l/",
-   "reach": 19309,
+   "reach": 19324,
    "saved": 193,
    "shares": 259,
-   "taxa_engaj": 9.39
+   "taxa_engaj": 9.38
   },
   {
    "data": "2026-11-27",
    "formato": "reel",
    "legenda": "Fundo de 5 metros, você solta 10 metros de cabo e acha que fundeou. Vai garrar — e isso cai na prova de Arrais-Amador.  O que faltou chama FILAME: a proporção e",
    "link": "https://www.instagram.com/reel/DgQHYOMh6S6/",
-   "reach": 16534,
+   "reach": 16536,
    "saved": 119,
    "shares": 204,
    "taxa_engaj": 8.11
@@ -254,7 +254,7 @@
    "reach": 6726,
    "saved": 120,
    "shares": 120,
-   "taxa_engaj": 13.59
+   "taxa_engaj": 13.6
   },
   {
    "data": "2026-10-12",
@@ -318,21 +318,36 @@
   }
  ],
  "stories_medias": {
-  "alcance": 103.7,
+  "alcance": 104.1,
   "respostas": 0.2,
-  "saidas": 14.0
+  "saidas": 13.9
  },
  "conta": [
   {
+   "data": "2026-12-20",
+   "views": 458,
+   "reach": 337,
+   "profile_views": 3,
+   "website_clicks": 0,
+   "accounts_engaged": 9,
+   "total_interactions": 12,
+   "likes": 10,
+   "comments": 0,
+   "shares": 0,
+   "saves": 2,
+   "replies": 0,
+   "follows_and_unfollows": ""
+  },
+  {
    "data": "2026-12-19",
-   "follower_count": "",
-   "views": 10973,
-   "reach": 6701,
-   "profile_views": 68,
+   "follower_count": 0,
+   "views": 11229,
+   "reach": 6813,
+   "profile_views": 70,
    "website_clicks": 7,
-   "accounts_engaged": 218,
-   "total_interactions": 312,
-   "likes": 237,
+   "accounts_engaged": 225,
+   "total_interactions": 322,
+   "likes": 247,
    "comments": 0,
    "shares": 38,
    "saves": 31,
@@ -789,7 +804,7 @@
   },
   {
    "data": "2026-11-20",
-   "follower_count": 117,
+   "follower_count": "117",
    "views": "24421",
    "reach": "14074",
    "profile_views": "145",
