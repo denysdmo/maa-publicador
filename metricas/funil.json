@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-21T08:03-03:00",
+ "atualizado": "2026-12-21T13:33-03:00",
  "vturb": {
   "status": "ok",
   "players": [
@@ -27,12 +27,12 @@
   "dias": [
    {
     "data": "2026-12-21",
-    "plays": 38,
-    "views": 70,
-    "finalizados": 1,
-    "cliques": 1,
-    "acima_pitch": 2,
-    "conversoes": 0
+    "plays": 68,
+    "views": 150,
+    "finalizados": 3,
+    "cliques": 3,
+    "acima_pitch": 5,
+    "conversoes": 1
    },
    {
     "data": "2026-12-20",
@@ -437,12 +437,12 @@
    },
    "2026-12-20": {
     "instagram": [
-     151,
+     150,
      3,
      1
     ],
     "fb": [
-     53,
+     54,
      4,
      1
     ],
@@ -454,14 +454,14 @@
    },
    "2026-12-21": {
     "instagram": [
-     23,
-     0,
+     40,
+     1,
      0
     ],
     "fb": [
-     15,
-     1,
-     0
+     29,
+     2,
+     1
     ],
     "sem UTM": [
      0,
@@ -652,34 +652,34 @@
   },
   "janelas": {
    "1": {
-    "tempo_medio_s": 89,
-    "retencao": 9.1,
-    "minutos": 56
+    "tempo_medio_s": 111,
+    "retencao": 11.5,
+    "minutos": 126
    },
    "3": {
-    "tempo_medio_s": 66,
-    "retencao": 6.9,
-    "minutos": 433
+    "tempo_medio_s": 71,
+    "retencao": 7.4,
+    "minutos": 504
    },
    "7": {
-    "tempo_medio_s": 101,
-    "retencao": 10.6,
-    "minutos": 1456
+    "tempo_medio_s": 102,
+    "retencao": 10.7,
+    "minutos": 1527
    },
    "14": {
     "tempo_medio_s": 132,
     "retencao": 14.3,
-    "minutos": 3242
+    "minutos": 3313
    },
    "30": {
     "tempo_medio_s": 123,
     "retencao": 14.1,
-    "minutos": 5924
+    "minutos": 5995
    },
    "90": {
     "tempo_medio_s": 123,
     "retencao": 14.1,
-    "minutos": 5924
+    "minutos": 5995
    }
   },
   "curva": {
@@ -692,31 +692,31 @@
     ],
     [
      10,
-     12.5
+     12.7
     ],
     [
      20,
-     10.4
+     10.1
     ],
     [
      30,
-     6.1
+     5.9
     ],
     [
      40,
-     5.4
+     5.2
     ],
     [
      50,
-     4.0
+     3.9
     ],
     [
      60,
-     2.7
+     2.6
     ],
     [
      70,
-     1.7
+     2.0
     ],
     [
      80,
@@ -863,8 +863,19 @@
  },
  "kiwify": {
   "status": "ok",
-  "vendas_lidas": 333,
+  "vendas_lidas": 334,
   "dias": [
+   {
+    "data": "2026-12-21",
+    "vendas": 1,
+    "bruto": 197.0,
+    "liquido": 176.8,
+    "ig_vendas": 0,
+    "ig_liquido": 0.0,
+    "pendentes": 0,
+    "devolvidas": 0,
+    "recusadas": 0
+   },
    {
     "data": "2026-12-20",
     "vendas": 2,
@@ -1670,6 +1681,12 @@
    }
   ],
   "por_origem": {
+   "2026-12-21": {
+    "fb": [
+     1,
+     176.8
+    ]
+   },
    "2026-12-20": {
     "instagram": [
      1,
@@ -2250,6 +2267,12 @@
    }
   },
   "por_campanha": {
+   "2026-12-21": {
+    "ESCALA - RVD - CBO|120252058419090190": [
+     1,
+     176.8
+    ]
+   },
    "2026-12-20": {
     "organico": [
      1,
@@ -2846,6 +2869,12 @@
    }
   },
   "por_meio": {
+   "2026-12-21": {
+    "CJ de Escala|120252058419120190": [
+     1,
+     176.8
+    ]
+   },
    "2026-12-20": {
     "bio": [
      1,
@@ -3482,6 +3511,12 @@
    }
   },
   "produtos": {
+   "2026-12-21": {
+    "Meu Arrais-Amador": [
+     1,
+     176.8
+    ]
+   },
    "2026-12-20": {
     "Meu Arrais-Amador": [
      2,
