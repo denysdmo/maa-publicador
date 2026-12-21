@@ -1,0 +1,163 @@
+{
+ "semana": {
+  "ini": "2026-12-14",
+  "fim": "2026-12-20"
+ },
+ "gerado": "2026-12-21T09:01-03:00",
+ "seguidores": 23600,
+ "numeros": [
+  {
+   "rotulo": "Novos seguidores",
+   "valor": 318,
+   "antes": 750,
+   "delta": -58
+  },
+  {
+   "rotulo": "Alcance da conta",
+   "valor": 61247,
+   "antes": 82494,
+   "delta": -26
+  },
+  {
+   "rotulo": "Visualizações",
+   "valor": 103742,
+   "antes": 143874,
+   "delta": -28
+  },
+  {
+   "rotulo": "Visitas ao perfil",
+   "valor": 642,
+   "antes": 843,
+   "delta": -24
+  },
+  {
+   "rotulo": "Cliques no link da bio",
+   "valor": 70,
+   "antes": 84,
+   "delta": -17
+  },
+  {
+   "rotulo": "Compartilhamentos",
+   "valor": 293,
+   "antes": 737,
+   "delta": -60
+  },
+  {
+   "rotulo": "Salvamentos",
+   "valor": 256,
+   "antes": 600,
+   "delta": -57
+  },
+  {
+   "rotulo": "Publicações no feed",
+   "valor": 8,
+   "antes": 7,
+   "delta": 14
+  },
+  {
+   "rotulo": "Stories publicados",
+   "valor": 35,
+   "antes": null,
+   "delta": null
+  }
+ ],
+ "certo": [
+  "**Reel de quarta 16/12 (13:34)** chegou a **3654 contas**, 1.6× a mediana dos últimos 30 dias (2310). Tema: “Voltando pro porto, a boia encarnada passou à sua esquerda”.",
+  "Mais **enviado** da semana: Reel de quarta 16/12 (13:34), 35 compartilhamentos (1.0% do alcance). É o sinal que mais leva o perfil a quem ainda não segue.",
+  "Mais **salvo**: Reel de sexta 18/12 (13:32), 27 salvamentos (1.0% do alcance): conteúdo que a pessoa guarda para estudar.",
+  "Story com mais respostas: sex 18/12 08:02 (1 respostas)."
+ ],
+ "errado": [
+  "**Reel de sábado 19/12 (20:30)** ficou abaixo: 280 contas (0.1× a mediana). Tema: “⚓ Você sabe quanto vai tirar na prova de Arrais-Amador”.",
+  "**Carrossel de quinta 17/12 (17:03)** ficou abaixo: 333 contas (0.1× a mediana). Tema: “Tirou a pessoa da água fria”.",
+  "**Post de quarta 16/12 (13:03)** ficou abaixo: 706 contas (0.3× a mediana). Tema: “Vai abastecer a lancha”.",
+  "**Novos seguidores** caiu 58% (750 → 318).",
+  "**Alcance da conta** caiu 26% (82494 → 61247).",
+  "**Visualizações** caiu 28% (143874 → 103742).",
+  "**Visitas ao perfil** caiu 24% (843 → 642).",
+  "**Compartilhamentos** caiu 60% (737 → 293).",
+  "**Salvamentos** caiu 57% (600 → 256).",
+  "3 story(s) com muita saída (mais de 20% de quem viu saiu da sequência): rever o que vem antes deles."
+ ],
+ "passos": [
+  {
+   "acao": "Repetir o **molde** do campeão (Reel, “Voltando pro porto, a boia encarnada passou à sua esquerda”) com **outro ângulo** ou outro tema da prova.",
+   "base": "3654 contas = 1.6× a mediana de 30 dias (2310); 35 envios e 31 salvamentos. Regra: o que passa de 1,3× a mediana vira molde; repostar igual divide o público."
+  },
+  {
+   "acao": "Manter o carro-chefe às **13h**.",
+   "base": "Alcance médio às 13h: 13404 em 63 posts, contra 4627 às 17h (2º melhor, 9 posts). Só comparo horários com 3 posts ou mais."
+  },
+  {
+   "acao": "Garantir pelo menos 2 **Reels** por semana.",
+   "base": "Alcance médio de Reel: 9285 (104 peças), contra 2178 de Post (21 peças)."
+  },
+  {
+   "acao": "Colocar no **meio** dos reels o “manda pra quem vai fazer a prova” e pegadinhas para testar o amigo (teste: medir os envios do próximo reel).",
+   "base": "Envios = 0.5% do alcance do feed na semana (65 de 12702), abaixo da meta de 1%. Envio é o sinal que mais leva o perfil a quem não segue."
+  },
+  {
+   "acao": "Testar uma **série** (“Pegadinha da semana nº X”) para quem gostou de uma peça ir atrás da próxima; medir seguidores na semana do teste.",
+   "base": "Novos seguidores: 318 contra 750 na semana anterior (-58%)."
+  }
+ ],
+ "auditoria": [
+  "Planejado na fila: **38** peças (2 carrossel, 1 post, 7 reel, 28 story).",
+  "Publicadas: **35** · agendadas: 0 · sem aprovação: 0 · canceladas/vetadas: 3 · falhas: 0.",
+  "Publicações medidas no feed: 8 · stories medidos: 35 (stories só têm números por 24 h).",
+  "Mediana de alcance do feed nos últimos 30 dias: **2310** contas (régua usada acima).",
+  "Métricas atualizadas em 2026-12-21 08:03."
+ ],
+ "top": [
+  {
+   "data": "2026-12-16",
+   "hora": "13:34",
+   "formato": "reel",
+   "legenda": "Voltando pro porto, a boia encarnada passou à sua esquerda. Calado de 1 metro, carta marcando 80 centímetros. Você encalha?  Encalha. E o erro foi o lado: a enc",
+   "link": "https://www.instagram.com/reel/DhBCueByIST/",
+   "reach": "3654",
+   "saved": "31",
+   "shares": "35"
+  },
+  {
+   "data": "2026-12-18",
+   "hora": "13:32",
+   "formato": "reel",
+   "legenda": "Barco parado, 50 metros à sua frente, com uma bola preta pendurada na proa. Você espera ele sair?  Não adianta: ele está fundeado. Pelo RIPEAM (Regra 30), embar",
+   "link": "https://www.instagram.com/reel/DhGMFpXB4wT/",
+   "reach": "2670",
+   "saved": "27",
+   "shares": "11"
+  },
+  {
+   "data": "2026-12-17",
+   "hora": "13:01",
+   "formato": "reel",
+   "legenda": "Tanque de 120 litros. Você gastou 60 na ida, e na volta pegou vento e corrente contra. Os 60 que sobraram te levam de volta?  Pode não levar. Na ida, o certo er",
+   "link": "https://www.instagram.com/reel/DhDjxlXw-ac/",
+   "reach": "2310",
+   "saved": "7",
+   "shares": "13"
+  },
+  {
+   "data": "2026-12-15",
+   "hora": "13:34",
+   "formato": "reel",
+   "legenda": "Sua lancha a 20 nós, um veleiro cruzando pela sua direita a 100 metros. Você segura o rumo porque ele está à direita?  Não. Quem desvia é você. Pelo RIPEAM (Reg",
+   "link": "https://www.instagram.com/reel/Dg-d5i0Qh61/",
+   "reach": "2033",
+   "saved": "11",
+   "shares": "2"
+  },
+  {
+   "data": "2026-12-16",
+   "hora": "17:04",
+   "formato": "carrossel",
+   "legenda": "Você está na popa, olhando pra proa. Boreste fica de que lado? À direita.  Boreste: lado direito, luz verde. Bombordo: lado esquerdo, luz encarnada. Sempre olha",
+   "link": "https://www.instagram.com/p/DhBa0NKDzXp/",
+   "reach": "716",
+   "saved": "4",
+   "shares": "4"
+  }
+ ]
+}
