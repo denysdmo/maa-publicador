@@ -1,54 +1,54 @@
 {
- "atualizado": "2026-12-22T15:56-03:00",
- "seguidores": 23670,
+ "atualizado": "2026-12-22T20:03-03:00",
+ "seguidores": 23677,
  "publicacoes": 173,
  "por_formato": {
   "carrossel": {
    "posts": 48,
-   "alcance": 730.1,
+   "alcance": 731.8,
    "salvos": 8.1,
    "compart": 5.1,
    "engaj": 3.9
   },
   "post": {
    "posts": 21,
-   "alcance": 2180.2,
+   "alcance": 2180.4,
    "salvos": 26.3,
    "compart": 25.1,
    "engaj": 4.4
   },
   "reel": {
    "posts": 106,
-   "alcance": 9163.6,
+   "alcance": 9174.8,
    "salvos": 77.3,
    "compart": 130.7,
-   "engaj": 5.9
+   "engaj": 5.8
   }
  },
  "por_dia": {
   "seg": {
    "posts": 33,
-   "alcance": 18790.4
+   "alcance": 18797.8
   },
   "ter": {
    "posts": 27,
-   "alcance": 2570.9
+   "alcance": 2605.6
   },
   "qua": {
    "posts": 27,
-   "alcance": 4980.7
+   "alcance": 4981.1
   },
   "qui": {
    "posts": 29,
-   "alcance": 3707.8
+   "alcance": 3708.3
   },
   "sex": {
    "posts": 37,
-   "alcance": 2779.6
+   "alcance": 2781.5
   },
   "sáb": {
    "posts": 11,
-   "alcance": 756.8
+   "alcance": 757.0
   },
   "dom": {
    "posts": 11,
@@ -70,19 +70,19 @@
   },
   "12": {
    "posts": 20,
-   "alcance": 1232.2
+   "alcance": 1235.5
   },
   "13": {
    "posts": 64,
-   "alcance": 13266.5
+   "alcance": 13271.6
   },
   "14": {
    "posts": 15,
-   "alcance": 1745.8
+   "alcance": 1793.1
   },
   "15": {
    "posts": 10,
-   "alcance": 2163.5
+   "alcance": 2179.3
   },
   "16": {
    "posts": 8,
@@ -90,7 +90,7 @@
   },
   "17": {
    "posts": 9,
-   "alcance": 4654.8
+   "alcance": 4656.2
   },
   "18": {
    "posts": 9,
@@ -102,7 +102,7 @@
   },
   "20": {
    "posts": 7,
-   "alcance": 1437.3
+   "alcance": 1437.6
   },
   "21": {
    "posts": 1,
@@ -129,9 +129,9 @@
    "formato": "reel",
    "legenda": "Boia preta e amarela com dois cones no alto: por qual lado você passa? É a boia cardinal, e o nome dela já dá a resposta.  Cardinal Norte: passe pelo norte dela",
    "link": "https://www.instagram.com/reel/DfzvObpJGtM/",
-   "reach": 97025,
-   "saved": 1180,
-   "shares": 1364,
+   "reach": 97135,
+   "saved": 1181,
+   "shares": 1365,
    "taxa_engaj": 10.37
   },
   {
@@ -181,28 +181,28 @@
    "link": "https://www.instagram.com/reel/DgIY7jThxS4/",
    "reach": 23128,
    "saved": 171,
-   "shares": 351,
-   "taxa_engaj": 9.16
+   "shares": 352,
+   "taxa_engaj": 9.18
   },
   {
    "data": "2026-12-07",
    "formato": "reel",
    "legenda": "Boia preta e amarela com dois cones no alto, um apontando pra cima e outro pra baixo. Por qual lado você passa?  Toda boia cardinal leva o nome do lado seguro. ",
    "link": "https://www.instagram.com/reel/Dgp3Vx7MQ9l/",
-   "reach": 20079,
+   "reach": 20104,
    "saved": 198,
    "shares": 268,
-   "taxa_engaj": 9.35
+   "taxa_engaj": 9.34
   },
   {
    "data": "2026-11-27",
    "formato": "reel",
    "legenda": "Fundo de 5 metros, você solta 10 metros de cabo e acha que fundeou. Vai garrar — e isso cai na prova de Arrais-Amador.  O que faltou chama FILAME: a proporção e",
    "link": "https://www.instagram.com/reel/DgQHYOMh6S6/",
-   "reach": 16703,
+   "reach": 16717,
    "saved": 120,
    "shares": 207,
-   "taxa_engaj": 8.13
+   "taxa_engaj": 8.12
   },
   {
    "data": "2026-08-21",
@@ -318,24 +318,24 @@
   }
  ],
  "stories_medias": {
-  "alcance": 104.1,
+  "alcance": 104.0,
   "respostas": 0.2,
-  "saidas": 13.9
+  "saidas": 13.8
  },
  "conta": [
   {
    "data": "2026-12-22",
    "follower_count": "",
-   "views": 5460,
-   "reach": 3319,
-   "profile_views": 40,
+   "views": 8424,
+   "reach": 5285,
+   "profile_views": 53,
    "website_clicks": 3,
-   "accounts_engaged": 136,
-   "total_interactions": 196,
-   "likes": 147,
-   "comments": 6,
-   "shares": 18,
-   "saves": 13,
+   "accounts_engaged": 232,
+   "total_interactions": 304,
+   "likes": 235,
+   "comments": 7,
+   "shares": 28,
+   "saves": 21,
    "replies": 0,
    "follows_and_unfollows": ""
   },
