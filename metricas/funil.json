@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-25T12:50-03:00",
+ "atualizado": "2026-12-25T17:58-03:00",
  "vturb": {
   "status": "ok",
   "players": [
@@ -27,8 +27,8 @@
   "dias": [
    {
     "data": "2026-12-25",
-    "plays": 8,
-    "views": 11,
+    "plays": 13,
+    "views": 18,
     "finalizados": 0,
     "cliques": 0,
     "acima_pitch": 0,
@@ -370,13 +370,13 @@
     ]
    },
    "2026-12-14": {
-    "fb": [
-     67,
+    "instagram": [
+     8,
      1,
      0
     ],
-    "instagram": [
-     8,
+    "fb": [
+     67,
      1,
      0
     ],
@@ -438,15 +438,15 @@
     ]
    },
    "2026-12-18": {
-    "fb": [
-     61,
-     2,
-     2
-    ],
     "instagram": [
      53,
      0,
      0
+    ],
+    "fb": [
+     61,
+     2,
+     2
     ],
     "sem UTM": [
      0,
@@ -489,15 +489,15 @@
     ]
    },
    "2026-12-21": {
-    "fb": [
-     55,
-     3,
-     1
-    ],
     "instagram": [
      122,
      2,
      0
+    ],
+    "fb": [
+     55,
+     3,
+     1
     ],
     "sem UTM": [
      0,
@@ -506,15 +506,15 @@
     ]
    },
    "2026-12-22": {
-    "fb": [
-     46,
-     6,
-     1
-    ],
     "instagram": [
      136,
      1,
      0
+    ],
+    "fb": [
+     46,
+     6,
+     1
     ],
     "sem UTM": [
      0,
@@ -523,15 +523,15 @@
     ]
    },
    "2026-12-23": {
-    "instagram": [
-     116,
-     0,
-     0
-    ],
     "fb": [
      27,
      3,
      1
+    ],
+    "instagram": [
+     116,
+     0,
+     0
     ],
     "sem UTM": [
      0,
@@ -557,8 +557,13 @@
     ]
    },
    "2026-12-25": {
+    "instagram": [
+     0,
+     0,
+     0
+    ],
     "fb": [
-     8,
+     11,
      0,
      0
     ],
@@ -751,34 +756,34 @@
   },
   "janelas": {
    "1": {
-    "tempo_medio_s": 58,
-    "retencao": 6.2,
-    "minutos": 8
+    "tempo_medio_s": 40,
+    "retencao": 4.2,
+    "minutos": 9
    },
    "3": {
-    "tempo_medio_s": 33,
+    "tempo_medio_s": 32,
     "retencao": 3.4,
-    "minutos": 145
+    "minutos": 146
    },
    "7": {
     "tempo_medio_s": 58,
     "retencao": 6.1,
-    "minutos": 956
+    "minutos": 957
    },
    "14": {
     "tempo_medio_s": 102,
     "retencao": 10.7,
-    "minutos": 2938
+    "minutos": 2941
    },
    "30": {
     "tempo_medio_s": 111,
     "retencao": 12.7,
-    "minutos": 6448
+    "minutos": 6450
    },
    "90": {
     "tempo_medio_s": 111,
     "retencao": 12.7,
-    "minutos": 6448
+    "minutos": 6450
    }
   },
   "curva": {
@@ -791,7 +796,7 @@
     ],
     [
      10,
-     14.3
+     14.6
     ],
     [
      20,
