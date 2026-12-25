@@ -1,54 +1,54 @@
 {
- "atualizado": "2026-12-24T22:52-03:00",
- "seguidores": 23745,
+ "atualizado": "2026-12-25T05:14-03:00",
+ "seguidores": 23748,
  "publicacoes": 175,
  "por_formato": {
   "carrossel": {
    "posts": 48,
-   "alcance": 739.5,
+   "alcance": 739.7,
    "salvos": 8.2,
    "compart": 5.2,
    "engaj": 3.9
   },
   "post": {
    "posts": 22,
-   "alcance": 2121.2,
+   "alcance": 2123.2,
    "salvos": 25.2,
    "compart": 24.0,
    "engaj": 4.2
   },
   "reel": {
    "posts": 107,
-   "alcance": 9158.8,
+   "alcance": 9165.6,
    "salvos": 77.3,
-   "compart": 130.2,
+   "compart": 130.3,
    "engaj": 5.8
   }
  },
  "por_dia": {
   "seg": {
    "posts": 33,
-   "alcance": 18842.4
+   "alcance": 18842.8
   },
   "ter": {
    "posts": 27,
-   "alcance": 2672.4
+   "alcance": 2679.0
   },
   "qua": {
    "posts": 28,
-   "alcance": 4840.0
+   "alcance": 4841.5
   },
   "qui": {
    "posts": 30,
-   "alcance": 3708.4
+   "alcance": 3725.1
   },
   "sex": {
    "posts": 37,
-   "alcance": 2798.9
+   "alcance": 2799.9
   },
   "sáb": {
    "posts": 11,
-   "alcance": 760.8
+   "alcance": 761.4
   },
   "dom": {
    "posts": 11,
@@ -70,19 +70,19 @@
   },
   "12": {
    "posts": 20,
-   "alcance": 1248.4
+   "alcance": 1248.8
   },
   "13": {
    "posts": 66,
-   "alcance": 12973.4
+   "alcance": 12982.7
   },
   "14": {
    "posts": 15,
-   "alcance": 1817.5
+   "alcance": 1817.7
   },
   "15": {
    "posts": 10,
-   "alcance": 2267.3
+   "alcance": 2282.0
   },
   "16": {
    "posts": 8,
@@ -90,7 +90,7 @@
   },
   "17": {
    "posts": 9,
-   "alcance": 4688.9
+   "alcance": 4689.0
   },
   "18": {
    "posts": 9,
@@ -102,7 +102,7 @@
   },
   "20": {
    "posts": 7,
-   "alcance": 1444.0
+   "alcance": 1444.9
   },
   "21": {
    "posts": 1,
@@ -131,8 +131,8 @@
    "link": "https://www.instagram.com/reel/DfzvObpJGtM/",
    "reach": 97696,
    "saved": 1191,
-   "shares": 1372,
-   "taxa_engaj": 10.38
+   "shares": 1374,
+   "taxa_engaj": 10.39
   },
   {
    "data": "2026-08-05",
@@ -161,8 +161,8 @@
    "link": "https://www.instagram.com/reel/DfiKlR1OSy9/",
    "reach": 34074,
    "saved": 303,
-   "shares": 601,
-   "taxa_engaj": 10.54
+   "shares": 602,
+   "taxa_engaj": 10.55
   },
   {
    "data": "2026-07-08",
@@ -179,10 +179,10 @@
    "formato": "reel",
    "legenda": "Tanque de 90 litros, motor que gasta 15 litros por hora. Quantas horas de IDA você pode planejar? A maioria responde 6 e erra.  Na náutica de esporte e recreio ",
    "link": "https://www.instagram.com/reel/DgIY7jThxS4/",
-   "reach": 23386,
+   "reach": 23399,
    "saved": 174,
-   "shares": 355,
-   "taxa_engaj": 9.18
+   "shares": 356,
+   "taxa_engaj": 9.19
   },
   {
    "data": "2026-12-07",
@@ -191,18 +191,18 @@
    "link": "https://www.instagram.com/reel/Dgp3Vx7MQ9l/",
    "reach": 20482,
    "saved": 199,
-   "shares": 274,
-   "taxa_engaj": 9.29
+   "shares": 275,
+   "taxa_engaj": 9.3
   },
   {
    "data": "2026-11-27",
    "formato": "reel",
    "legenda": "Fundo de 5 metros, você solta 10 metros de cabo e acha que fundeou. Vai garrar — e isso cai na prova de Arrais-Amador.  O que faltou chama FILAME: a proporção e",
    "link": "https://www.instagram.com/reel/DgQHYOMh6S6/",
-   "reach": 16856,
+   "reach": 16864,
    "saved": 120,
    "shares": 207,
-   "taxa_engaj": 8.07
+   "taxa_engaj": 8.08
   },
   {
    "data": "2026-08-21",
@@ -318,24 +318,39 @@
   }
  ],
  "stories_medias": {
-  "alcance": 103.3,
+  "alcance": 103.6,
   "respostas": 0.2,
   "saidas": 13.7
  },
  "conta": [
   {
+   "data": "2026-12-25",
+   "views": 1,
+   "reach": 0,
+   "profile_views": 0,
+   "website_clicks": 0,
+   "accounts_engaged": 0,
+   "total_interactions": 0,
+   "likes": 0,
+   "comments": 0,
+   "shares": 0,
+   "saves": 0,
+   "replies": 0,
+   "follows_and_unfollows": ""
+  },
+  {
    "data": "2026-12-24",
-   "follower_count": "",
-   "views": 9101,
-   "reach": 6075,
-   "profile_views": 62,
+   "follower_count": 0,
+   "views": 10343,
+   "reach": 6733,
+   "profile_views": 71,
    "website_clicks": 5,
-   "accounts_engaged": 322,
-   "total_interactions": 389,
-   "likes": 280,
+   "accounts_engaged": 359,
+   "total_interactions": 435,
+   "likes": 310,
    "comments": 6,
-   "shares": 43,
-   "saves": 52,
+   "shares": 52,
+   "saves": 59,
    "replies": 1,
    "follows_and_unfollows": ""
   },
@@ -374,17 +389,17 @@
   {
    "data": "2026-12-21",
    "follower_count": 47,
-   "views": 12242,
-   "reach": 7628,
-   "profile_views": 103,
-   "website_clicks": 13,
-   "accounts_engaged": 313,
-   "total_interactions": 504,
-   "likes": 375,
-   "comments": 10,
-   "shares": 65,
-   "saves": 48,
-   "replies": 0,
+   "views": "12242",
+   "reach": "7628",
+   "profile_views": "103",
+   "website_clicks": "13",
+   "accounts_engaged": "313",
+   "total_interactions": "504",
+   "likes": "375",
+   "comments": "10",
+   "shares": "65",
+   "saves": "48",
+   "replies": "0",
    "follows_and_unfollows": ""
   },
   {
@@ -789,7 +804,7 @@
   },
   {
    "data": "2026-11-25",
-   "follower_count": 138,
+   "follower_count": "138",
    "views": "21118",
    "reach": "12760",
    "profile_views": "111",
