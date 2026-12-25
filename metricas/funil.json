@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-24T18:03-03:00",
+ "atualizado": "2026-12-24T22:52-03:00",
  "vturb": {
   "status": "ok",
   "players": [
@@ -27,8 +27,8 @@
   "dias": [
    {
     "data": "2026-12-24",
-    "plays": 95,
-    "views": 178,
+    "plays": 114,
+    "views": 222,
     "finalizados": 1,
     "cliques": 2,
     "acima_pitch": 1,
@@ -378,15 +378,15 @@
     ]
    },
    "2026-12-15": {
-    "fb": [
-     91,
-     8,
-     4
-    ],
     "instagram": [
      7,
      3,
      1
+    ],
+    "fb": [
+     91,
+     8,
+     4
     ],
     "sem UTM": [
      0,
@@ -514,15 +514,15 @@
     ]
    },
    "2026-12-23": {
-    "instagram": [
-     116,
-     0,
-     0
-    ],
     "fb": [
      27,
      3,
      1
+    ],
+    "instagram": [
+     116,
+     0,
+     0
     ],
     "sem UTM": [
      0,
@@ -532,12 +532,12 @@
    },
    "2026-12-24": {
     "fb": [
-     3,
+     4,
      1,
      0
     ],
     "instagram": [
-     94,
+     110,
      1,
      0
     ],
@@ -730,34 +730,34 @@
   },
   "janelas": {
    "1": {
-    "tempo_medio_s": 35,
-    "retencao": 3.6,
-    "minutos": 56
+    "tempo_medio_s": 31,
+    "retencao": 3.2,
+    "minutos": 59
    },
    "3": {
-    "tempo_medio_s": 48,
-    "retencao": 5.0,
-    "minutos": 336
+    "tempo_medio_s": 46,
+    "retencao": 4.8,
+    "minutos": 340
    },
    "7": {
-    "tempo_medio_s": 66,
-    "retencao": 6.9,
-    "minutos": 1172
+    "tempo_medio_s": 65,
+    "retencao": 6.8,
+    "minutos": 1176
    },
    "14": {
-    "tempo_medio_s": 105,
-    "retencao": 11.0,
-    "minutos": 3103
+    "tempo_medio_s": 104,
+    "retencao": 10.9,
+    "minutos": 3108
    },
    "30": {
-    "tempo_medio_s": 112,
-    "retencao": 12.8,
-    "minutos": 6436
+    "tempo_medio_s": 111,
+    "retencao": 12.7,
+    "minutos": 6442
    },
    "90": {
-    "tempo_medio_s": 112,
-    "retencao": 12.8,
-    "minutos": 6436
+    "tempo_medio_s": 111,
+    "retencao": 12.7,
+    "minutos": 6442
    }
   },
   "curva": {
@@ -774,19 +774,19 @@
     ],
     [
      20,
-     8.7
+     9.0
     ],
     [
      30,
-     5.6
+     5.5
     ],
     [
      40,
-     4.2
+     4.1
     ],
     [
      50,
-     3.0
+     2.9
     ],
     [
      60,
@@ -954,7 +954,7 @@
     ],
     [
      934,
-     10.3
+     10.2
     ]
    ]
   }
