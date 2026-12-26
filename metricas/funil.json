@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-26T11:07-03:00",
+ "atualizado": "2026-12-26T15:50-03:00",
  "vturb": {
   "status": "ok",
   "players": [
@@ -27,12 +27,12 @@
   "dias": [
    {
     "data": "2026-12-26",
-    "plays": 5,
-    "views": 8,
+    "plays": 13,
+    "views": 16,
     "finalizados": 0,
-    "cliques": 0,
-    "acima_pitch": 0,
-    "conversoes": 0
+    "cliques": 1,
+    "acima_pitch": 2,
+    "conversoes": 1
    },
    {
     "data": "2026-12-25",
@@ -362,15 +362,15 @@
     ]
    },
    "2026-12-13": {
-    "fb": [
-     97,
-     6,
-     3
-    ],
     "instagram": [
      7,
      2,
      1
+    ],
+    "fb": [
+     97,
+     6,
+     3
     ],
     "sem UTM": [
      0,
@@ -396,15 +396,15 @@
     ]
    },
    "2026-12-15": {
-    "instagram": [
-     7,
-     3,
-     1
-    ],
     "fb": [
      91,
      8,
      4
+    ],
+    "instagram": [
+     7,
+     3,
+     1
     ],
     "sem UTM": [
      0,
@@ -430,15 +430,15 @@
     ]
    },
    "2026-12-17": {
-    "instagram": [
-     70,
-     0,
-     0
-    ],
     "fb": [
      48,
      6,
      3
+    ],
+    "instagram": [
+     70,
+     0,
+     0
     ],
     "sem UTM": [
      0,
@@ -447,15 +447,15 @@
     ]
    },
    "2026-12-18": {
-    "instagram": [
-     53,
-     0,
-     0
-    ],
     "fb": [
      61,
      2,
      2
+    ],
+    "instagram": [
+     53,
+     0,
+     0
     ],
     "sem UTM": [
      0,
@@ -464,14 +464,14 @@
     ]
    },
    "2026-12-19": {
-    "fb": [
-     62,
-     3,
-     0
-    ],
     "instagram": [
      88,
      2,
+     0
+    ],
+    "fb": [
+     62,
+     3,
      0
     ],
     "sem UTM": [
@@ -584,16 +584,16 @@
    },
    "2026-12-26": {
     "fb": [
-     4,
+     10,
+     1,
+     1
+    ],
+    "instagram": [
+     2,
      0,
      0
     ],
     "sem UTM": [
-     0,
-     0,
-     0
-    ],
-    "instagram": [
      0,
      0,
      0
@@ -782,34 +782,34 @@
   },
   "janelas": {
    "1": {
-    "tempo_medio_s": 10,
-    "retencao": 1.0,
-    "minutos": 1
+    "tempo_medio_s": 197,
+    "retencao": 20.2,
+    "minutos": 43
    },
    "3": {
-    "tempo_medio_s": 31,
-    "retencao": 3.2,
-    "minutos": 70
+    "tempo_medio_s": 47,
+    "retencao": 4.8,
+    "minutos": 112
    },
    "7": {
-    "tempo_medio_s": 56,
-    "retencao": 5.8,
-    "minutos": 788
+    "tempo_medio_s": 58,
+    "retencao": 6.1,
+    "minutos": 830
    },
    "14": {
-    "tempo_medio_s": 92,
-    "retencao": 9.7,
-    "minutos": 2544
+    "tempo_medio_s": 93,
+    "retencao": 9.8,
+    "minutos": 2587
    },
    "30": {
-    "tempo_medio_s": 110,
+    "tempo_medio_s": 111,
     "retencao": 12.6,
-    "minutos": 6302
+    "minutos": 6345
    },
    "90": {
     "tempo_medio_s": 111,
-    "retencao": 12.6,
-    "minutos": 6452
+    "retencao": 12.7,
+    "minutos": 6495
    }
   },
   "curva": {
@@ -822,7 +822,7 @@
     ],
     [
      10,
-     14.6
+     14.5
     ],
     [
      20,
@@ -981,40 +981,55 @@
      0.2
     ],
     [
-     830,
+     795,
      0.2
     ],
     [
-     850,
+     835,
      0.2
     ],
     [
-     865,
+     855,
+     0.6
+    ],
+    [
+     875,
      0.4
     ],
     [
-     880,
+     885,
      0.2
     ],
     [
-     890,
-     0.4
+     900,
+     1.4
     ],
     [
-     915,
-     0.4
-    ],
-    [
-     925,
+     920,
      0.2
+    ],
+    [
+     934,
+     10.1
     ]
    ]
   }
  },
  "kiwify": {
   "status": "ok",
-  "vendas_lidas": 323,
+  "vendas_lidas": 324,
   "dias": [
+   {
+    "data": "2026-12-26",
+    "vendas": 1,
+    "bruto": 197.0,
+    "liquido": 176.8,
+    "ig_vendas": 0,
+    "ig_liquido": 0.0,
+    "pendentes": 0,
+    "devolvidas": 0,
+    "recusadas": 0
+   },
    {
     "data": "2026-12-23",
     "vendas": 1,
@@ -1831,6 +1846,12 @@
    }
   ],
   "por_origem": {
+   "2026-12-26": {
+    "fb": [
+     1,
+     176.8
+    ]
+   },
    "2026-12-23": {
     "fb": [
      1,
@@ -2413,6 +2434,12 @@
    }
   },
   "por_campanha": {
+   "2026-12-26": {
+    "ESCALA - RVD - CBO — 2|120252942748030190": [
+     1,
+     176.8
+    ]
+   },
    "2026-12-23": {
     "ESCALA - RVD - CBO — 2|120252942748030190": [
      1,
@@ -3011,6 +3038,12 @@
    }
   },
   "por_meio": {
+   "2026-12-26": {
+    "CJ de Escala 2|120252942747990190": [
+     1,
+     176.8
+    ]
+   },
    "2026-12-23": {
     "CJ de Escala 2|120252942747990190": [
      1,
@@ -3649,6 +3682,12 @@
    }
   },
   "produtos": {
+   "2026-12-26": {
+    "Meu Arrais-Amador": [
+     1,
+     176.8
+    ]
+   },
    "2026-12-23": {
     "Meu Arrais-Amador": [
      1,
