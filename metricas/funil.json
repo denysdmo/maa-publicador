@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-26T08:03-03:00",
+ "atualizado": "2026-12-26T11:07-03:00",
  "vturb": {
   "status": "ok",
   "players": [
@@ -27,8 +27,8 @@
   "dias": [
    {
     "data": "2026-12-26",
-    "plays": 1,
-    "views": 1,
+    "plays": 5,
+    "views": 8,
     "finalizados": 0,
     "cliques": 0,
     "acima_pitch": 0,
@@ -584,11 +584,16 @@
    },
    "2026-12-26": {
     "fb": [
-     1,
+     4,
      0,
      0
     ],
     "sem UTM": [
+     0,
+     0,
+     0
+    ],
+    "instagram": [
      0,
      0,
      0
@@ -777,19 +782,19 @@
   },
   "janelas": {
    "1": {
-    "tempo_medio_s": 5,
-    "retencao": 0.5,
-    "minutos": 0
+    "tempo_medio_s": 10,
+    "retencao": 1.0,
+    "minutos": 1
    },
    "3": {
-    "tempo_medio_s": 32,
-    "retencao": 3.3,
-    "minutos": 69
+    "tempo_medio_s": 31,
+    "retencao": 3.2,
+    "minutos": 70
    },
    "7": {
     "tempo_medio_s": 56,
-    "retencao": 5.9,
-    "minutos": 787
+    "retencao": 5.8,
+    "minutos": 788
    },
    "14": {
     "tempo_medio_s": 92,
@@ -804,7 +809,7 @@
    "90": {
     "tempo_medio_s": 111,
     "retencao": 12.6,
-    "minutos": 6451
+    "minutos": 6452
    }
   },
   "curva": {
@@ -821,11 +826,11 @@
     ],
     [
      20,
-     9.2
+     9.1
     ],
     [
      30,
-     5.7
+     5.6
     ],
     [
      40,
@@ -837,7 +842,7 @@
     ],
     [
      60,
-     2.0
+     1.9
     ],
     [
      70,
