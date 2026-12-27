@@ -1,0 +1,186 @@
+{
+ "semana": {
+  "ini": "2026-12-11",
+  "fim": "2026-12-17"
+ },
+ "gerado": "2026-12-18T10:30-03:00",
+ "seguidores": 23442,
+ "numeros": [
+  {
+   "rotulo": "Novos seguidores (11 a 15/12)",
+   "valor": 360,
+   "antes": 615,
+   "delta": -41
+  },
+  {
+   "rotulo": "Alcance da conta",
+   "valor": 68062,
+   "antes": 85998,
+   "delta": -21
+  },
+  {
+   "rotulo": "Visualizações",
+   "valor": 116840,
+   "antes": 150225,
+   "delta": -22
+  },
+  {
+   "rotulo": "Visitas ao perfil",
+   "valor": 677,
+   "antes": 895,
+   "delta": -24
+  },
+  {
+   "rotulo": "Cliques no link da bio",
+   "valor": 71,
+   "antes": 100,
+   "delta": -29
+  },
+  {
+   "rotulo": "Compartilhamentos",
+   "valor": 368,
+   "antes": 768,
+   "delta": -52
+  },
+  {
+   "rotulo": "Salvamentos",
+   "valor": 368,
+   "antes": 560,
+   "delta": -34
+  },
+  {
+   "rotulo": "Compradores da plataforma com origem Instagram",
+   "valor": 6,
+   "antes": 1,
+   "delta": 500
+  },
+  {
+   "rotulo": "Publicações no feed",
+   "valor": 7,
+   "antes": 8,
+   "delta": -12
+  },
+  {
+   "rotulo": "Stories publicados",
+   "valor": 33,
+   "antes": 35,
+   "delta": -6
+  }
+ ],
+ "certo": [
+  "**Compradores do Instagram: parecem 6, contra 1.** 8 itens com UTM do Instagram (R$ 1137.25): 6 plataformas, 1 Aulão e 1 “314 Questões”. São 6 de 8 na meta, com 71 cliques.",
+  "**Os reels reescritos seguraram mais gente:** retenção média de 40% (boia encarnada), 34% (veleiro) e 33% (terço), contra 29% a 33% na semana anterior. 20 nós fechou com 41%.",
+  "**A cardinal de 07/12 continua crescendo:** 18764 contas em 11 dias, 6.1× a mediana de 30 dias (3074). É o maior reel das últimas 3 semanas.",
+  "**Roda a roda (10/12) fechou 7 dias com 7480** (2.4×) e homem ao mar chegou a 7908.",
+  "**Reel de quarta 16/12 (13:34)**, boia encarnada: 3309 contas em 2 dias (1.08×), 28 salvamentos e 27 envios. É o melhor da semana."
+ ],
+ "errado": [
+  "**Semana mais fraca desde novembro:** alcance 68062 (-21%), visitas ao perfil 677 (-24%), compartilhamentos 368 (-52%). Nenhum reel passou do molde (3996).",
+  "**Cliques no link: 71 de 200** (-29%). Taxa visita → clique de 10.5%, a mais baixa das 5 semanas.",
+  "**Reel de terça 15/12 (13:34)**, lancha × veleiro: 1887 contas em 3 dias (0.61×) e só 1 envio. **Reel de quinta 17/12**, terço: 1985 com 1 dia (roda a roda tinha 4408 na mesma idade).",
+  "**Ganchos compridos:** os 3 reels da semana abrem com 2 ou 3 números antes da pergunta. Os 5 maiores dos 40 dias abrem com um objeto e uma pergunta só.",
+  "**20 nós (sex 11/12) fechou 7 dias com 3085** (1.0×), 7 vezes abaixo do combustível (22346), que também tinha conta.",
+  "**Carrosséis às 17h:** 557 (boreste, 2 dias) e 242 (hipotermia, 1 dia). Com 7 dias ou mais, os das 17h fizeram 886, 1753 e 560; às 12h a mediana era 3131.",
+  "**Post de quarta 16/12 (13:03):** 587 contas (0.19×), zero salvamentos. É o 6º post seguido abaixo de 0.25×.",
+  "**Fila fora do combinado:** o reel e o carrossel de segunda saíram na quarta; a quarta ficou com 3 peças e a segunda sem nenhuma. Stories da noite de segunda saíram na quarta, em dupla.",
+  "**Stories:** mediana 95 (antes 109, antes 132) e só 1 resposta na semana."
+ ],
+ "passos": [
+  {
+   "acao": "Seg 21/12, 13h30: reel explicando a boia encarnada com faixa verde (canal preferencial), com gancho curto.",
+   "base": "Balizamento: cardinal 95864 e 18764, perigo isolado 8088. Nenhum reel novo desde 27/11 passou da cardinal repetida."
+  },
+  {
+   "acao": "Ter 22/12, 13h30: reel de questão de marinharia (atracar com vento de proa ou de popa?).",
+   "base": "Erro de quem tem lancha: fundeio 16423 e ré 15594."
+  },
+  {
+   "acao": "Qui 24/12, 13h: reel “o motor não pega: o que olhar primeiro”, em lista numerada.",
+   "base": "Homem ao mar 7908, com o meio mais firme dos 9 reels lidos (40 → 33%)."
+  },
+  {
+   "acao": "Sex 25/12, 13h30: reel de questão do canal estreito (navio vindo: quem dá passagem?).",
+   "base": "Canal 33713; a cardinal repetida depois de 3 semanas fez 18764 (6.1×)."
+  },
+  {
+   "acao": "Teste E: nos 4 reels, gancho com um objeto na tela e uma pergunta só, em até 12 palavras.",
+   "base": "Ganchos com 2 ou 3 números nesta semana: 1887, 3309 e 1985. Os 5 maiores têm uma pergunta só."
+  },
+  {
+   "acao": "Carrosséis de volta às 12h (ter 22/12 e sáb 26/12). Precisa do seu ok: contraria a regra de 23/11.",
+   "base": "Teste C fechado: 17h fez 886, 1753 e 560 (mediana 886); 12h, mediana 3131."
+  },
+  {
+   "acao": "Decidir a troca do post único por um 3º carrossel ou um quiz a mais nos stories.",
+   "base": "6 posts seguidos: 557, 662, 561, 609, 492 e 587."
+  },
+  {
+   "acao": "Não deixar 3 peças do feed no mesmo dia; reel aprovado atrasado vai para o próximo dia vazio.",
+   "base": "Qua 16/12: post 587, reel 3309 e carrossel 557 no mesmo dia; segunda sem peça."
+  },
+  {
+   "acao": "Conferir na Kiwify a origem das vendas sem UTM.",
+   "base": "6 itens sem UTM na semana (R$ 528.83); pedido aberto desde 11/12."
+  }
+ ],
+ "auditoria": [
+  "Conteúdo: as peças da semana de 21/12 passaram pelo Auditor Normativo; os pareceres estão no pacote 04-Entregas/_Para-Aprovar/2026-12-18-semana-2026-12-21.md do cofre.",
+  "Testes: o teste D (decisão no gancho) fechou sem confirmar (18764, 7480, 3085 e 2225 com decisão; 8088 e 9236 sem). O teste C (carrossel às 17h) fechou contra as 17h.",
+  "Processo: 2 das 7 peças do feed saíram fora do dia; 1 story não saiu (dom 13/12 20h, PC desligado). O reel de hoje (13h30) estava em rascunho às 9h.",
+  "Métricas: a nota das 8h não foi gerada pela 3ª sexta seguida; o sincronizar foi rodado à mão. Seguidores novos de 16 e 17/12 vieram zerados. O reel de 03/12 não é atualizado desde 03/12 16:40.",
+  "Natal: os reels de 24 e 25/12 não entram no teste E se a conta toda cair nesses dias.",
+  "Risco: a semana nova só sai depois do Aprovar no app."
+ ],
+ "top": [
+  {
+   "data": "2026-12-16",
+   "hora": "13:34",
+   "formato": "reel",
+   "legenda": "Voltando pro porto, a boia encarnada passou à sua esquerda. Calado de 1 metro, carta marcando 80 centímetros. Você encalha?  Encalha. E o er",
+   "link": "https://www.instagram.com/reel/DhBCueByIST/",
+   "reach": "3309",
+   "saved": "28",
+   "shares": "27"
+  },
+  {
+   "data": "2026-12-11",
+   "hora": "13:31",
+   "formato": "reel",
+   "legenda": "Sua lancha anda a 20 nós. Em meia hora, quantos quilômetros você andou? Quem responde 10, erra.  1 nó = 1 milha náutica por hora. 20 nós por",
+   "link": "https://www.instagram.com/reel/Dg0KagwuwZg/",
+   "reach": "3085",
+   "saved": "36",
+   "shares": "44"
+  },
+  {
+   "data": "2026-12-17",
+   "hora": "13:01",
+   "formato": "reel",
+   "legenda": "Tanque de 120 litros. Você gastou 60 na ida, e na volta pegou vento e corrente contra. Os 60 que sobraram te levam de volta?  Pode não levar",
+   "link": "https://www.instagram.com/reel/DhDjxlXw-ac/",
+   "reach": "1985",
+   "saved": "4",
+   "shares": "11"
+  },
+  {
+   "data": "2026-12-15",
+   "hora": "13:34",
+   "formato": "reel",
+   "legenda": "Sua lancha a 20 nós, um veleiro cruzando pela sua direita a 100 metros. Você segura o rumo porque ele está à direita?  Não. Quem desvia é vo",
+   "link": "https://www.instagram.com/reel/Dg-d5i0Qh61/",
+   "reach": "1887",
+   "saved": "11",
+   "shares": "1"
+  },
+  {
+   "data": "2026-12-16",
+   "hora": "13:03",
+   "formato": "post",
+   "legenda": "Vai abastecer a lancha. O motor pode ficar ligado?  Não. Desligue o motor antes de abastecer.  E mais dois cuidados que muita gente esquece:",
+   "link": "https://www.instagram.com/p/DhA_NxDj3ZY/",
+   "reach": "587",
+   "saved": "0",
+   "shares": "0"
+  }
+ ]
+}

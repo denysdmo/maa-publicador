@@ -1,0 +1,191 @@
+{
+ "semana": {
+  "ini": "2026-12-18",
+  "fim": "2026-12-24"
+ },
+ "gerado": "2026-12-25T15:30-03:00",
+ "seguidores": 23763,
+ "numeros": [
+  {
+   "rotulo": "Novos seguidores (18 a 23/12)",
+   "valor": 328,
+   "antes": 408,
+   "delta": -20
+  },
+  {
+   "rotulo": "Alcance da conta",
+   "valor": 49243,
+   "antes": 68062,
+   "delta": -28
+  },
+  {
+   "rotulo": "Visualizações",
+   "valor": 79606,
+   "antes": 116843,
+   "delta": -32
+  },
+  {
+   "rotulo": "Visitas ao perfil",
+   "valor": 562,
+   "antes": 677,
+   "delta": -17
+  },
+  {
+   "rotulo": "Cliques no link da bio",
+   "valor": 56,
+   "antes": 71,
+   "delta": -21
+  },
+  {
+   "rotulo": "Comentários",
+   "valor": 46,
+   "antes": 8,
+   "delta": 475
+  },
+  {
+   "rotulo": "Compartilhamentos",
+   "valor": 309,
+   "antes": 368,
+   "delta": -16
+  },
+  {
+   "rotulo": "Salvamentos",
+   "valor": 263,
+   "antes": 368,
+   "delta": -29
+  },
+  {
+   "rotulo": "Compradores da plataforma com origem Instagram",
+   "valor": 1,
+   "antes": 6,
+   "delta": -83
+  },
+  {
+   "rotulo": "Publicações no feed",
+   "valor": 7,
+   "antes": 7,
+   "delta": 0
+  },
+  {
+   "rotulo": "Stories publicados",
+   "valor": 31,
+   "antes": 33,
+   "delta": -6
+  }
+ ],
+ "certo": [
+  "**Comentários: 46, contra 8 (+475%).** É o primeiro efeito do “Comente ARRAIS” (no ar desde 21/12). O reel da boia com faixa verde teve 21 comentários, o maior número num reel desde 16/11.",
+  "**Atracar com vento (qui 24/12) começou forte:** 4645 contas em 1 dia (1.95× a mediana de 30 dias, 2383), 47 salvamentos e 24 envios. Roda a roda tinha 4408 na mesma idade.",
+  "**Gancho curto (teste E), primeira leitura:** atracar 4645 (1 dia) e boia com faixa verde 2888 (4 dias) ficaram acima do par da semana anterior; o motor ficou abaixo. Fecha em 01/01.",
+  "**Balizamento segurou mais gente:** bola preta 40% de retenção e boia com faixa verde 37%, contra 32% (atracar) e 28% (motor).",
+  "**Post de quarta 23/12 (enjoo a bordo): 956**, o melhor dos últimos 6 posts."
+ ],
+ "errado": [
+  "**Alcance caiu pela 2ª semana:** 49243 (-28%), visitas ao perfil 562 (-17%), salvamentos 263 (-29%). A véspera de Natal (6737) ficou perto da média dos outros dias (7084): o feriado não explica tudo.",
+  "**Vendas do Instagram: 1, contra 6.** De 21 a 24/12, zero vendas com UTM do Instagram. Não dá para saber se o link que o robô manda no direct leva a UTM: precisa conferir.",
+  "**Cliques no link: 56 de 200** (-21%), taxa visita → clique de 10.0%, a menor das 6 semanas. Esperado: o feed não manda mais para a bio.",
+  "**Stories com “Responda ARRAIS”: 8 stories, zero respostas** (21 a 24/12). Mediana dos stories: 92 (4ª queda seguida).",
+  "**Reel do motor (ter 22/12, 14h02): 1358 em 3 dias** (0.57×) e 28% de retenção. Saiu fora do dia e da hora.",
+  "**Carrossel às 12h (ter 22/12): 543 em 3 dias** (0.23×). O carrossel está baixo nos dois horários desde 30/11.",
+  "**Reel fora do publicador:** sáb 19/12 20h30 (“quanto vai tirar na prova”), 372 contas (0.16×), sem passar pela fila nem pelo auditor.",
+  "**Novos seguidores:** 328 em 6 dias, contra 408 (-20%)."
+ ],
+ "passos": [
+  {
+   "acao": "Seg 28/12, 13h30: reel explicando a boia amarela com um X em cima (marca especial), com gancho curto.",
+   "base": "Balizamento: cardinal 97696 e 20537; boia com faixa verde 2888 em 4 dias, 37% de retenção e 21 comentários."
+  },
+  {
+   "acao": "Ter 29/12, 13h30: reel de questão: fundeado à noite pra ver os fogos, que luz você acende? (RIPEAM, Regra 30).",
+   "base": "Luzes de roda a roda: 7598 (3.2×). A parte “virada do ano” é aposta, sem número."
+  },
+  {
+   "acao": "Qui 31/12, 13h: reel “tirou a Arrais-Amador: pode pilotar jet ski?” (Motonauta, NORMAM-212).",
+   "base": "“Tirou a Arrais-Amador. Já pode ir pro mar aberto?” fez 7209 (3.0×)."
+  },
+  {
+   "acao": "Sex 01/01, 13h30: reel de questão do cardinal Leste (dois cones base com base).",
+   "base": "A cardinal repetida depois de 3 semanas fez 20537 (8.6×), a maior desde 16/11."
+  },
+  {
+   "acao": "Carrosséis às 12h: ter 29/12 (bochecha, través e alheta) e sáb 02/01 (neblina: o apito de cada um).",
+   "base": "Través 3150 e apitos 1935 foram os 2 maiores carrosséis desde 23/11. A única peça às 12h (543) não decide o horário."
+  },
+  {
+   "acao": "Post na quarta 30/12, 13h: quantos coletes para 8 pessoas na virada.",
+   "base": "Enjoo 956, o melhor dos 6 posts; continua a decisão da troca (560 a 956)."
+  },
+  {
+   "acao": "Conferir com o Dev se o link do robô do Kommo leva utm_source=instagram.",
+   "base": "46 comentários e zero vendas com UTM do Instagram de 21 a 24/12."
+  },
+  {
+   "acao": "Testar por 1 semana a oferta das 21h com o adesivo de link (resposta 18h e CTA 20h ficam com ARRAIS). Precisa do seu ok.",
+   "base": "8 stories com “Responda ARRAIS” e zero respostas."
+  },
+  {
+   "acao": "Definir as metas de janeiro: trocar “200 cliques na bio” por comentários ARRAIS e conversas do robô por semana.",
+   "base": "As metas vencem em 31/12; 56 cliques e 10.0% visita → clique com o CTA no direct."
+  }
+ ],
+ "auditoria": [
+  "Conteúdo: as peças da semana de 28/12 passaram pelo Auditor Normativo; os pareceres estão no pacote 04-Entregas/_Para-Aprovar/2026-12-25-semana-2026-12-28.md do cofre.",
+  "Testes: o teste E (gancho curto) segue aberto e fecha em 01/01. Nenhum teste novo nesta semana.",
+  "Processo: 1 reel saiu fora do publicador (sáb 19/12 20h30); o motor e o atracar trocaram de dia; stories de 19 e 20/12 saíram fora da hora ou em dupla.",
+  "Métricas: a nota das 8h não foi gerada pela 4ª sexta seguida; o sincronizar falhou por rede e os dados foram lidos do repositório local (git fetch, sem envio). Seguidores novos de 24/12 vieram zerados. O reel de 03/12 não é atualizado desde 03/12 16:40.",
+  "Feriados: os reels de 24/12, 25/12, 31/12 e 01/01 não entram na conta de teste se a conta toda cair nesses dias.",
+  "Risco: a semana nova só sai depois do Aprovar no app. Nada foi enviado ao GitHub nesta rotina."
+ ],
+ "top": [
+  {
+   "data": "2026-12-24",
+   "hora": "13:32",
+   "formato": "reel",
+   "legenda": "Vai atracar com vento. Você chega com ele de proa ou de popa?  De proa. O vento ajuda a frear: chegue paralelo ao cais e passe o cabo de pro",
+   "link": "https://www.instagram.com/reel/DhVo4iKuLrX/",
+   "reach": "4645",
+   "saved": "47",
+   "shares": "24"
+  },
+  {
+   "data": "2026-12-18",
+   "hora": "13:32",
+   "formato": "reel",
+   "legenda": "Barco parado, 50 metros à sua frente, com uma bola preta pendurada na proa. Você espera ele sair?  Não adianta: ele está fundeado. Pelo RIPE",
+   "link": "https://www.instagram.com/reel/DhGMFpXB4wT/",
+   "reach": "3001",
+   "saved": "31",
+   "shares": "19"
+  },
+  {
+   "data": "2026-12-21",
+   "hora": "13:32",
+   "formato": "reel",
+   "legenda": "Boia encarnada com faixa verde: você vai por qual canal?  Ela marca uma bifurcação. Entrando no porto, deixe a boia à sua direita e siga pel",
+   "link": "https://www.instagram.com/reel/DhN6iono0JK/",
+   "reach": "2888",
+   "saved": "29",
+   "shares": "18"
+  },
+  {
+   "data": "2026-12-22",
+   "hora": "14:05",
+   "formato": "reel",
+   "legenda": "Girou a chave e o motor não pega. O que você olha primeiro?  A chave de segurança. O clip encarnado solto é a causa mais comum de \"motor não",
+   "link": "https://www.instagram.com/reel/DhQjD1vASgn/",
+   "reach": "1358",
+   "saved": "9",
+   "shares": "9"
+  },
+  {
+   "data": "2026-12-23",
+   "hora": "13:05",
+   "formato": "post",
+   "legenda": "Alguém enjoou a bordo. Você manda olhar pro celular ou pro horizonte?  Pro horizonte. Ler, usar tela ou olhar pra coisas próximas que balanç",
+   "link": "https://www.instagram.com/p/DhTBD1BjBQh/",
+   "reach": "956",
+   "saved": "1",
+   "shares": "0"
+  }
+ ]
+}

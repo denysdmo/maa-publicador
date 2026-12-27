@@ -1,7 +1,15 @@
 [
  {
+  "ini": "2026-12-18",
+  "especialista": true
+ },
+ {
   "ini": "2026-12-14",
   "especialista": false
+ },
+ {
+  "ini": "2026-12-11",
+  "especialista": true
  },
  {
   "ini": "2026-12-07",
