@@ -1,0 +1,162 @@
+{
+ "semana": {
+  "ini": "2026-12-21",
+  "fim": "2026-12-27"
+ },
+ "gerado": "2026-12-28T09:03-03:00",
+ "seguidores": 23906,
+ "numeros": [
+  {
+   "rotulo": "Novos seguidores",
+   "valor": 232,
+   "antes": 442,
+   "delta": -48
+  },
+  {
+   "rotulo": "Alcance da conta",
+   "valor": 38256,
+   "antes": 61247,
+   "delta": -38
+  },
+  {
+   "rotulo": "Visualizações",
+   "valor": 65114,
+   "antes": 103754,
+   "delta": -37
+  },
+  {
+   "rotulo": "Visitas ao perfil",
+   "valor": 480,
+   "antes": 642,
+   "delta": -25
+  },
+  {
+   "rotulo": "Cliques no link da bio",
+   "valor": 48,
+   "antes": 70,
+   "delta": -31
+  },
+  {
+   "rotulo": "Compartilhamentos",
+   "valor": 308,
+   "antes": 293,
+   "delta": 5
+  },
+  {
+   "rotulo": "Salvamentos",
+   "valor": 262,
+   "antes": 256,
+   "delta": 2
+  },
+  {
+   "rotulo": "Publicações no feed",
+   "valor": 7,
+   "antes": 8,
+   "delta": -12
+  },
+  {
+   "rotulo": "Stories publicados",
+   "valor": 28,
+   "antes": null,
+   "delta": null
+  }
+ ],
+ "certo": [
+  "**Reel de quinta 24/12 (13:32)** chegou a **6463 contas**, 3.3× a mediana dos últimos 30 dias (1967). Tema: “Vai atracar com vento”.",
+  "**Reel de segunda 21/12 (13:32)** chegou a **3014 contas**, 1.5× a mediana dos últimos 30 dias (1967). Tema: “Boia encarnada com faixa verde: você vai por qual canal”.",
+  "Mais **enviado** da semana: Reel de segunda 21/12 (13:32), 22 compartilhamentos (0.7% do alcance). É o sinal que mais leva o perfil a quem ainda não segue.",
+  "Mais **salvo**: Carrossel de terça 22/12 (12:02), 10 salvamentos (1.5% do alcance): conteúdo que a pessoa guarda para estudar.",
+  "Story com mais respostas: dom 27/12 08:02 (1 respostas)."
+ ],
+ "errado": [
+  "**Carrossel de terça 22/12 (12:02)** ficou abaixo: 683 contas (0.3× a mediana). Tema: “Dois cones pretos, os dois de ponta pra cima”.",
+  "**Carrossel de sábado 26/12 (12:03)** ficou abaixo: 719 contas (0.4× a mediana). Tema: “Sol forte o dia todo na lancha”.",
+  "**Novos seguidores** caiu 48% (442 → 232).",
+  "**Alcance da conta** caiu 38% (61247 → 38256).",
+  "**Visualizações** caiu 37% (103754 → 65114).",
+  "**Visitas ao perfil** caiu 25% (642 → 480).",
+  "**Cliques no link da bio** caiu 31% (70 → 48).",
+  "1 story(s) com muita saída (mais de 20% de quem viu saiu da sequência): rever o que vem antes deles."
+ ],
+ "passos": [
+  {
+   "acao": "Repetir o **molde** do campeão (Reel, “Vai atracar com vento”) com **outro ângulo** ou outro tema da prova.",
+   "base": "6463 contas = 3.3× a mediana de 30 dias (1967); 40 envios e 63 salvamentos. Regra: o que passa de 1,3× a mediana vira molde; repostar igual divide o público."
+  },
+  {
+   "acao": "Manter o carro-chefe às **13h**.",
+   "base": "Alcance médio às 13h: 12916 em 67 posts, contra 4731 às 17h (2º melhor, 9 posts). Só comparo horários com 3 posts ou mais."
+  },
+  {
+   "acao": "Garantir pelo menos 2 **Reels** por semana.",
+   "base": "Alcance médio de Reel: 9188 (108 peças), contra 2144 de Post (22 peças)."
+  },
+  {
+   "acao": "Colocar no **meio** dos reels o “manda pra quem vai fazer a prova” e pegadinhas para testar o amigo (teste: medir os envios do próximo reel).",
+   "base": "Envios = 0.5% do alcance do feed na semana (80 de 15545), abaixo da meta de 1%. Envio é o sinal que mais leva o perfil a quem não segue."
+  },
+  {
+   "acao": "Testar uma **série** (“Pegadinha da semana nº X”) para quem gostou de uma peça ir atrás da próxima; medir seguidores na semana do teste.",
+   "base": "Novos seguidores: 232 contra 442 na semana anterior (-48%)."
+  }
+ ],
+ "auditoria": [
+  "Planejado na fila: **35** peças (2 carrossel, 1 post, 4 reel, 28 story).",
+  "Publicadas: **35** · agendadas: 0 · sem aprovação: 0 · canceladas/vetadas: 0 · falhas: 0.",
+  "Publicações medidas no feed: 7 · stories medidos: 28 (stories só têm números por 24 h).",
+  "Mediana de alcance do feed nos últimos 30 dias: **1967** contas (régua usada acima).",
+  "Métricas atualizadas em 2026-12-28 08:04."
+ ],
+ "top": [
+  {
+   "data": "2026-12-24",
+   "hora": "13:32",
+   "formato": "reel",
+   "legenda": "Vai atracar com vento. Você chega com ele de proa ou de popa?  De proa. O vento ajuda a frear: chegue paralelo ao cais e passe o cabo de proa, depois o de popa.",
+   "link": "https://www.instagram.com/reel/DhVo4iKuLrX/",
+   "reach": "6463",
+   "saved": "63",
+   "shares": "40"
+  },
+  {
+   "data": "2026-12-21",
+   "hora": "13:32",
+   "formato": "reel",
+   "legenda": "Boia encarnada com faixa verde: você vai por qual canal?  Ela marca uma bifurcação. Entrando no porto, deixe a boia à sua direita e siga pelo canal da esquerda:",
+   "link": "https://www.instagram.com/reel/DhN6iono0JK/",
+   "reach": "3014",
+   "saved": "34",
+   "shares": "22"
+  },
+  {
+   "data": "2026-12-25",
+   "hora": "13:33",
+   "formato": "reel",
+   "legenda": "Canal estreito. Você de lancha, um navio vindo. Quem dá passagem?  Você. Pelo RIPEAM (Regra 9), embarcação com menos de 20 metros, ou a vela, não deve interferi",
+   "link": "https://www.instagram.com/reel/DhYNx1jic2t/",
+   "reach": "1897",
+   "saved": "6",
+   "shares": "4"
+  },
+  {
+   "data": "2026-12-22",
+   "hora": "14:05",
+   "formato": "reel",
+   "legenda": "Girou a chave e o motor não pega. O que você olha primeiro?  A chave de segurança. O clip encarnado solto é a causa mais comum de \"motor não liga\".  Depois, con",
+   "link": "https://www.instagram.com/reel/DhQjD1vASgn/",
+   "reach": "1458",
+   "saved": "9",
+   "shares": "9"
+  },
+  {
+   "data": "2026-12-23",
+   "hora": "13:05",
+   "formato": "post",
+   "legenda": "Alguém enjoou a bordo. Você manda olhar pro celular ou pro horizonte?  Pro horizonte. Ler, usar tela ou olhar pra coisas próximas que balançam com a lancha pior",
+   "link": "https://www.instagram.com/p/DhTBD1BjBQh/",
+   "reach": "1311",
+   "saved": "1",
+   "shares": "0"
+  }
+ ]
+}
