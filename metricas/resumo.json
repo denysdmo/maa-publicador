@@ -1,54 +1,54 @@
 {
- "atualizado": "2026-12-28T08:04-03:00",
- "seguidores": 23906,
- "publicacoes": 177,
+ "atualizado": "2026-12-28T13:35-03:00",
+ "seguidores": 23936,
+ "publicacoes": 178,
  "por_formato": {
   "carrossel": {
    "posts": 49,
-   "alcance": 745.3,
+   "alcance": 745.9,
    "salvos": 8.2,
    "compart": 5.1,
    "engaj": 3.9
   },
   "post": {
    "posts": 22,
-   "alcance": 2144.1,
+   "alcance": 2145.0,
    "salvos": 25.2,
    "compart": 24.0,
    "engaj": 4.2
   },
   "reel": {
-   "posts": 108,
-   "alcance": 9188.3,
-   "salvos": 77.4,
-   "compart": 130.0,
+   "posts": 109,
+   "alcance": 9114.3,
+   "salvos": 76.8,
+   "compart": 128.9,
    "engaj": 5.8
   }
  },
  "por_dia": {
   "seg": {
-   "posts": 33,
-   "alcance": 18918.4
+   "posts": 34,
+   "alcance": 18365.0
   },
   "ter": {
    "posts": 27,
-   "alcance": 2816.9
+   "alcance": 2844.6
   },
   "qua": {
    "posts": 28,
-   "alcance": 4861.7
+   "alcance": 4862.7
   },
   "qui": {
    "posts": 30,
-   "alcance": 3819.3
+   "alcance": 3825.2
   },
   "sex": {
    "posts": 38,
-   "alcance": 2797.3
+   "alcance": 2799.7
   },
   "sáb": {
    "posts": 12,
-   "alcance": 762.8
+   "alcance": 764.8
   },
   "dom": {
    "posts": 11,
@@ -70,19 +70,19 @@
   },
   "12": {
    "posts": 21,
-   "alcance": 1232.8
+   "alcance": 1234.0
   },
   "13": {
-   "posts": 67,
-   "alcance": 12916.2
+   "posts": 68,
+   "alcance": 12732.8
   },
   "14": {
    "posts": 15,
-   "alcance": 1825.1
+   "alcance": 1825.5
   },
   "15": {
    "posts": 10,
-   "alcance": 2589.5
+   "alcance": 2656.0
   },
   "16": {
    "posts": 8,
@@ -90,7 +90,7 @@
   },
   "17": {
    "posts": 9,
-   "alcance": 4731.6
+   "alcance": 4733.4
   },
   "18": {
    "posts": 9,
@@ -102,7 +102,7 @@
   },
   "20": {
    "posts": 7,
-   "alcance": 1454.1
+   "alcance": 1455.7
   },
   "21": {
    "posts": 1,
@@ -129,10 +129,10 @@
    "formato": "reel",
    "legenda": "Boia preta e amarela com dois cones no alto: por qual lado você passa? É a boia cardinal, e o nome dela já dá a resposta.  Cardinal Norte: passe pelo norte dela",
    "link": "https://www.instagram.com/reel/DfzvObpJGtM/",
-   "reach": 98635,
-   "saved": 1199,
-   "shares": 1389,
-   "taxa_engaj": 10.4
+   "reach": 98673,
+   "saved": 1200,
+   "shares": 1391,
+   "taxa_engaj": 10.41
   },
   {
    "data": "2026-08-05",
@@ -159,7 +159,7 @@
    "formato": "reel",
    "legenda": "Quem tem a preferência no canal?  A preferência entre embarcações é pegadinha clássica no exame de Arrais-Amador - e derruba muita gente.  Quer parar de cair ne",
    "link": "https://www.instagram.com/reel/DfiKlR1OSy9/",
-   "reach": 34358,
+   "reach": 34372,
    "saved": 307,
    "shares": 605,
    "taxa_engaj": 10.52
@@ -179,10 +179,10 @@
    "formato": "reel",
    "legenda": "Tanque de 90 litros, motor que gasta 15 litros por hora. Quantas horas de IDA você pode planejar? A maioria responde 6 e erra.  Na náutica de esporte e recreio ",
    "link": "https://www.instagram.com/reel/DgIY7jThxS4/",
-   "reach": 23692,
-   "saved": 177,
+   "reach": 23736,
+   "saved": 179,
    "shares": 364,
-   "taxa_engaj": 9.28
+   "taxa_engaj": 9.27
   },
   {
    "data": "2026-12-07",
@@ -191,18 +191,18 @@
    "link": "https://www.instagram.com/reel/Dgp3Vx7MQ9l/",
    "reach": 21432,
    "saved": 205,
-   "shares": 286,
-   "taxa_engaj": 9.21
+   "shares": 288,
+   "taxa_engaj": 9.25
   },
   {
    "data": "2026-11-27",
    "formato": "reel",
    "legenda": "Fundo de 5 metros, você solta 10 metros de cabo e acha que fundeou. Vai garrar — e isso cai na prova de Arrais-Amador.  O que faltou chama FILAME: a proporção e",
    "link": "https://www.instagram.com/reel/DgQHYOMh6S6/",
-   "reach": 16988,
+   "reach": 16996,
    "saved": 121,
    "shares": 209,
-   "taxa_engaj": 8.08
+   "taxa_engaj": 8.07
   },
   {
    "data": "2026-11-19",
@@ -254,7 +254,7 @@
    "reach": 6929,
    "saved": 123,
    "shares": 126,
-   "taxa_engaj": 13.7
+   "taxa_engaj": 13.71
   },
   {
    "data": "2026-10-12",
@@ -312,37 +312,38 @@
    "legenda": "Sua lancha anda a 20 nós. Em meia hora, quantos quilômetros você andou? Quem responde 10, erra.  1 nó = 1 milha náutica por hora. 20 nós por meia hora = 10 milh",
    "link": "https://www.instagram.com/reel/Dg0KagwuwZg/",
    "reach": 3642,
-   "saved": 46,
+   "saved": 47,
    "shares": 56,
-   "taxa_engaj": 10.76
+   "taxa_engaj": 10.82
   }
  ],
  "stories_medias": {
-  "alcance": 104.1,
+  "alcance": 103.9,
   "respostas": 0.2,
   "saidas": 13.6
  },
  "conta": [
   {
    "data": "2026-12-28",
-   "views": 537,
-   "reach": 407,
-   "profile_views": 4,
-   "website_clicks": 0,
-   "accounts_engaged": 21,
-   "total_interactions": 38,
-   "likes": 34,
-   "comments": 0,
-   "shares": 5,
-   "saves": 1,
-   "replies": 0,
+   "follower_count": "",
+   "views": 2516,
+   "reach": 1526,
+   "profile_views": 22,
+   "website_clicks": 2,
+   "accounts_engaged": 99,
+   "total_interactions": 145,
+   "likes": 110,
+   "comments": 2,
+   "shares": 18,
+   "saves": 13,
+   "replies": 1,
    "follows_and_unfollows": ""
   },
   {
    "data": "2026-12-27",
    "follower_count": 0,
-   "views": 7280,
-   "reach": 3607,
+   "views": 7282,
+   "reach": 3612,
    "profile_views": 81,
    "website_clicks": 11,
    "accounts_engaged": 228,
@@ -356,7 +357,7 @@
   },
   {
    "data": "2026-12-26",
-   "follower_count": 0,
+   "follower_count": 79,
    "views": 7631,
    "reach": 3757,
    "profile_views": 44,
@@ -2634,6 +2635,7 @@
   "2026-12-23": 1,
   "2026-12-24": 1,
   "2026-12-25": 1,
-  "2026-12-26": 1
+  "2026-12-26": 1,
+  "2026-12-28": 1
  }
 }
