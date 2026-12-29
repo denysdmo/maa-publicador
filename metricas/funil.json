@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-29T12:03-03:00",
+ "atualizado": "2026-12-29T17:31-03:00",
  "vturb": {
   "status": "ok",
   "players": [
@@ -27,8 +27,8 @@
   "dias": [
    {
     "data": "2026-12-29",
-    "plays": 2,
-    "views": 4,
+    "plays": 5,
+    "views": 8,
     "finalizados": 0,
     "cliques": 0,
     "acima_pitch": 0,
@@ -576,13 +576,13 @@
     ]
    },
    "2026-12-24": {
-    "fb": [
-     4,
+    "instagram": [
+     110,
      1,
      0
     ],
-    "instagram": [
-     110,
+    "fb": [
+     4,
      1,
      0
     ],
@@ -593,13 +593,13 @@
     ]
    },
    "2026-12-25": {
-    "instagram": [
-     2,
+    "fb": [
+     13,
      0,
      0
     ],
-    "fb": [
-     13,
+    "instagram": [
+     2,
      0,
      0
     ],
@@ -662,7 +662,7 @@
    },
    "2026-12-29": {
     "instagram": [
-     1,
+     3,
      0,
      0
     ],
@@ -855,34 +855,34 @@
   },
   "janelas": {
    "1": {
-    "tempo_medio_s": 62,
-    "retencao": 6.3,
-    "minutos": 2
+    "tempo_medio_s": 40,
+    "retencao": 4.1,
+    "minutos": 3
    },
    "3": {
-    "tempo_medio_s": 163,
-    "retencao": 17.2,
-    "minutos": 149
+    "tempo_medio_s": 156,
+    "retencao": 16.5,
+    "minutos": 151
    },
    "7": {
     "tempo_medio_s": 59,
     "retencao": 6.2,
-    "minutos": 342
+    "minutos": 344
    },
    "14": {
     "tempo_medio_s": 77,
     "retencao": 8.1,
-    "minutos": 1843
+    "minutos": 1845
    },
    "30": {
     "tempo_medio_s": 112,
-    "retencao": 12.7,
-    "minutos": 5796
+    "retencao": 12.6,
+    "minutos": 5797
    },
    "90": {
     "tempo_medio_s": 112,
     "retencao": 12.7,
-    "minutos": 6648
+    "minutos": 6649
    }
   },
   "curva": {
@@ -895,15 +895,15 @@
     ],
     [
      10,
-     15.0
+     14.9
     ],
     [
      20,
-     9.2
+     9.4
     ],
     [
      30,
-     6.0
+     5.9
     ],
     [
      40,
@@ -1094,16 +1094,16 @@
  },
  "kiwify": {
   "status": "ok",
-  "vendas_lidas": 318,
+  "vendas_lidas": 320,
   "dias": [
    {
     "data": "2026-12-29",
-    "vendas": 0,
-    "bruto": 0.0,
-    "liquido": 0.0,
+    "vendas": 1,
+    "bruto": 197.0,
+    "liquido": 176.8,
     "ig_vendas": 0,
     "ig_liquido": 0.0,
-    "pendentes": 0,
+    "pendentes": 1,
     "devolvidas": 0,
     "recusadas": 1
    },
@@ -1912,6 +1912,12 @@
    }
   ],
   "por_origem": {
+   "2026-12-29": {
+    "sem UTM": [
+     1,
+     176.8
+    ]
+   },
    "2026-12-28": {
     "v3_48320466-6f53-4f54-8026-31211a775c91_6b1fde08aedfafe21cf24ef5_40_s-1": [
      1,
@@ -2492,6 +2498,12 @@
    }
   },
   "por_campanha": {
+   "2026-12-29": {
+    "-": [
+     1,
+     176.8
+    ]
+   },
    "2026-12-28": {
     "-": [
      1,
@@ -3088,6 +3100,12 @@
    }
   },
   "por_meio": {
+   "2026-12-29": {
+    "-": [
+     1,
+     176.8
+    ]
+   },
    "2026-12-28": {
     "-": [
      1,
@@ -3724,6 +3742,12 @@
    }
   },
   "produtos": {
+   "2026-12-29": {
+    "Meu Arrais-Amador": [
+     1,
+     176.8
+    ]
+   },
    "2026-12-28": {
     "Aulão de Véspera": [
      1,
