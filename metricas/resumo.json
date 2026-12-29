@@ -1,54 +1,54 @@
 {
- "atualizado": "2026-12-29T08:02-03:00",
- "seguidores": 24000,
- "publicacoes": 178,
+ "atualizado": "2026-12-29T12:03-03:00",
+ "seguidores": 24013,
+ "publicacoes": 179,
  "por_formato": {
   "carrossel": {
-   "posts": 49,
-   "alcance": 747.5,
-   "salvos": 8.2,
-   "compart": 5.1,
+   "posts": 50,
+   "alcance": 733.4,
+   "salvos": 8.1,
+   "compart": 5.0,
    "engaj": 3.9
   },
   "post": {
    "posts": 22,
-   "alcance": 2148.2,
+   "alcance": 2149.1,
    "salvos": 25.2,
    "compart": 24.0,
    "engaj": 4.2
   },
   "reel": {
    "posts": 109,
-   "alcance": 9178.3,
-   "salvos": 77.2,
-   "compart": 129.4,
+   "alcance": 9188.4,
+   "salvos": 77.3,
+   "compart": 129.5,
    "engaj": 5.8
   }
  },
  "por_dia": {
   "seg": {
    "posts": 34,
-   "alcance": 18490.3
+   "alcance": 18501.9
   },
   "ter": {
-   "posts": 27,
-   "alcance": 2911.2
+   "posts": 28,
+   "alcance": 2825.9
   },
   "qua": {
    "posts": 28,
-   "alcance": 4867.0
+   "alcance": 4868.8
   },
   "qui": {
    "posts": 30,
-   "alcance": 3842.1
+   "alcance": 3845.2
   },
   "sex": {
    "posts": 38,
-   "alcance": 2810.4
+   "alcance": 2812.6
   },
   "sáb": {
    "posts": 12,
-   "alcance": 768.0
+   "alcance": 769.1
   },
   "dom": {
    "posts": 11,
@@ -69,20 +69,20 @@
    "alcance": 683.8
   },
   "12": {
-   "posts": 21,
-   "alcance": 1236.3
+   "posts": 22,
+   "alcance": 1181.0
   },
   "13": {
    "posts": 68,
-   "alcance": 12814.0
+   "alcance": 12823.0
   },
   "14": {
    "posts": 15,
-   "alcance": 1826.7
+   "alcance": 1827.4
   },
   "15": {
    "posts": 10,
-   "alcance": 2799.3
+   "alcance": 2848.6
   },
   "16": {
    "posts": 8,
@@ -90,7 +90,7 @@
   },
   "17": {
    "posts": 9,
-   "alcance": 4743.9
+   "alcance": 4746.0
   },
   "18": {
    "posts": 9,
@@ -102,7 +102,7 @@
   },
   "20": {
    "posts": 7,
-   "alcance": 1457.4
+   "alcance": 1457.7
   },
   "21": {
    "posts": 1,
@@ -180,16 +180,16 @@
    "legenda": "Tanque de 90 litros, motor que gasta 15 litros por hora. Quantas horas de IDA você pode planejar? A maioria responde 6 e erra.  Na náutica de esporte e recreio ",
    "link": "https://www.instagram.com/reel/DgIY7jThxS4/",
    "reach": 23950,
-   "saved": 182,
+   "saved": 183,
    "shares": 366,
-   "taxa_engaj": 9.27
+   "taxa_engaj": 9.28
   },
   {
    "data": "2026-12-07",
    "formato": "reel",
    "legenda": "Boia preta e amarela com dois cones no alto, um apontando pra cima e outro pra baixo. Por qual lado você passa?  Toda boia cardinal leva o nome do lado seguro. ",
    "link": "https://www.instagram.com/reel/Dgp3Vx7MQ9l/",
-   "reach": 21650,
+   "reach": 21669,
    "saved": 206,
    "shares": 291,
    "taxa_engaj": 9.23
@@ -199,17 +199,17 @@
    "formato": "reel",
    "legenda": "Duas lanchas em rumos cruzados. A outra aparece pelo seu boreste. Quem manobra?  Você. Pela Regra 15 do RIPEAM, quem vê a outra por boreste sai do caminho dela ",
    "link": "https://www.instagram.com/reel/DgarGBxhu-D/",
-   "reach": 17296,
-   "saved": 107,
-   "shares": 210,
-   "taxa_engaj": 7.72
+   "reach": 17789,
+   "saved": 109,
+   "shares": 216,
+   "taxa_engaj": 7.68
   },
   {
    "data": "2026-11-27",
    "formato": "reel",
    "legenda": "Fundo de 5 metros, você solta 10 metros de cabo e acha que fundeou. Vai garrar — e isso cai na prova de Arrais-Amador.  O que faltou chama FILAME: a proporção e",
    "link": "https://www.instagram.com/reel/DgQHYOMh6S6/",
-   "reach": 17026,
+   "reach": 17033,
    "saved": 121,
    "shares": 210,
    "taxa_engaj": 8.08
@@ -311,37 +311,38 @@
    "formato": "reel",
    "legenda": "Sua lancha anda a 20 nós. Em meia hora, quantos quilômetros você andou? Quem responde 10, erra.  1 nó = 1 milha náutica por hora. 20 nós por meia hora = 10 milh",
    "link": "https://www.instagram.com/reel/Dg0KagwuwZg/",
-   "reach": 3648,
+   "reach": 3654,
    "saved": 47,
    "shares": 56,
-   "taxa_engaj": 10.81
+   "taxa_engaj": 10.8
   }
  ],
  "stories_medias": {
-  "alcance": 104.3,
+  "alcance": 103.7,
   "respostas": 0.2,
-  "saidas": 13.7
+  "saidas": 13.6
  },
  "conta": [
   {
    "data": "2026-12-29",
-   "views": 554,
-   "reach": 336,
-   "profile_views": 6,
-   "website_clicks": 0,
-   "accounts_engaged": 22,
-   "total_interactions": 30,
-   "likes": 23,
-   "comments": 0,
-   "shares": 2,
-   "saves": 5,
+   "follower_count": "",
+   "views": 2062,
+   "reach": 1307,
+   "profile_views": 18,
+   "website_clicks": 1,
+   "accounts_engaged": 85,
+   "total_interactions": 122,
+   "likes": 88,
+   "comments": 13,
+   "shares": 13,
+   "saves": 11,
    "replies": 0,
    "follows_and_unfollows": ""
   },
   {
    "data": "2026-12-28",
    "follower_count": 0,
-   "views": 11752,
+   "views": 11754,
    "reach": 7431,
    "profile_views": 79,
    "website_clicks": 12,
@@ -2651,6 +2652,7 @@
   "2026-12-24": 1,
   "2026-12-25": 1,
   "2026-12-26": 1,
-  "2026-12-28": 1
+  "2026-12-28": 1,
+  "2026-12-29": 1
  }
 }
