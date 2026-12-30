@@ -1,54 +1,54 @@
 {
- "atualizado": "2026-12-30T12:58-03:00",
- "seguidores": 24115,
- "publicacoes": 180,
+ "atualizado": "2026-12-30T16:05-03:00",
+ "seguidores": 24131,
+ "publicacoes": 182,
  "por_formato": {
   "carrossel": {
    "posts": 50,
-   "alcance": 746.6,
-   "salvos": 8.2,
+   "alcance": 747.0,
+   "salvos": 8.3,
    "compart": 5.0,
    "engaj": 3.9
   },
   "post": {
-   "posts": 22,
-   "alcance": 2151.7,
-   "salvos": 25.2,
-   "compart": 24.0,
-   "engaj": 4.2
+   "posts": 23,
+   "alcance": 2088.1,
+   "salvos": 24.2,
+   "compart": 23.0,
+   "engaj": 4.1
   },
   "reel": {
-   "posts": 110,
-   "alcance": 9203.9,
-   "salvos": 77.0,
-   "compart": 129.2,
+   "posts": 111,
+   "alcance": 9143.5,
+   "salvos": 76.4,
+   "compart": 128.3,
    "engaj": 5.8
   }
  },
  "por_dia": {
   "seg": {
    "posts": 34,
-   "alcance": 18556.0
+   "alcance": 18564.6
   },
   "ter": {
    "posts": 29,
-   "alcance": 3035.4
+   "alcance": 3092.8
   },
   "qua": {
-   "posts": 28,
-   "alcance": 4873.0
+   "posts": 30,
+   "alcance": 4581.4
   },
   "qui": {
    "posts": 30,
-   "alcance": 3855.0
+   "alcance": 3856.4
   },
   "sex": {
    "posts": 38,
-   "alcance": 2823.3
+   "alcance": 2828.8
   },
   "sáb": {
    "posts": 12,
-   "alcance": 773.8
+   "alcance": 774.3
   },
   "dom": {
    "posts": 11,
@@ -70,11 +70,11 @@
   },
   "12": {
    "posts": 22,
-   "alcance": 1208.1
+   "alcance": 1208.9
   },
   "13": {
-   "posts": 69,
-   "alcance": 12740.7
+   "posts": 71,
+   "alcance": 12407.0
   },
   "14": {
    "posts": 15,
@@ -82,7 +82,7 @@
   },
   "15": {
    "posts": 10,
-   "alcance": 3212.6
+   "alcance": 3342.2
   },
   "16": {
    "posts": 8,
@@ -90,7 +90,7 @@
   },
   "17": {
    "posts": 9,
-   "alcance": 4766.6
+   "alcance": 4778.6
   },
   "18": {
    "posts": 9,
@@ -102,7 +102,7 @@
   },
   "20": {
    "posts": 7,
-   "alcance": 1461.1
+   "alcance": 1461.6
   },
   "21": {
    "posts": 1,
@@ -129,10 +129,10 @@
    "formato": "reel",
    "legenda": "Boia preta e amarela com dois cones no alto: por qual lado você passa? É a boia cardinal, e o nome dela já dá a resposta.  Cardinal Norte: passe pelo norte dela",
    "link": "https://www.instagram.com/reel/DfzvObpJGtM/",
-   "reach": 99842,
-   "saved": 1209,
+   "reach": 99958,
+   "saved": 1211,
    "shares": 1397,
-   "taxa_engaj": 10.35
+   "taxa_engaj": 10.34
   },
   {
    "data": "2026-08-05",
@@ -159,10 +159,10 @@
    "formato": "reel",
    "legenda": "Quem tem a preferência no canal?  A preferência entre embarcações é pegadinha clássica no exame de Arrais-Amador - e derruba muita gente.  Quer parar de cair ne",
    "link": "https://www.instagram.com/reel/DfiKlR1OSy9/",
-   "reach": 34551,
+   "reach": 34656,
    "saved": 308,
    "shares": 613,
-   "taxa_engaj": 10.56
+   "taxa_engaj": 10.53
   },
   {
    "data": "2026-07-08",
@@ -179,37 +179,37 @@
    "formato": "reel",
    "legenda": "Tanque de 90 litros, motor que gasta 15 litros por hora. Quantas horas de IDA você pode planejar? A maioria responde 6 e erra.  Na náutica de esporte e recreio ",
    "link": "https://www.instagram.com/reel/DgIY7jThxS4/",
-   "reach": 24033,
-   "saved": 185,
+   "reach": 24057,
+   "saved": 186,
    "shares": 369,
-   "taxa_engaj": 9.32
-  },
-  {
-   "data": "2026-12-07",
-   "formato": "reel",
-   "legenda": "Boia preta e amarela com dois cones no alto, um apontando pra cima e outro pra baixo. Por qual lado você passa?  Toda boia cardinal leva o nome do lado seguro. ",
-   "link": "https://www.instagram.com/reel/Dgp3Vx7MQ9l/",
-   "reach": 21939,
-   "saved": 209,
-   "shares": 293,
-   "taxa_engaj": 9.21
+   "taxa_engaj": 9.33
   },
   {
    "data": "2026-12-01",
    "formato": "reel",
    "legenda": "Duas lanchas em rumos cruzados. A outra aparece pelo seu boreste. Quem manobra?  Você. Pela Regra 15 do RIPEAM, quem vê a outra por boreste sai do caminho dela ",
    "link": "https://www.instagram.com/reel/DgarGBxhu-D/",
-   "reach": 21429,
-   "saved": 114,
-   "shares": 248,
-   "taxa_engaj": 7.24
+   "reach": 22725,
+   "saved": 117,
+   "shares": 249,
+   "taxa_engaj": 6.91
+  },
+  {
+   "data": "2026-12-07",
+   "formato": "reel",
+   "legenda": "Boia preta e amarela com dois cones no alto, um apontando pra cima e outro pra baixo. Por qual lado você passa?  Toda boia cardinal leva o nome do lado seguro. ",
+   "link": "https://www.instagram.com/reel/Dgp3Vx7MQ9l/",
+   "reach": 21970,
+   "saved": 211,
+   "shares": 293,
+   "taxa_engaj": 9.23
   },
   {
    "data": "2026-11-27",
    "formato": "reel",
    "legenda": "Fundo de 5 metros, você solta 10 metros de cabo e acha que fundeou. Vai garrar — e isso cai na prova de Arrais-Amador.  O que faltou chama FILAME: a proporção e",
    "link": "https://www.instagram.com/reel/DgQHYOMh6S6/",
-   "reach": 17072,
+   "reach": 17079,
    "saved": 121,
    "shares": 210,
    "taxa_engaj": 8.07
@@ -318,7 +318,7 @@
   }
  ],
  "stories_medias": {
-  "alcance": 103.8,
+  "alcance": 104.0,
   "respostas": 0.2,
   "saidas": 13.6
  },
@@ -326,23 +326,23 @@
   {
    "data": "2026-12-30",
    "follower_count": "",
-   "views": 4382,
-   "reach": 2863,
-   "profile_views": 34,
-   "website_clicks": 4,
-   "accounts_engaged": 152,
-   "total_interactions": 200,
-   "likes": 159,
-   "comments": 6,
-   "shares": 22,
-   "saves": 10,
+   "views": 8653,
+   "reach": 5433,
+   "profile_views": 41,
+   "website_clicks": 6,
+   "accounts_engaged": 257,
+   "total_interactions": 358,
+   "likes": 253,
+   "comments": 7,
+   "shares": 61,
+   "saves": 31,
    "replies": 1,
    "follows_and_unfollows": ""
   },
   {
    "data": "2026-12-29",
    "follower_count": 0,
-   "views": 13887,
+   "views": 13889,
    "reach": 7786,
    "profile_views": 74,
    "website_clicks": 10,
@@ -357,7 +357,7 @@
   },
   {
    "data": "2026-12-28",
-   "follower_count": 0,
+   "follower_count": 96,
    "views": 11758,
    "reach": 7431,
    "profile_views": 79,
@@ -2669,6 +2669,7 @@
   "2026-12-25": 1,
   "2026-12-26": 1,
   "2026-12-28": 1,
-  "2026-12-29": 2
+  "2026-12-29": 2,
+  "2026-12-30": 2
  }
 }
