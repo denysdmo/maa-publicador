@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-29T17:31-03:00",
+ "atualizado": "2026-12-29T21:04-03:00",
  "vturb": {
   "status": "ok",
   "players": [
@@ -27,8 +27,8 @@
   "dias": [
    {
     "data": "2026-12-29",
-    "plays": 5,
-    "views": 8,
+    "plays": 8,
+    "views": 11,
     "finalizados": 0,
     "cliques": 0,
     "acima_pitch": 0,
@@ -559,15 +559,15 @@
     ]
    },
    "2026-12-23": {
-    "instagram": [
-     116,
-     0,
-     0
-    ],
     "fb": [
      27,
      3,
      1
+    ],
+    "instagram": [
+     116,
+     0,
+     0
     ],
     "sem UTM": [
      0,
@@ -576,13 +576,13 @@
     ]
    },
    "2026-12-24": {
-    "instagram": [
-     110,
+    "fb": [
+     4,
      1,
      0
     ],
-    "fb": [
-     4,
+    "instagram": [
+     110,
      1,
      0
     ],
@@ -593,13 +593,13 @@
     ]
    },
    "2026-12-25": {
-    "fb": [
-     13,
+    "instagram": [
+     2,
      0,
      0
     ],
-    "instagram": [
-     2,
+    "fb": [
+     13,
      0,
      0
     ],
@@ -662,7 +662,7 @@
    },
    "2026-12-29": {
     "instagram": [
-     3,
+     5,
      0,
      0
     ],
@@ -855,34 +855,34 @@
   },
   "janelas": {
    "1": {
-    "tempo_medio_s": 40,
-    "retencao": 4.1,
-    "minutos": 3
+    "tempo_medio_s": 36,
+    "retencao": 3.7,
+    "minutos": 5
    },
    "3": {
-    "tempo_medio_s": 156,
-    "retencao": 16.5,
-    "minutos": 151
+    "tempo_medio_s": 150,
+    "retencao": 15.8,
+    "minutos": 152
    },
    "7": {
     "tempo_medio_s": 59,
     "retencao": 6.2,
-    "minutos": 344
+    "minutos": 345
    },
    "14": {
     "tempo_medio_s": 77,
-    "retencao": 8.1,
-    "minutos": 1845
+    "retencao": 8.0,
+    "minutos": 1846
    },
    "30": {
     "tempo_medio_s": 112,
     "retencao": 12.6,
-    "minutos": 5797
+    "minutos": 5798
    },
    "90": {
     "tempo_medio_s": 112,
     "retencao": 12.7,
-    "minutos": 6649
+    "minutos": 6651
    }
   },
   "curva": {
@@ -1094,13 +1094,13 @@
  },
  "kiwify": {
   "status": "ok",
-  "vendas_lidas": 320,
+  "vendas_lidas": 321,
   "dias": [
    {
     "data": "2026-12-29",
-    "vendas": 1,
-    "bruto": 197.0,
-    "liquido": 176.8,
+    "vendas": 2,
+    "bruto": 394.0,
+    "liquido": 353.6,
     "ig_vendas": 0,
     "ig_liquido": 0.0,
     "pendentes": 1,
@@ -1914,8 +1914,8 @@
   "por_origem": {
    "2026-12-29": {
     "sem UTM": [
-     1,
-     176.8
+     2,
+     353.6
     ]
    },
    "2026-12-28": {
@@ -2500,8 +2500,8 @@
   "por_campanha": {
    "2026-12-29": {
     "-": [
-     1,
-     176.8
+     2,
+     353.6
     ]
    },
    "2026-12-28": {
@@ -3102,8 +3102,8 @@
   "por_meio": {
    "2026-12-29": {
     "-": [
-     1,
-     176.8
+     2,
+     353.6
     ]
    },
    "2026-12-28": {
@@ -3744,8 +3744,8 @@
   "produtos": {
    "2026-12-29": {
     "Meu Arrais-Amador": [
-     1,
-     176.8
+     2,
+     353.6
     ]
    },
    "2026-12-28": {
