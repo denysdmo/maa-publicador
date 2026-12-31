@@ -1,54 +1,54 @@
 {
- "atualizado": "2026-12-31T13:04-03:00",
- "seguidores": 24227,
+ "atualizado": "2026-12-31T16:06-03:00",
+ "seguidores": 24241,
  "publicacoes": 183,
  "por_formato": {
   "carrossel": {
    "posts": 50,
-   "alcance": 751.3,
+   "alcance": 751.5,
    "salvos": 8.3,
    "compart": 5.0,
    "engaj": 3.9
   },
   "post": {
    "posts": 23,
-   "alcance": 2131.1,
+   "alcance": 2133.2,
    "salvos": 24.2,
    "compart": 23.0,
    "engaj": 4.1
   },
   "reel": {
    "posts": 112,
-   "alcance": 9138.4,
-   "salvos": 76.1,
-   "compart": 127.9,
+   "alcance": 9161.9,
+   "salvos": 76.2,
+   "compart": 128.0,
    "engaj": 5.8
   }
  },
  "por_dia": {
   "seg": {
    "posts": 34,
-   "alcance": 18596.5
+   "alcance": 18600.1
   },
   "ter": {
    "posts": 29,
-   "alcance": 3303.7
+   "alcance": 3331.6
   },
   "qua": {
    "posts": 30,
-   "alcance": 4630.1
+   "alcance": 4632.4
   },
   "qui": {
    "posts": 31,
-   "alcance": 3740.9
+   "alcance": 3793.5
   },
   "sex": {
    "posts": 38,
-   "alcance": 2849.6
+   "alcance": 2851.2
   },
   "sáb": {
    "posts": 12,
-   "alcance": 778.0
+   "alcance": 778.2
   },
   "dom": {
    "posts": 11,
@@ -70,19 +70,19 @@
   },
   "12": {
    "posts": 22,
-   "alcance": 1218.0
+   "alcance": 1218.5
   },
   "13": {
    "posts": 72,
-   "alcance": 12292.3
+   "alcance": 12319.1
   },
   "14": {
    "posts": 15,
-   "alcance": 1830.5
+   "alcance": 1830.6
   },
   "15": {
    "posts": 10,
-   "alcance": 3860.2
+   "alcance": 3935.7
   },
   "16": {
    "posts": 8,
@@ -102,7 +102,7 @@
   },
   "20": {
    "posts": 7,
-   "alcance": 1464.7
+   "alcance": 1464.9
   },
   "21": {
    "posts": 1,
@@ -129,7 +129,7 @@
    "formato": "reel",
    "legenda": "Boia preta e amarela com dois cones no alto: por qual lado você passa? É a boia cardinal, e o nome dela já dá a resposta.  Cardinal Norte: passe pelo norte dela",
    "link": "https://www.instagram.com/reel/DfzvObpJGtM/",
-   "reach": 100332,
+   "reach": 100385,
    "saved": 1214,
    "shares": 1401,
    "taxa_engaj": 10.33
@@ -165,6 +165,16 @@
    "taxa_engaj": 10.53
   },
   {
+   "data": "2026-12-01",
+   "formato": "reel",
+   "legenda": "Duas lanchas em rumos cruzados. A outra aparece pelo seu boreste. Quem manobra?  Você. Pela Regra 15 do RIPEAM, quem vê a outra por boreste sai do caminho dela ",
+   "link": "https://www.instagram.com/reel/DgarGBxhu-D/",
+   "reach": 28660,
+   "saved": 140,
+   "shares": 298,
+   "taxa_engaj": 6.52
+  },
+  {
    "data": "2026-07-08",
    "formato": "post",
    "legenda": "Aqui vai uma imagem que certamente vai te ajudar no exame.   Sempre tem questões sobre balizamento (IALA-B).  Conhecer os sinais náuticos é fundamental pra prov",
@@ -173,16 +183,6 @@
    "saved": "409",
    "shares": "423",
    "taxa_engaj": "10.01"
-  },
-  {
-   "data": "2026-12-01",
-   "formato": "reel",
-   "legenda": "Duas lanchas em rumos cruzados. A outra aparece pelo seu boreste. Quem manobra?  Você. Pela Regra 15 do RIPEAM, quem vê a outra por boreste sai do caminho dela ",
-   "link": "https://www.instagram.com/reel/DgarGBxhu-D/",
-   "reach": 27905,
-   "saved": 137,
-   "shares": 295,
-   "taxa_engaj": 6.58
   },
   {
    "data": "2026-11-24",
@@ -199,10 +199,10 @@
    "formato": "reel",
    "legenda": "Boia preta e amarela com dois cones no alto, um apontando pra cima e outro pra baixo. Por qual lado você passa?  Toda boia cardinal leva o nome do lado seguro. ",
    "link": "https://www.instagram.com/reel/Dgp3Vx7MQ9l/",
-   "reach": 22274,
+   "reach": 22310,
    "saved": 211,
    "shares": 295,
-   "taxa_engaj": 9.17
+   "taxa_engaj": 9.16
   },
   {
    "data": "2026-11-27",
@@ -311,14 +311,14 @@
    "formato": "reel",
    "legenda": "Sua lancha anda a 20 nós. Em meia hora, quantos quilômetros você andou? Quem responde 10, erra.  1 nó = 1 milha náutica por hora. 20 nós por meia hora = 10 milh",
    "link": "https://www.instagram.com/reel/Dg0KagwuwZg/",
-   "reach": 3666,
+   "reach": 3672,
    "saved": 47,
    "shares": 56,
-   "taxa_engaj": 10.77
+   "taxa_engaj": 10.76
   }
  ],
  "stories_medias": {
-  "alcance": 103.7,
+  "alcance": 104.0,
   "respostas": 0.2,
   "saidas": 13.6
  },
@@ -326,23 +326,23 @@
   {
    "data": "2026-12-31",
    "follower_count": "",
-   "views": 3298,
-   "reach": 2049,
-   "profile_views": 21,
-   "website_clicks": 4,
-   "accounts_engaged": 97,
-   "total_interactions": 138,
-   "likes": 96,
-   "comments": 5,
-   "shares": 24,
-   "saves": 13,
+   "views": 6908,
+   "reach": 4754,
+   "profile_views": 40,
+   "website_clicks": 9,
+   "accounts_engaged": 187,
+   "total_interactions": 256,
+   "likes": 184,
+   "comments": 12,
+   "shares": 36,
+   "saves": 21,
    "replies": 0,
    "follows_and_unfollows": ""
   },
   {
    "data": "2026-12-30",
    "follower_count": 0,
-   "views": 18705,
+   "views": 18706,
    "reach": 11406,
    "profile_views": 100,
    "website_clicks": 11,
