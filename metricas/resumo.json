@@ -1,26 +1,26 @@
 {
- "atualizado": "2027-01-01T08:03-03:00",
- "seguidores": 24278,
+ "atualizado": "2027-01-01T11:50-03:00",
+ "seguidores": 24296,
  "publicacoes": 183,
  "por_formato": {
   "carrossel": {
    "posts": 50,
-   "alcance": 752.9,
+   "alcance": 753.3,
    "salvos": 8.3,
    "compart": 5.0,
    "engaj": 3.9
   },
   "post": {
    "posts": 23,
-   "alcance": 2142.5,
+   "alcance": 2145.4,
    "salvos": 24.2,
    "compart": 23.0,
    "engaj": 4.1
   },
   "reel": {
    "posts": 112,
-   "alcance": 9210.6,
-   "salvos": 76.3,
+   "alcance": 9219.2,
+   "salvos": 76.4,
    "compart": 128.5,
    "engaj": 5.8
   }
@@ -28,27 +28,27 @@
  "por_dia": {
   "seg": {
    "posts": 34,
-   "alcance": 18611.2
+   "alcance": 18615.3
   },
   "ter": {
    "posts": 29,
-   "alcance": 3438.6
+   "alcance": 3452.7
   },
   "qua": {
    "posts": 30,
-   "alcance": 4642.2
+   "alcance": 4645.1
   },
   "qui": {
    "posts": 31,
-   "alcance": 3844.6
+   "alcance": 3856.4
   },
   "sex": {
    "posts": 38,
-   "alcance": 2860.6
+   "alcance": 2861.5
   },
   "sáb": {
    "posts": 12,
-   "alcance": 779.6
+   "alcance": 780.5
   },
   "dom": {
    "posts": 11,
@@ -70,19 +70,19 @@
   },
   "12": {
    "posts": 22,
-   "alcance": 1221.7
+   "alcance": 1222.5
   },
   "13": {
    "posts": 72,
-   "alcance": 12357.2
+   "alcance": 12365.8
   },
   "14": {
    "posts": 15,
-   "alcance": 1831.3
+   "alcance": 1831.6
   },
   "15": {
    "posts": 10,
-   "alcance": 4221.1
+   "alcance": 4258.8
   },
   "16": {
    "posts": 8,
@@ -90,7 +90,7 @@
   },
   "17": {
    "posts": 9,
-   "alcance": 4804.7
+   "alcance": 4807.4
   },
   "18": {
    "posts": 9,
@@ -102,7 +102,7 @@
   },
   "20": {
    "posts": 7,
-   "alcance": 1465.9
+   "alcance": 1466.7
   },
   "21": {
    "posts": 1,
@@ -159,20 +159,20 @@
    "formato": "reel",
    "legenda": "Quem tem a preferência no canal?  A preferência entre embarcações é pegadinha clássica no exame de Arrais-Amador - e derruba muita gente.  Quer parar de cair ne",
    "link": "https://www.instagram.com/reel/DfiKlR1OSy9/",
-   "reach": 34877,
+   "reach": 34902,
    "saved": 310,
    "shares": 619,
-   "taxa_engaj": 10.55
+   "taxa_engaj": 10.54
   },
   {
    "data": "2026-12-01",
    "formato": "reel",
    "legenda": "Duas lanchas em rumos cruzados. A outra aparece pelo seu boreste. Quem manobra?  Você. Pela Regra 15 do RIPEAM, quem vê a outra por boreste sai do caminho dela ",
    "link": "https://www.instagram.com/reel/DgarGBxhu-D/",
-   "reach": 31514,
-   "saved": 146,
-   "shares": 336,
-   "taxa_engaj": 6.45
+   "reach": 31891,
+   "saved": 149,
+   "shares": 340,
+   "taxa_engaj": 6.46
   },
   {
    "data": "2026-07-08",
@@ -190,26 +190,26 @@
    "legenda": "Tanque de 90 litros, motor que gasta 15 litros por hora. Quantas horas de IDA você pode planejar? A maioria responde 6 e erra.  Na náutica de esporte e recreio ",
    "link": "https://www.instagram.com/reel/DgIY7jThxS4/",
    "reach": 24247,
-   "saved": 186,
+   "saved": 187,
    "shares": 373,
-   "taxa_engaj": 9.32
+   "taxa_engaj": 9.33
   },
   {
    "data": "2026-12-07",
    "formato": "reel",
    "legenda": "Boia preta e amarela com dois cones no alto, um apontando pra cima e outro pra baixo. Por qual lado você passa?  Toda boia cardinal leva o nome do lado seguro. ",
    "link": "https://www.instagram.com/reel/Dgp3Vx7MQ9l/",
-   "reach": 22492,
+   "reach": 22539,
    "saved": 213,
    "shares": 296,
-   "taxa_engaj": 9.14
+   "taxa_engaj": 9.13
   },
   {
    "data": "2026-11-27",
    "formato": "reel",
    "legenda": "Fundo de 5 metros, você solta 10 metros de cabo e acha que fundeou. Vai garrar — e isso cai na prova de Arrais-Amador.  O que faltou chama FILAME: a proporção e",
    "link": "https://www.instagram.com/reel/DgQHYOMh6S6/",
-   "reach": 17120,
+   "reach": 17122,
    "saved": 121,
    "shares": 210,
    "taxa_engaj": 8.05
@@ -318,31 +318,32 @@
   }
  ],
  "stories_medias": {
-  "alcance": 104.0,
+  "alcance": 103.7,
   "respostas": 0.2,
-  "saidas": 13.6
+  "saidas": 13.5
  },
  "conta": [
   {
    "data": "2027-01-01",
-   "views": 310,
-   "reach": 204,
-   "profile_views": 2,
-   "website_clicks": 0,
-   "accounts_engaged": 5,
-   "total_interactions": 6,
-   "likes": 5,
+   "follower_count": "",
+   "views": 2163,
+   "reach": 1466,
+   "profile_views": 16,
+   "website_clicks": 1,
+   "accounts_engaged": 64,
+   "total_interactions": 75,
+   "likes": 56,
    "comments": 0,
-   "shares": 0,
-   "saves": 1,
+   "shares": 9,
+   "saves": 9,
    "replies": 0,
    "follows_and_unfollows": ""
   },
   {
    "data": "2026-12-31",
    "follower_count": 0,
-   "views": 14143,
-   "reach": 9507,
+   "views": 14145,
+   "reach": 9511,
    "profile_views": 66,
    "website_clicks": 10,
    "accounts_engaged": 375,
