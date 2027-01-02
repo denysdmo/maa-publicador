@@ -1,11 +1,11 @@
 {
- "atualizado": "2027-01-02T04:44-03:00",
- "seguidores": 24366,
+ "atualizado": "2027-01-02T08:02-03:00",
+ "seguidores": 24370,
  "publicacoes": 184,
  "por_formato": {
   "carrossel": {
    "posts": 50,
-   "alcance": 755.8,
+   "alcance": 755.9,
    "salvos": 8.3,
    "compart": 5.0,
    "engaj": 3.9
@@ -19,7 +19,7 @@
   },
   "reel": {
    "posts": 113,
-   "alcance": 9200.4,
+   "alcance": 9203.3,
    "salvos": 76.0,
    "compart": 127.7,
    "engaj": 5.8
@@ -28,27 +28,27 @@
  "por_dia": {
   "seg": {
    "posts": 34,
-   "alcance": 18640.0
+   "alcance": 18641.3
   },
   "ter": {
    "posts": 29,
-   "alcance": 3578.0
+   "alcance": 3583.2
   },
   "qua": {
    "posts": 30,
-   "alcance": 4653.6
+   "alcance": 4654.2
   },
   "qui": {
    "posts": 31,
-   "alcance": 3876.2
+   "alcance": 3876.9
   },
   "sex": {
    "posts": 39,
-   "alcance": 2839.2
+   "alcance": 2841.8
   },
   "sáb": {
    "posts": 12,
-   "alcance": 782.5
+   "alcance": 782.8
   },
   "dom": {
    "posts": 11,
@@ -70,11 +70,11 @@
   },
   "12": {
    "posts": 22,
-   "alcance": 1227.7
+   "alcance": 1228.0
   },
   "13": {
    "posts": 73,
-   "alcance": 12250.3
+   "alcance": 12252.8
   },
   "14": {
    "posts": 15,
@@ -82,7 +82,7 @@
   },
   "15": {
    "posts": 10,
-   "alcance": 4575.8
+   "alcance": 4589.2
   },
   "16": {
    "posts": 8,
@@ -90,7 +90,7 @@
   },
   "17": {
    "posts": 9,
-   "alcance": 4820.2
+   "alcance": 4822.7
   },
   "18": {
    "posts": 9,
@@ -159,20 +159,20 @@
    "formato": "reel",
    "legenda": "Duas lanchas em rumos cruzados. A outra aparece pelo seu boreste. Quem manobra?  Você. Pela Regra 15 do RIPEAM, quem vê a outra por boreste sai do caminho dela ",
    "link": "https://www.instagram.com/reel/DgarGBxhu-D/",
-   "reach": 35061,
+   "reach": 35195,
    "saved": 158,
    "shares": 352,
-   "taxa_engaj": 6.17
+   "taxa_engaj": 6.15
   },
   {
    "data": "2026-11-09",
    "formato": "reel",
    "legenda": "Quem tem a preferência no canal?  A preferência entre embarcações é pegadinha clássica no exame de Arrais-Amador - e derruba muita gente.  Quer parar de cair ne",
    "link": "https://www.instagram.com/reel/DfiKlR1OSy9/",
-   "reach": 35006,
+   "reach": 35028,
    "saved": 310,
    "shares": 620,
-   "taxa_engaj": 10.53
+   "taxa_engaj": 10.52
   },
   {
    "data": "2026-07-08",
@@ -199,7 +199,7 @@
    "formato": "reel",
    "legenda": "Boia preta e amarela com dois cones no alto, um apontando pra cima e outro pra baixo. Por qual lado você passa?  Toda boia cardinal leva o nome do lado seguro. ",
    "link": "https://www.instagram.com/reel/Dgp3Vx7MQ9l/",
-   "reach": 22785,
+   "reach": 22800,
    "saved": 214,
    "shares": 297,
    "taxa_engaj": 9.08
@@ -324,15 +324,30 @@
  },
  "conta": [
   {
+   "data": "2027-01-02",
+   "views": 1145,
+   "reach": 854,
+   "profile_views": 1,
+   "website_clicks": 1,
+   "accounts_engaged": 16,
+   "total_interactions": 18,
+   "likes": 11,
+   "comments": 1,
+   "shares": 2,
+   "saves": 2,
+   "replies": 0,
+   "follows_and_unfollows": ""
+  },
+  {
    "data": "2027-01-01",
-   "follower_count": "",
-   "views": 12992,
-   "reach": 8561,
+   "follower_count": 0,
+   "views": 13058,
+   "reach": 8621,
    "profile_views": 88,
    "website_clicks": 9,
    "accounts_engaged": 348,
-   "total_interactions": 472,
-   "likes": 364,
+   "total_interactions": 473,
+   "likes": 365,
    "comments": 13,
    "shares": 42,
    "saves": 47,
@@ -789,7 +804,7 @@
   },
   {
    "data": "2026-12-03",
-   "follower_count": 110,
+   "follower_count": "110",
    "views": "15691",
    "reach": "8448",
    "profile_views": "78",
